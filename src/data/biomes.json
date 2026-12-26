@@ -1,0 +1,482 @@
+[
+  {
+    "id": "prairie",
+    "name": "Prairie",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "hills",
+    "name": "Collines rocheuses",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#d2ea90"
+    ],
+    "dust": [
+      "#d4a874",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "cave",
+    "name": "Grotte",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#b07e52",
+      "#c0925a"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "forest",
+    "name": "Forêt ancienne",
+    "grass": [
+      "#12303a",
+      "#1c4c4a",
+      "#2a6a46",
+      "#439150"
+    ],
+    "dust": [
+      "#d4a874",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "beach",
+    "name": "Côte et plages",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#f4dca2",
+      "#fcf2d0"
+    ],
+    "print": "#c0925a",
+    "soft": false
+  },
+  {
+    "id": "sea",
+    "name": "Mer",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#ccd8e0",
+      "#ccd8e0"
+    ],
+    "print": "#c0925a",
+    "soft": false
+  },
+  {
+    "id": "city",
+    "name": "Métropole industrielle",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#e4eaee",
+      "#fcfcf4"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "marsh",
+    "name": "Marais",
+    "grass": [
+      "#12303a",
+      "#1c4c4a",
+      "#2a6c5a",
+      "#c0925a"
+    ],
+    "dust": [
+      "#b07e52",
+      "#c0925a"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "desert",
+    "name": "Désert",
+    "grass": [
+      "#885440",
+      "#b07e52",
+      "#c0925a",
+      "#f4dca2"
+    ],
+    "dust": [
+      "#f4dca2",
+      "#fcf2d0"
+    ],
+    "print": "#b07e52",
+    "soft": true
+  },
+  {
+    "id": "ruins",
+    "name": "Ruines antiques",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#e0bc78",
+      "#f4dca2"
+    ],
+    "print": "#885440",
+    "soft": true
+  },
+  {
+    "id": "canyon",
+    "name": "Canyon rouge",
+    "grass": [
+      "#4a2232",
+      "#7a3638",
+      "#c0925a",
+      "#e0bc78"
+    ],
+    "dust": [
+      "#eaae80",
+      "#eaae80"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "volcano",
+    "name": "Volcan",
+    "grass": [
+      "#4a2232",
+      "#7a3638",
+      "#aa5440",
+      "#ec7a30"
+    ],
+    "dust": [
+      "#6e7292",
+      "#9aa0b8"
+    ],
+    "print": "#1a1628",
+    "soft": true
+  },
+  {
+    "id": "ashcoast",
+    "name": "Côte de lave refroidie",
+    "grass": [
+      "#12303a",
+      "#1c4c4a",
+      "#2a6c5a",
+      "#80b892"
+    ],
+    "dust": [
+      "#9aa0b8",
+      "#c2cad8"
+    ],
+    "print": "#2e2a46",
+    "soft": true
+  },
+  {
+    "id": "conifer",
+    "name": "Forêt de conifères",
+    "grass": [
+      "#12303a",
+      "#1c4c4a",
+      "#2a6c5a",
+      "#80b892"
+    ],
+    "dust": [
+      "#d4a874",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "snow",
+    "name": "Montagne enneigée",
+    "grass": [
+      "#1c4c4a",
+      "#2a6c5a",
+      "#80b892",
+      "#fcfcf4"
+    ],
+    "dust": [
+      "#fcfcf4",
+      "#fcfcf4"
+    ],
+    "print": "#9caabe",
+    "soft": true
+  },
+  {
+    "id": "tundra",
+    "name": "Toundra",
+    "grass": [
+      "#1c4c4a",
+      "#2a6c5a",
+      "#48906e",
+      "#e0bc78"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "lake",
+    "name": "Lac de montagne",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "flowers",
+    "name": "Champs de fleurs",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#d2ea90"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "cliffs",
+    "name": "Falaises ventées",
+    "grass": [
+      "#1c4c4a",
+      "#2a6c5a",
+      "#48906e",
+      "#9ad068"
+    ],
+    "dust": [
+      "#ccd8e0",
+      "#ccd8e0"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "clouds",
+    "name": "Mer de nuages",
+    "grass": [
+      "#2a6c5a",
+      "#48906e",
+      "#80b892",
+      "#d2ea90"
+    ],
+    "dust": [
+      "#fcfcf4",
+      "#fcfcf4"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "plateau",
+    "name": "Plateau d’altitude",
+    "grass": [
+      "#1c4c4a",
+      "#2a6c5a",
+      "#48906e",
+      "#d2ea90"
+    ],
+    "dust": [
+      "#e4eaee",
+      "#fcfcf4"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "crystal",
+    "name": "Grotte de cristal",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#6e7292",
+      "#9aa0b8"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "aurora",
+    "name": "Toundra aux aurores",
+    "grass": [
+      "#1c4c4a",
+      "#2a6c5a",
+      "#48906e",
+      "#d0f4f4"
+    ],
+    "dust": [
+      "#ccd8e0",
+      "#ccd8e0"
+    ],
+    "print": "#4c5676",
+    "soft": true
+  },
+  {
+    "id": "tower",
+    "name": "Tour hantée",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#6e7292",
+      "#9aa0b8"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "jungle",
+    "name": "Jungle et mangrove",
+    "grass": [
+      "#1c4440",
+      "#2a6a46",
+      "#439150",
+      "#9ad068"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#c0925a",
+    "soft": false
+  },
+  {
+    "id": "storm",
+    "name": "Falaises foudroyées",
+    "grass": [
+      "#12303a",
+      "#1c4c4a",
+      "#4c5676",
+      "#9caabe"
+    ],
+    "dust": [
+      "#9caabe",
+      "#ccd8e0"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "sanctuary",
+    "name": "Sanctuaire",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#fcfcf4",
+      "#fcfcf4"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "forbidden",
+    "name": "Caverne profonde",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#523484",
+      "#7e52b6"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "interior",
+    "name": "Intérieur",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  },
+  {
+    "id": "lab",
+    "name": "Bâtiment technique",
+    "grass": [
+      "#2a6a46",
+      "#439150",
+      "#6ab658",
+      "#9ad068"
+    ],
+    "dust": [
+      "#eed2a2",
+      "#eed2a2"
+    ],
+    "print": "#b07e52",
+    "soft": false
+  }
+]

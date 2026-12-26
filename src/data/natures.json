@@ -1,0 +1,152 @@
+[
+  {
+    "id": "fiery",
+    "name": "Fougueux",
+    "up": "atk",
+    "down": "def"
+  },
+  {
+    "id": "stubborn",
+    "name": "Têtu",
+    "up": "atk",
+    "down": "spe"
+  },
+  {
+    "id": "brawler",
+    "name": "Bagarreur",
+    "up": "atk",
+    "down": "spa"
+  },
+  {
+    "id": "cheeky",
+    "name": "Effronté",
+    "up": "atk",
+    "down": "spd"
+  },
+  {
+    "id": "peaceful",
+    "name": "Paisible",
+    "up": "def",
+    "down": "atk"
+  },
+  {
+    "id": "sturdy",
+    "name": "Robuste",
+    "up": "def",
+    "down": "spe"
+  },
+  {
+    "id": "vigilant",
+    "name": "Vigilant",
+    "up": "def",
+    "down": "spa"
+  },
+  {
+    "id": "carefree",
+    "name": "Insouciant",
+    "up": "def",
+    "down": "spd"
+  },
+  {
+    "id": "agile",
+    "name": "Agile",
+    "up": "spe",
+    "down": "atk"
+  },
+  {
+    "id": "impatient",
+    "name": "Impatient",
+    "up": "spe",
+    "down": "def"
+  },
+  {
+    "id": "cheerful",
+    "name": "Enjoué",
+    "up": "spe",
+    "down": "spa"
+  },
+  {
+    "id": "scatterbrained",
+    "name": "Étourdi",
+    "up": "spe",
+    "down": "spd"
+  },
+  {
+    "id": "studious",
+    "name": "Studieux",
+    "up": "spa",
+    "down": "atk"
+  },
+  {
+    "id": "dreamy",
+    "name": "Rêveur",
+    "up": "spa",
+    "down": "def"
+  },
+  {
+    "id": "methodical",
+    "name": "Méthodique",
+    "up": "spa",
+    "down": "spe"
+  },
+  {
+    "id": "exalted",
+    "name": "Exalté",
+    "up": "spa",
+    "down": "spd"
+  },
+  {
+    "id": "wise",
+    "name": "Sage",
+    "up": "spd",
+    "down": "atk"
+  },
+  {
+    "id": "sensitive",
+    "name": "Sensible",
+    "up": "spd",
+    "down": "def"
+  },
+  {
+    "id": "composed",
+    "name": "Posé",
+    "up": "spd",
+    "down": "spe"
+  },
+  {
+    "id": "proud",
+    "name": "Fier",
+    "up": "spd",
+    "down": "spa"
+  },
+  {
+    "id": "balanced",
+    "name": "Équilibré",
+    "up": null,
+    "down": null
+  },
+  {
+    "id": "placid",
+    "name": "Placide",
+    "up": null,
+    "down": null
+  },
+  {
+    "id": "serene",
+    "name": "Serein",
+    "up": null,
+    "down": null
+  },
+  {
+    "id": "ordinary",
+    "name": "Ordinaire",
+    "up": null,
+    "down": null
+  },
+  {
+    "id": "fickle",
+    "name": "Changeant",
+    "up": null,
+    "down": null
+  }
+]

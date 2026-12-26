@@ -1,0 +1,1127 @@
+{
+  "start": {
+    "map": "maison-joueur",
+    "x": 6,
+    "y": 5
+  },
+  "healCentre": {
+    "map": "centre-de-soins",
+    "x": 6,
+    "y": 3
+  },
+  "refuge": {
+    "map": "refuge-zenith",
+    "x": 2,
+    "y": 2
+  },
+  "maps": [
+    {
+      "id": "boutique",
+      "name": "Boutique",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "centre-de-soins",
+      "name": "Centre de Soins",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison",
+      "name": "Maison",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "clairpre",
+      "name": "Clairpré",
+      "biome": "prairie",
+      "kind": "city",
+      "city": {
+        "shop": null,
+        "fly": {
+          "x": 5,
+          "y": 5
+        }
+      },
+      "region": {
+        "x": 47,
+        "y": 94
+      }
+    },
+    {
+      "id": "labo-aubepine",
+      "name": "Labo de la Professeure Aubépine",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-joueur",
+      "name": "Maison",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-leo",
+      "name": "Maison de Léo",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-01",
+      "name": "Route 1",
+      "biome": "prairie",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-roccabrune",
+      "name": "Arène de Roccabrune",
+      "biome": "cave",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "mines-roccabrune-1",
+      "name": "Mines de Roccabrune",
+      "biome": "cave",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 21,
+        "y": 79
+      }
+    },
+    {
+      "id": "mines-roccabrune-2",
+      "name": "Mines de Roccabrune — galerie basse",
+      "biome": "cave",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "roccabrune",
+      "name": "Roccabrune",
+      "biome": "hills",
+      "kind": "city",
+      "city": {
+        "shop": "roccabrune",
+        "fly": {
+          "x": 4,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 29,
+        "y": 86
+      }
+    },
+    {
+      "id": "route-02",
+      "name": "Route 2",
+      "biome": "hills",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-03",
+      "name": "Route 3",
+      "biome": "forest",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-sylvebois",
+      "name": "Arène de Sylvebois",
+      "biome": "forest",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "foret-sylvebois",
+      "name": "Forêt de Sylvebois",
+      "biome": "forest",
+      "kind": "route",
+      "city": null,
+      "region": {
+        "x": 18,
+        "y": 69
+      }
+    },
+    {
+      "id": "maison-sylvebois",
+      "name": "Sylvebois",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-04",
+      "name": "Route 4",
+      "biome": "forest",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-05",
+      "name": "Route 5",
+      "biome": "beach",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "sylvebois",
+      "name": "Sylvebois",
+      "biome": "forest",
+      "kind": "city",
+      "city": {
+        "shop": "sylvebois",
+        "fly": {
+          "x": 4,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 17,
+        "y": 61
+      }
+    },
+    {
+      "id": "accueil-safari",
+      "name": "Réserve Safari — accueil",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-port-azur",
+      "name": "Arène de Port-Azur",
+      "biome": "beach",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "grotte-marine",
+      "name": "Grotte Marine",
+      "biome": "cave",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 74,
+        "y": 92
+      }
+    },
+    {
+      "id": "ile-corallia",
+      "name": "Île Corallia",
+      "biome": "jungle",
+      "kind": "route",
+      "city": null,
+      "region": {
+        "x": 90,
+        "y": 93
+      }
+    },
+    {
+      "id": "maison-echange-port-azur",
+      "name": "Port-Azur",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-port-azur",
+      "name": "Port-Azur",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "marche-port-azur",
+      "name": "Marché aux poissons",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "phare-port-azur",
+      "name": "Phare de Port-Azur",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "port-azur",
+      "name": "Port-Azur",
+      "biome": "beach",
+      "kind": "city",
+      "city": {
+        "shop": "port_azur",
+        "fly": {
+          "x": 3,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 67,
+        "y": 83
+      }
+    },
+    {
+      "id": "reserve-safari",
+      "name": "Réserve Safari",
+      "biome": "jungle",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-19",
+      "name": "Route 19",
+      "biome": "sea",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-voltaria",
+      "name": "Arène de Voltaria",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "centrale-voltaria",
+      "name": "Centrale de Voltaria",
+      "biome": "lab",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "dojo-voltaria",
+      "name": "Dojo de Voltaria",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "labo-fossiles-voltaria",
+      "name": "Laboratoire de paléontologie",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "magasin-velos",
+      "name": "Magasin de vélos",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "pics-orageux",
+      "name": "Pics Orageux",
+      "biome": "storm",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 94,
+        "y": 46
+      }
+    },
+    {
+      "id": "prismatech-voltaria",
+      "name": "Prismatech — siège",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-06",
+      "name": "Route 6",
+      "biome": "sea",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-07",
+      "name": "Route 7",
+      "biome": "city",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-23",
+      "name": "Route 23",
+      "biome": "prairie",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "station-voltaria-nord",
+      "name": "Métro de Voltaria — Place Prismatech",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "station-voltaria-sud",
+      "name": "Métro de Voltaria — Sud",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "voltaria",
+      "name": "Voltaria",
+      "biome": "city",
+      "kind": "city",
+      "city": {
+        "shop": "voltaria",
+        "fly": {
+          "x": 4,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 84,
+        "y": 63
+      }
+    },
+    {
+      "id": "bazar-brumemarais",
+      "name": "Bazar de Brumemarais",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "brumemarais",
+      "name": "Brumemarais",
+      "biome": "marsh",
+      "kind": "city",
+      "city": {
+        "shop": "brumemarais",
+        "fly": {
+          "x": 12,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 58,
+        "y": 51
+      }
+    },
+    {
+      "id": "maison-brumemarais",
+      "name": "Brumemarais",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-08",
+      "name": "Route 8",
+      "biome": "marsh",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-09",
+      "name": "Route 9",
+      "biome": "desert",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "tour-des-ames-1",
+      "name": "Tour des Âmes",
+      "biome": "tower",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 56,
+        "y": 49
+      }
+    },
+    {
+      "id": "tour-des-ames-2",
+      "name": "Tour des Âmes",
+      "biome": "tower",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "tour-des-ames-3",
+      "name": "Tour des Âmes — sommet",
+      "biome": "tower",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-dunesol",
+      "name": "Arène de Dunesol",
+      "biome": "desert",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "bazar-dunesol",
+      "name": "Bazar de Dunesol",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "dunesol",
+      "name": "Dunesol",
+      "biome": "desert",
+      "kind": "city",
+      "city": {
+        "shop": "dunesol",
+        "fly": {
+          "x": 4,
+          "y": 12
+        }
+      },
+      "region": {
+        "x": 35,
+        "y": 41
+      }
+    },
+    {
+      "id": "forge-dunesol",
+      "name": "Forge de Dunesol",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-dunesol",
+      "name": "Dunesol",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-10",
+      "name": "Route 10",
+      "biome": "canyon",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-11",
+      "name": "Route 11",
+      "biome": "volcano",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ruines-dunesol-1",
+      "name": "Ruines de Dunesol",
+      "biome": "ruins",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 38,
+        "y": 38
+      }
+    },
+    {
+      "id": "ruines-dunesol-2",
+      "name": "Ruines de Dunesol — crypte",
+      "biome": "ruins",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-cendrecime",
+      "name": "Arène de Cendrecime",
+      "biome": "volcano",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "caverne-interdite",
+      "name": "Caverne Interdite",
+      "biome": "forbidden",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 4,
+        "y": 27
+      }
+    },
+    {
+      "id": "cendrecime",
+      "name": "Cendrecime",
+      "biome": "volcano",
+      "kind": "city",
+      "city": {
+        "shop": "cendrecime",
+        "fly": {
+          "x": 7,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 24,
+        "y": 31
+      }
+    },
+    {
+      "id": "coeur-du-volcan",
+      "name": "Cœur du Volcan",
+      "biome": "volcano",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 18,
+        "y": 18
+      }
+    },
+    {
+      "id": "gare-cendrecime",
+      "name": "Gare du téléphérique — Cendrecime",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ile-cendree",
+      "name": "Île Cendrée",
+      "biome": "ashcoast",
+      "kind": "route",
+      "city": null,
+      "region": {
+        "x": 4,
+        "y": 29
+      }
+    },
+    {
+      "id": "labo-abandonne",
+      "name": "Labo abandonné",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-cendrecime",
+      "name": "Cendrecime",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-12",
+      "name": "Route 12",
+      "biome": "ashcoast",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-13",
+      "name": "Route 13",
+      "biome": "conifer",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-14",
+      "name": "Route 14",
+      "biome": "snow",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-22",
+      "name": "Route 22",
+      "biome": "sea",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "sources-cendrecime",
+      "name": "Sources chaudes de Cendrecime",
+      "biome": "volcano",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-givrecime",
+      "name": "Arène de Givrecime",
+      "biome": "snow",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "chalet-givrecime",
+      "name": "Givrecime",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "gare-givrecime",
+      "name": "Gare du téléphérique — Givrecime",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "givrecime",
+      "name": "Givrecime",
+      "biome": "snow",
+      "kind": "city",
+      "city": {
+        "shop": "givrecime",
+        "fly": {
+          "x": 4,
+          "y": 10
+        }
+      },
+      "region": {
+        "x": 44,
+        "y": 11
+      }
+    },
+    {
+      "id": "lac-miroir",
+      "name": "Lac Miroir",
+      "biome": "lake",
+      "kind": "route",
+      "city": null,
+      "region": {
+        "x": 61,
+        "y": 25
+      }
+    },
+    {
+      "id": "maison-givrecime",
+      "name": "Givrecime",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "mont-zenith-1",
+      "name": "Mont Zénith — grotte gelée",
+      "biome": "snow",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 33,
+        "y": 3
+      }
+    },
+    {
+      "id": "mont-zenith-2",
+      "name": "Mont Zénith — falaises enneigées",
+      "biome": "snow",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "mont-zenith-3",
+      "name": "Mont Zénith — sommet",
+      "biome": "snow",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "pic-glace",
+      "name": "Pic Glacé",
+      "biome": "snow",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 51,
+        "y": 15
+      }
+    },
+    {
+      "id": "refuge-zenith",
+      "name": "Refuge du Mont Zénith",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-15",
+      "name": "Route 15",
+      "biome": "tundra",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-16",
+      "name": "Route 16",
+      "biome": "flowers",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-24",
+      "name": "Route 24",
+      "biome": "snow",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "fleurville",
+      "name": "Fleurville",
+      "biome": "flowers",
+      "kind": "city",
+      "city": {
+        "shop": "fleurville",
+        "fly": {
+          "x": 4,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 76,
+        "y": 37
+      }
+    },
+    {
+      "id": "maison-fleurville",
+      "name": "Fleurville",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "pension-fleurville",
+      "name": "Pension de Fleurville",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-17",
+      "name": "Route 17",
+      "biome": "cliffs",
+      "kind": "route",
+      "city": null,
+      "region": {
+        "x": 82,
+        "y": 31
+      }
+    },
+    {
+      "id": "route-18",
+      "name": "Route 18",
+      "biome": "clouds",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "salle-concours",
+      "name": "Salle des concours",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "arene-celestia",
+      "name": "Arène de Célestia",
+      "biome": "sanctuary",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "celestia",
+      "name": "Célestia",
+      "biome": "clouds",
+      "kind": "city",
+      "city": {
+        "shop": "celestia",
+        "fly": {
+          "x": 4,
+          "y": 12
+        }
+      },
+      "region": {
+        "x": 90,
+        "y": 19
+      }
+    },
+    {
+      "id": "ligue-azur",
+      "name": "Ligue — salle d’Azur",
+      "biome": "crystal",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ligue-bastien",
+      "name": "Ligue — salle de Bastien",
+      "biome": "canyon",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ligue-octavia",
+      "name": "Ligue — salle d’Octavia",
+      "biome": "tower",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ligue-valerian",
+      "name": "Ligue — salle du Maître",
+      "biome": "aurora",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "ligue-vipera",
+      "name": "Ligue — salle de Vipéra",
+      "biome": "forbidden",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "maison-celestia",
+      "name": "Célestia",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "plateau-aurore",
+      "name": "Plateau Aurore",
+      "biome": "plateau",
+      "kind": "city",
+      "city": {
+        "shop": "plateau_aurore",
+        "fly": {
+          "x": 4,
+          "y": 11
+        }
+      },
+      "region": {
+        "x": 68,
+        "y": 5
+      }
+    },
+    {
+      "id": "route-20",
+      "name": "Route 20",
+      "biome": "plateau",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-21",
+      "name": "Route 21",
+      "biome": "aurora",
+      "kind": "route",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "route-victoire-1",
+      "name": "Route Victoire",
+      "biome": "crystal",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 80,
+        "y": 10
+      }
+    },
+    {
+      "id": "route-victoire-2",
+      "name": "Route Victoire",
+      "biome": "crystal",
+      "kind": "dungeon",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "sanctuaire-originel",
+      "name": "Sanctuaire Originel",
+      "biome": "sanctuary",
+      "kind": "dungeon",
+      "city": null,
+      "region": {
+        "x": 68,
+        "y": 4
+      }
+    },
+    {
+      "id": "tour-prismatech-celestia",
+      "name": "Tour Prismatech",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "tour-aurore",
+      "name": "Tour Aurore",
+      "biome": "crystal",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "tour-aurore-arene",
+      "name": "Tour Aurore — arène",
+      "biome": "aurora",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "pantheon",
+      "name": "Panthéon",
+      "biome": "sanctuary",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "poste-police-celestia",
+      "name": "Poste de police de Célestia",
+      "biome": "interior",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "prismatech-voltaria-2",
+      "name": "Prismatech — direction",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    },
+    {
+      "id": "tour-prismatech-celestia-2",
+      "name": "Tour Prismatech — sommet",
+      "biome": "lab",
+      "kind": "interior",
+      "city": null,
+      "region": null
+    }
+  ],
+  "biomes": [
+    "prairie",
+    "hills",
+    "cave",
+    "forest",
+    "beach",
+    "sea",
+    "city",
+    "marsh",
+    "desert",
+    "ruins",
+    "canyon",
+    "volcano",
+    "ashcoast",
+    "conifer",
+    "snow",
+    "tundra",
+    "lake",
+    "flowers",
+    "cliffs",
+    "clouds",
+    "plateau",
+    "crystal",
+    "aurora",
+    "tower",
+    "jungle",
+    "storm",
+    "sanctuary",
+    "forbidden",
+    "interior",
+    "lab"
+  ]
+}

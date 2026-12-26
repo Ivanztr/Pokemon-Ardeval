@@ -1,0 +1,358 @@
+[
+  {
+    "id": "moundbrock_awakened",
+    "species": 3,
+    "name": "Méga-Florizarre",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 123,
+      "spa": 122,
+      "spd": 120,
+      "spe": 80
+    },
+    "bst": 625,
+    "ability": "mossy_mantle",
+    "gem": {
+      "itemId": "gem_moundbrock",
+      "name": "Gemme Florizarre"
+    },
+    "obtain": "Port-Azur, offerte par la Pr. Aubépine avec le Bracelet Prisme (badge 3) si c'est le starter du joueur ; sinon offerte par Kaël (post-game)."
+  },
+  {
+    "id": "pyroram_forge",
+    "species": 6,
+    "name": "Méga-Dracaufeu X",
+    "types": [
+      "fire",
+      "dragon"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 130,
+      "def": 111,
+      "spa": 130,
+      "spd": 85,
+      "spe": 100
+    },
+    "bst": 634,
+    "ability": "brute_assault",
+    "gem": {
+      "itemId": "gem_pyroram_forge",
+      "name": "Gemme Dracaufeu X"
+    },
+    "obtain": "Port-Azur, offerte par la Pr. Aubépine avec le Bracelet Prisme (badge 3) si c'est le starter du joueur ; sinon offerte par Kaël (post-game)."
+  },
+  {
+    "id": "pyroram_solar",
+    "species": 6,
+    "name": "Méga-Dracaufeu Y",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "baseStats": {
+      "hp": 78,
+      "atk": 104,
+      "def": 78,
+      "spa": 159,
+      "spd": 115,
+      "spe": 100
+    },
+    "bst": 634,
+    "ability": "blazing_dawn",
+    "gem": {
+      "itemId": "gem_pyroram_solar",
+      "name": "Gemme Dracaufeu Y"
+    },
+    "obtain": "Cœur du Volcan (nécessite les Bottes Ignifugées)."
+  },
+  {
+    "id": "diveropus_awakened",
+    "species": 9,
+    "name": "Méga-Tortank",
+    "types": [
+      "water"
+    ],
+    "baseStats": {
+      "hp": 79,
+      "atk": 103,
+      "def": 120,
+      "spa": 135,
+      "spd": 115,
+      "spe": 78
+    },
+    "bst": 630,
+    "ability": "brass_cannons",
+    "gem": {
+      "itemId": "gem_diveropus",
+      "name": "Gemme Tortank"
+    },
+    "obtain": "Port-Azur, offerte par la Pr. Aubépine avec le Bracelet Prisme (badge 3) si c'est le starter du joueur ; sinon offerte par Kaël (post-game)."
+  },
+  {
+    "id": "pincerwig_awakened",
+    "species": 15,
+    "name": "Méga-Dardargnan",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 150,
+      "def": 40,
+      "spa": 15,
+      "spd": 80,
+      "spe": 145
+    },
+    "bst": 495,
+    "ability": "pure_affinity",
+    "gem": {
+      "itemId": "gem_pincerwig",
+      "name": "Gemme Dardargnan"
+    },
+    "obtain": "Forêt de Sylvebois (nécessite la DE Fauchage)."
+  },
+  {
+    "id": "highsoar_awakened",
+    "species": 18,
+    "name": "Méga-Roucarnage",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "baseStats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 80,
+      "spa": 135,
+      "spd": 80,
+      "spe": 121
+    },
+    "bst": 579,
+    "ability": "true_aim",
+    "gem": {
+      "itemId": "gem_highsoar",
+      "name": "Gemme Roucarnage"
+    },
+    "obtain": "Falaises de Ventcourt (Route 17), sans condition."
+  },
+  {
+    "id": "hareacle_awakened",
+    "species": 65,
+    "name": "Méga-Alakazam",
+    "types": [
+      "psychic"
+    ],
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 65,
+      "spa": 175,
+      "spd": 105,
+      "spe": 150
+    },
+    "bst": 600,
+    "ability": "mind_mirror",
+    "gem": {
+      "itemId": "gem_hareacle",
+      "name": "Gemme Alakazam"
+    },
+    "obtain": "Célestia, offerte par Elio après le badge 8."
+  },
+  {
+    "id": "pearlmit_awakened",
+    "species": 80,
+    "name": "Méga-Flagadoss",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 180,
+      "spa": 130,
+      "spd": 80,
+      "spe": 30
+    },
+    "bst": 590,
+    "ability": "nacre_shell",
+    "gem": {
+      "itemId": "gem_pearlmit",
+      "name": "Gemme Flagadoss"
+    },
+    "obtain": "Plage de Port-Azur, cachée (nécessite le Cherche-Objet)."
+  },
+  {
+    "id": "miasmire_awakened",
+    "species": 94,
+    "name": "Méga-Ectoplasma",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 80,
+      "spa": 170,
+      "spd": 95,
+      "spe": 130
+    },
+    "bst": 600,
+    "ability": "misty_grip",
+    "gem": {
+      "itemId": "gem_miasmire",
+      "name": "Gemme Ectoplasma"
+    },
+    "obtain": "Sommet de la Tour des Âmes (nécessite la Lentille Spectrale)."
+  },
+  {
+    "id": "mopossum_awakened",
+    "species": 115,
+    "name": "Méga-Kangourex",
+    "types": [
+      "normal"
+    ],
+    "baseStats": {
+      "hp": 105,
+      "atk": 125,
+      "def": 100,
+      "spa": 60,
+      "spd": 100,
+      "spe": 100
+    },
+    "bst": 590,
+    "ability": "mother_duo",
+    "gem": {
+      "itemId": "gem_mopossum",
+      "name": "Gemme Kangourex"
+    },
+    "obtain": "Pension de Fleurville, après avoir fait garder une créature pendant 500 pas."
+  },
+  {
+    "id": "acridor_awakened",
+    "species": 127,
+    "name": "Méga-Scarabrute",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "baseStats": {
+      "hp": 65,
+      "atk": 155,
+      "def": 120,
+      "spa": 65,
+      "spd": 90,
+      "spe": 105
+    },
+    "bst": 600,
+    "ability": "sky_breath",
+    "gem": {
+      "itemId": "gem_acridor",
+      "name": "Gemme Scarabrute"
+    },
+    "obtain": "Jungle de l'Île Corallia (nécessite la DE Déferlante)."
+  },
+  {
+    "id": "abysspike_awakened",
+    "species": 130,
+    "name": "Méga-Léviator",
+    "types": [
+      "water",
+      "dark"
+    ],
+    "baseStats": {
+      "hp": 95,
+      "atk": 155,
+      "def": 109,
+      "spa": 70,
+      "spd": 130,
+      "spe": 81
+    },
+    "bst": 640,
+    "ability": "abyssal_fury",
+    "gem": {
+      "itemId": "gem_abysspike",
+      "name": "Gemme Léviator"
+    },
+    "obtain": "Île du Lac Miroir (nécessite la DE Déferlante)."
+  },
+  {
+    "id": "fossifly_awakened",
+    "species": 142,
+    "name": "Méga-Ptéra",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 85,
+      "spa": 70,
+      "spd": 95,
+      "spe": 150
+    },
+    "bst": 615,
+    "ability": "brute_assault",
+    "gem": {
+      "itemId": "gem_fossifly",
+      "name": "Gemme Ptéra"
+    },
+    "obtain": "Ruines de Dunesol, récompense de la quête des fossiles."
+  },
+  {
+    "id": "syntherion_blade",
+    "species": 150,
+    "name": "Méga-Mewtwo X",
+    "types": [
+      "psychic",
+      "fighting"
+    ],
+    "baseStats": {
+      "hp": 106,
+      "atk": 190,
+      "def": 100,
+      "spa": 154,
+      "spd": 100,
+      "spe": 130
+    },
+    "bst": 780,
+    "ability": "unbending_heart",
+    "gem": {
+      "itemId": "gem_syntherion_blade",
+      "name": "Gemme Mewtwo X"
+    },
+    "obtain": "Fond de la Caverne Interdite, Île Cendrée (post-game)."
+  },
+  {
+    "id": "syntherion_mind",
+    "species": 150,
+    "name": "Méga-Mewtwo Y",
+    "types": [
+      "psychic"
+    ],
+    "baseStats": {
+      "hp": 106,
+      "atk": 150,
+      "def": 70,
+      "spa": 194,
+      "spd": 120,
+      "spe": 140
+    },
+    "bst": 780,
+    "ability": "eternal_vigil",
+    "gem": {
+      "itemId": "gem_syntherion_mind",
+      "name": "Gemme Mewtwo Y"
+    },
+    "obtain": "Fond de la Caverne Interdite, Île Cendrée (post-game)."
+  }
+]

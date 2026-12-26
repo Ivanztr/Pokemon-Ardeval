@@ -1,0 +1,3439 @@
+[
+  {
+    "id": "shoulder_bash",
+    "name": "Coup d'Épaule",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur percute la cible de l'épaule.",
+    "machine": null
+  },
+  {
+    "id": "flash_leap",
+    "name": "Bond Éclair",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un bond si rapide qu'il frappe presque toujours en premier.",
+    "machine": null
+  },
+  {
+    "id": "ram_brow",
+    "name": "Front Bélier",
+    "type": "normal",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "flinch"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un coup de front qui peut apeurer la cible.",
+    "machine": null
+  },
+  {
+    "id": "clean_cut",
+    "name": "Taille Nette",
+    "type": "normal",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une entaille précise. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "mass_slam",
+    "name": "Charge Massive",
+    "type": "normal",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Le lanceur écrase la cible de tout son poids. Peut paralyser.",
+    "machine": "DT06"
+  },
+  {
+    "id": "rush",
+    "name": "Ruée",
+    "type": "normal",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 85,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "recoil",
+      "fraction": 0.25
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une charge violente. Le lanceur subit un quart des dégâts infligés.",
+    "machine": "DT07"
+  },
+  {
+    "id": "all_out_rush",
+    "name": "Élan Total",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "recoil",
+      "fraction": 0.3333333333333333
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une charge sans retenue. Le lanceur subit un tiers des dégâts infligés.",
+    "machine": "DT08"
+  },
+  {
+    "id": "absolute_ray",
+    "name": "Rayon Absolu",
+    "type": "normal",
+    "category": "special",
+    "power": 150,
+    "accuracy": 90,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "recharge"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un rayon dévastateur. Le lanceur doit se reposer au tour suivant.",
+    "machine": "DT12"
+  },
+  {
+    "id": "flurry",
+    "name": "Rafale de Coups",
+    "type": "normal",
+    "category": "physical",
+    "power": 18,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "multiHit",
+      "min": 2,
+      "max": 5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Frappe la cible de 2 à 5 fois d'affilée.",
+    "machine": null
+  },
+  {
+    "id": "twin_strike",
+    "name": "Coup Double",
+    "type": "normal",
+    "category": "physical",
+    "power": 35,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "multiHit",
+      "min": 2,
+      "max": 2
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Frappe exactement deux fois.",
+    "machine": null
+  },
+  {
+    "id": "focused_assault",
+    "name": "Assaut Concentré",
+    "type": "normal",
+    "category": "physical",
+    "power": 130,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "charge",
+      "boostOnCharge": {
+        "def": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur se ramasse sur lui-même (Défense +1), puis charge au tour suivant.",
+    "machine": "DT36"
+  },
+  {
+    "id": "shard_rain",
+    "name": "Pluie d'Éclats",
+    "type": "normal",
+    "category": "special",
+    "power": 60,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des éclats de lumière qui touchent à coup sûr.",
+    "machine": "DT35"
+  },
+  {
+    "id": "triple_prism",
+    "name": "Prisme Triple",
+    "type": "normal",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "triStatus"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Un faisceau à trois couleurs. Peut brûler, geler ou paralyser.",
+    "machine": "DT44"
+  },
+  {
+    "id": "implosion",
+    "name": "Implosion",
+    "type": "normal",
+    "category": "physical",
+    "power": 250,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "selfDestruct"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur libère toute son énergie d'un coup et tombe K.O.",
+    "machine": "DT33"
+  },
+  {
+    "id": "fatal_cut",
+    "name": "Coupe Fatale",
+    "type": "normal",
+    "category": "physical",
+    "power": null,
+    "accuracy": 30,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "ohko"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Met la cible K.O. en un seul coup si elle touche.",
+    "machine": "DT05"
+  },
+  {
+    "id": "half_gnaw",
+    "name": "Ronge-Moitié",
+    "type": "normal",
+    "category": "physical",
+    "power": null,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "halveHp"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Retire la moitié des PV restants de la cible.",
+    "machine": null
+  },
+  {
+    "id": "dry_wave",
+    "name": "Onde Sèche",
+    "type": "normal",
+    "category": "special",
+    "power": null,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "fixedDamage",
+      "amount": 20
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une onde qui inflige toujours 20 PV de dégâts.",
+    "machine": null
+  },
+  {
+    "id": "slow_retort",
+    "name": "Riposte Lente",
+    "type": "normal",
+    "category": "physical",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 1,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "bide"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur encaisse pendant 2 tours, puis rend le double des dégâts subis.",
+    "machine": null
+  },
+  {
+    "id": "rampage",
+    "name": "Déchaînement",
+    "type": "normal",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "rampage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur se déchaîne pendant 2 à 3 tours, puis devient confus.",
+    "machine": null
+  },
+  {
+    "id": "grudge_strike",
+    "name": "Rancœur",
+    "type": "normal",
+    "category": "physical",
+    "power": 20,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "rage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur s'acharne jusqu'à la fin : son Attaque monte à chaque coup reçu.",
+    "machine": "DT17"
+  },
+  {
+    "id": "coin_toss",
+    "name": "Pièces Volantes",
+    "type": "normal",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "payDay"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Projette des pièces sur la cible. On les ramasse après le combat.",
+    "machine": null
+  },
+  {
+    "id": "coil_wrap",
+    "name": "Enlacement",
+    "type": "normal",
+    "category": "physical",
+    "power": 15,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "trap"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Ligote la cible pendant 4 à 5 tours et la blesse à chaque tour. Elle ne peut pas fuir.",
+    "machine": null
+  },
+  {
+    "id": "imitate",
+    "name": "Imitation",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "mimic"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Remplace cette attaque par la dernière attaque de la cible jusqu'à la fin du combat.",
+    "machine": null
+  },
+  {
+    "id": "whim",
+    "name": "Caprice",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "metronome"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Lance une attaque tirée au hasard.",
+    "machine": null
+  },
+  {
+    "id": "living_reflection",
+    "name": "Reflet Vivant",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "transform"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur prend l'apparence, les types, les stats et les attaques de la cible.",
+    "machine": null
+  },
+  {
+    "id": "chroma_shift",
+    "name": "Mue Chromatique",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "conversion"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur prend le type de l'une de ses attaques.",
+    "machine": null
+  },
+  {
+    "id": "decoy",
+    "name": "Leurre",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "substitute"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Sacrifie un quart des PV max pour créer un leurre qui encaisse les coups à sa place.",
+    "machine": "DT45"
+  },
+  {
+    "id": "seal_lock",
+    "name": "Verrou",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "disable"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Bloque la dernière attaque utilisée par la cible pendant quelques tours.",
+    "machine": null
+  },
+  {
+    "id": "steady_breath",
+    "name": "Souffle Calme",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "focusEnergy"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur se concentre : ses coups critiques deviennent bien plus fréquents.",
+    "machine": null
+  },
+  {
+    "id": "war_dance",
+    "name": "Danse Guerrière",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une danse frénétique qui augmente beaucoup l'Attaque.",
+    "machine": "DT02"
+  },
+  {
+    "id": "stiffen",
+    "name": "Durcissement",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "def": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur raidit son corps. Augmente la Défense.",
+    "machine": null
+  },
+  {
+    "id": "afterimages",
+    "name": "Silhouettes",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "eva": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur bouge si vite qu'il laisse des silhouettes. Augmente l'Esquive.",
+    "machine": "DT29"
+  },
+  {
+    "id": "cute_squeak",
+    "name": "Petit Cri",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 40,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "atk": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un cri attendrissant qui baisse l'Attaque de la cible.",
+    "machine": null
+  },
+  {
+    "id": "screech",
+    "name": "Crissement",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 85,
+    "pp": 40,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "def": -2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un bruit strident qui baisse beaucoup la Défense de la cible.",
+    "machine": null
+  },
+  {
+    "id": "nursery_rhyme",
+    "name": "Comptine",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 55,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "slp"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une comptine douce qui endort la cible.",
+    "machine": null
+  },
+  {
+    "id": "shrill_whistle",
+    "name": "Sifflement Strident",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": 55,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "confuse"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un sifflement qui rend la cible confuse.",
+    "machine": null
+  },
+  {
+    "id": "clamor",
+    "name": "Clameur",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "roar"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un cri effrayant qui fait fuir la cible. Met fin aux combats sauvages.",
+    "machine": null
+  },
+  {
+    "id": "second_wind",
+    "name": "Second Souffle",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "heal",
+      "fraction": 0.5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur récupère la moitié de ses PV max.",
+    "machine": "DT37"
+  },
+  {
+    "id": "nap",
+    "name": "Sieste",
+    "type": "normal",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "rest"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur dort 2 tours et récupère tous ses PV ; son statut est soigné.",
+    "machine": "DT40"
+  },
+  {
+    "id": "desperate_struggle",
+    "name": "Lutte Désespérée",
+    "type": "normal",
+    "category": "physical",
+    "power": 50,
+    "accuracy": null,
+    "pp": 1,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "struggle"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Utilisée quand plus aucune attaque n'a de PP. Sans type ; le lanceur perd un quart de ses PV max.",
+    "machine": null
+  },
+  {
+    "id": "ember_flick",
+    "name": "Tison",
+    "type": "fire",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Projette un tison ardent. Peut brûler.",
+    "machine": null
+  },
+  {
+    "id": "blazing_bite",
+    "name": "Morsure Ardente",
+    "type": "fire",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Des crocs brûlants. Peut brûler.",
+    "machine": null
+  },
+  {
+    "id": "ember_ring",
+    "name": "Cercle de Braises",
+    "type": "fire",
+    "category": "special",
+    "power": 35,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "trap"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Enferme la cible dans un cercle de braises pendant 4 à 5 tours.",
+    "machine": null
+  },
+  {
+    "id": "searing_charge",
+    "name": "Charge Incandescente",
+    "type": "fire",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une charge chauffée au rouge. Peut brûler.",
+    "machine": null
+  },
+  {
+    "id": "ardent_breath",
+    "name": "Souffle Ardent",
+    "type": "fire",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un souffle de flammes. Peut brûler.",
+    "machine": null
+  },
+  {
+    "id": "conflagration",
+    "name": "Embrasement",
+    "type": "fire",
+    "category": "special",
+    "power": 110,
+    "accuracy": 85,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un brasier qui engloutit la cible. Peut brûler.",
+    "machine": "DT34"
+  },
+  {
+    "id": "forge_hammer",
+    "name": "Marteau de Forge",
+    "type": "fire",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "brn"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Un coup chauffé à blanc, comme sur l'enclume. Peut brûler.",
+    "machine": null
+  },
+  {
+    "id": "scorching_sky",
+    "name": "Ciel Torride",
+    "type": "fire",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "weather",
+      "weather": "sun"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Fait briller un soleil de plomb pendant 5 tours.",
+    "machine": "DT31"
+  },
+  {
+    "id": "heat_mirage",
+    "name": "Mirage Brûlant",
+    "type": "fire",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "acc": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Fait onduler l'air chaud. Baisse la Précision de la cible.",
+    "machine": null
+  },
+  {
+    "id": "squirt",
+    "name": "Giclée",
+    "type": "water",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "pulse"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un jet d'eau sous pression.",
+    "machine": null
+  },
+  {
+    "id": "tide_pulse",
+    "name": "Onde Marine",
+    "type": "water",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "pulse"
+    ],
+    "effect": {
+      "kind": "confuse"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Une pulsation d'eau qui peut rendre confus.",
+    "machine": "DT09"
+  },
+  {
+    "id": "undertow_strike",
+    "name": "Coup de Ressac",
+    "type": "water",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "flinch"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Le lanceur fond sur la cible comme une vague. Peut l'apeurer.",
+    "machine": null
+  },
+  {
+    "id": "heavy_pincer",
+    "name": "Pince Lourde",
+    "type": "water",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un coup de pince puissant. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "nacre_vice",
+    "name": "Étau Nacré",
+    "type": "water",
+    "category": "physical",
+    "power": 35,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "trap"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Serre la cible dans un étau pendant 4 à 5 tours.",
+    "machine": null
+  },
+  {
+    "id": "breaker_wave",
+    "name": "Déferlante",
+    "type": "water",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une vague géante. Hors combat, permet de traverser l'eau.",
+    "machine": "DE03"
+  },
+  {
+    "id": "abyss_cannon",
+    "name": "Canon Abyssal",
+    "type": "water",
+    "category": "special",
+    "power": 110,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "pulse"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un jet d'eau colossal tiré comme un boulet de canon.",
+    "machine": null
+  },
+  {
+    "id": "heavy_clouds",
+    "name": "Nuées Lourdes",
+    "type": "water",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "weather",
+      "weather": "rain"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Fait tomber la pluie pendant 5 tours.",
+    "machine": "DT13"
+  },
+  {
+    "id": "liquid_body",
+    "name": "Corps Liquide",
+    "type": "water",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "def": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le corps du lanceur devient liquide. Augmente beaucoup la Défense.",
+    "machine": null
+  },
+  {
+    "id": "ink_cloud",
+    "name": "Nuage d'Encre",
+    "type": "water",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "acc": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un nuage d'encre qui baisse la Précision de la cible.",
+    "machine": null
+  },
+  {
+    "id": "lash_vine",
+    "name": "Liane Cinglante",
+    "type": "grass",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Fouette la cible avec une liane.",
+    "machine": null
+  },
+  {
+    "id": "leaf_shower",
+    "name": "Pluie de Feuilles",
+    "type": "grass",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des feuilles tranchantes. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "great_sap",
+    "name": "Grande Sève",
+    "type": "grass",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "drain",
+      "fraction": 0.5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Aspire la sève vitale de la cible. Le lanceur récupère la moitié des dégâts infligés.",
+    "machine": "DT18"
+  },
+  {
+    "id": "chloro_beam",
+    "name": "Rayon Chlorophylle",
+    "type": "grass",
+    "category": "special",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "charge",
+      "skipIn": "sun"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Absorbe la lumière au premier tour, frappe au second. Immédiat sous le soleil.",
+    "machine": "DT19"
+  },
+  {
+    "id": "petal_whirl",
+    "name": "Tourbillon de Pétales",
+    "type": "grass",
+    "category": "special",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "rampage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un tourbillon de pétales pendant 2 à 3 tours, puis le lanceur devient confus.",
+    "machine": null
+  },
+  {
+    "id": "hungry_seed",
+    "name": "Semence Vorace",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "leechSeed"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Plante une graine qui draine 1/8 des PV max de la cible à chaque tour.",
+    "machine": null
+  },
+  {
+    "id": "slumber_pollen",
+    "name": "Pollen Dormant",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": 75,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "powder"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "slp"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un pollen qui endort la cible.",
+    "machine": null
+  },
+  {
+    "id": "stiff_spores",
+    "name": "Spores Figeantes",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": 75,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "powder"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des spores qui paralysent la cible.",
+    "machine": null
+  },
+  {
+    "id": "rising_sap",
+    "name": "Sève Montante",
+    "type": "grass",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1,
+        "spa": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "La sève monte en flèche. Augmente l'Attaque et l'Attaque Spéciale.",
+    "machine": null
+  },
+  {
+    "id": "reap",
+    "name": "Fauchage",
+    "type": "grass",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 95,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une coupe nette. Hors combat, permet de couper les arbustes.",
+    "machine": "DE01"
+  },
+  {
+    "id": "bramble_strike",
+    "name": "Coup de Ronce",
+    "type": "grass",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des ronces épaisses s'abattent sur la cible.",
+    "machine": null
+  },
+  {
+    "id": "tingle",
+    "name": "Picotement",
+    "type": "electric",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une petite décharge. Peut paralyser.",
+    "machine": null
+  },
+  {
+    "id": "volt_strike",
+    "name": "Frappe Voltaïque",
+    "type": "electric",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact",
+      "punch"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un coup chargé d'électricité. Peut paralyser.",
+    "machine": null
+  },
+  {
+    "id": "electric_arc",
+    "name": "Arc Électrique",
+    "type": "electric",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un arc électrique puissant. Peut paralyser.",
+    "machine": "DT21"
+  },
+  {
+    "id": "sky_bolt",
+    "name": "Foudre Céleste",
+    "type": "electric",
+    "category": "special",
+    "power": 110,
+    "accuracy": 70,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": {
+      "rain": null,
+      "sun": 50
+    },
+    "description": "La foudre s'abat sur la cible. Peut paralyser. Infaillible sous la pluie, moins précise au soleil.",
+    "machine": "DT22"
+  },
+  {
+    "id": "numbing_field",
+    "name": "Champ Paralysant",
+    "type": "electric",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un champ électrique qui paralyse la cible.",
+    "machine": "DT41"
+  },
+  {
+    "id": "short_circuit",
+    "name": "Court-Circuit",
+    "type": "electric",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "recoil",
+      "fraction": 0.25
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une charge électrique. Le lanceur subit un quart des dégâts infligés.",
+    "machine": null
+  },
+  {
+    "id": "glow",
+    "name": "Lueur",
+    "type": "electric",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "acc": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un éclat aveuglant qui baisse la Précision de la cible. Hors combat, éclaire les grottes.",
+    "machine": "DE02"
+  },
+  {
+    "id": "biting_wind",
+    "name": "Bise Glacée",
+    "type": "ice",
+    "category": "special",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spe": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un vent glacial qui baisse la Vitesse de la cible.",
+    "machine": null
+  },
+  {
+    "id": "frost_bolt",
+    "name": "Trait de Givre",
+    "type": "ice",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "frz"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un trait de givre. Peut geler.",
+    "machine": "DT10"
+  },
+  {
+    "id": "whiteout",
+    "name": "Tempête Blanche",
+    "type": "ice",
+    "category": "special",
+    "power": 110,
+    "accuracy": 70,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "frz"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": {
+      "hail": null
+    },
+    "description": "Une tempête de neige. Peut geler. Infaillible sous la grêle.",
+    "machine": "DT11"
+  },
+  {
+    "id": "frost_claws",
+    "name": "Griffes de Givre",
+    "type": "ice",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "frz"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Des griffes couvertes de givre. Peut geler.",
+    "machine": null
+  },
+  {
+    "id": "polar_beam",
+    "name": "Faisceau Polaire",
+    "type": "ice",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "atk": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un faisceau aux couleurs polaires. Peut baisser l'Attaque.",
+    "machine": null
+  },
+  {
+    "id": "frost_veil",
+    "name": "Voile Givré",
+    "type": "ice",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "mist"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un voile de givre protège le camp du lanceur des baisses de stats pendant 5 tours.",
+    "machine": null
+  },
+  {
+    "id": "neutral_mist",
+    "name": "Brume Neutre",
+    "type": "ice",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "haze"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une brume qui annule toutes les modifications de stats sur le terrain.",
+    "machine": null
+  },
+  {
+    "id": "sleet",
+    "name": "Grésil",
+    "type": "ice",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "weather",
+      "weather": "hail"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Fait tomber la grêle pendant 5 tours.",
+    "machine": "DT32"
+  },
+  {
+    "id": "chop",
+    "name": "Manchette",
+    "type": "fighting",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un coup du tranchant de la main. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "martial_leap",
+    "name": "Envolée Martiale",
+    "type": "fighting",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "crashOnMiss"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un coup de pied sauté. Si l'attaque échoue, le lanceur se blesse.",
+    "machine": null
+  },
+  {
+    "id": "sky_knee",
+    "name": "Genou Céleste",
+    "type": "fighting",
+    "category": "physical",
+    "power": 130,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "crashOnMiss"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un coup de genou bondissant. Si l'attaque échoue, le lanceur se blesse.",
+    "machine": null
+  },
+  {
+    "id": "brutal_throw",
+    "name": "Projection Brutale",
+    "type": "fighting",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 80,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "recoil",
+      "fraction": 0.25
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une projection au sol. Le lanceur subit un quart des dégâts infligés.",
+    "machine": "DT14"
+  },
+  {
+    "id": "grand_toss",
+    "name": "Grand Lancer",
+    "type": "fighting",
+    "category": "physical",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "levelDamage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Projette la cible très haut. Inflige des dégâts égaux au niveau du lanceur.",
+    "machine": "DT16"
+  },
+  {
+    "id": "backlash",
+    "name": "Retour de Bâton",
+    "type": "fighting",
+    "category": "physical",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": -5,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "counter"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Frappe en dernier et renvoie le double des dégâts physiques subis ce tour.",
+    "machine": "DT15"
+  },
+  {
+    "id": "shattering_fist",
+    "name": "Poing Fracassant",
+    "type": "fighting",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact",
+      "punch"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "def": -1
+      }
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Un poing qui peut baisser la Défense de la cible.",
+    "machine": "DT01"
+  },
+  {
+    "id": "push",
+    "name": "Poussée",
+    "type": "fighting",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une poussée colossale. Hors combat, permet de déplacer les rochers.",
+    "machine": "DE04"
+  },
+  {
+    "id": "martial_focus",
+    "name": "Concentration Martiale",
+    "type": "fighting",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1,
+        "def": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur gonfle ses muscles. Augmente l'Attaque et la Défense.",
+    "machine": null
+  },
+  {
+    "id": "venom_sting",
+    "name": "Aiguillon Vénéneux",
+    "type": "poison",
+    "category": "physical",
+    "power": 20,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un aiguillon empoisonné. Peut empoisonner.",
+    "machine": null
+  },
+  {
+    "id": "acid_spit",
+    "name": "Crachat Acide",
+    "type": "poison",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spd": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un crachat corrosif. Peut baisser la Défense Spéciale.",
+    "machine": null
+  },
+  {
+    "id": "toxic_ooze",
+    "name": "Vase Toxique",
+    "type": "poison",
+    "category": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Projette une vase nocive. Peut empoisonner.",
+    "machine": null
+  },
+  {
+    "id": "toxic_deluge",
+    "name": "Déluge Toxique",
+    "type": "poison",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un torrent de boue toxique. Peut empoisonner.",
+    "machine": "DT46"
+  },
+  {
+    "id": "venom_point",
+    "name": "Pointe Venimeuse",
+    "type": "poison",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Une frappe d'une pointe empoisonnée. Peut empoisonner.",
+    "machine": null
+  },
+  {
+    "id": "acrid_cloud",
+    "name": "Nuage Âcre",
+    "type": "poison",
+    "category": "special",
+    "power": 30,
+    "accuracy": 70,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": 40,
+    "weatherAccuracy": null,
+    "description": "Une fumée âcre. Peut empoisonner.",
+    "machine": null
+  },
+  {
+    "id": "noxious_gas",
+    "name": "Gaz Nocif",
+    "type": "poison",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 40,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un gaz qui empoisonne la cible.",
+    "machine": null
+  },
+  {
+    "id": "creeping_venom",
+    "name": "Venin Lent",
+    "type": "poison",
+    "category": "status",
+    "power": null,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "tox"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un venin qui empoisonne gravement : les dégâts augmentent à chaque tour.",
+    "machine": "DT04"
+  },
+  {
+    "id": "venom_spores",
+    "name": "Spores Vénéneuses",
+    "type": "poison",
+    "category": "status",
+    "power": null,
+    "accuracy": 75,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "powder"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "psn"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des spores qui empoisonnent la cible.",
+    "machine": null
+  },
+  {
+    "id": "dust_eyes",
+    "name": "Poudre aux Yeux",
+    "type": "ground",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "acc": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Projette du sable dans les yeux. Baisse la Précision de la cible.",
+    "machine": null
+  },
+  {
+    "id": "skipping_stone",
+    "name": "Pierre Ricochet",
+    "type": "ground",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "multiHit",
+      "min": 2,
+      "max": 2
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une pierre qui ricoche et frappe deux fois.",
+    "machine": null
+  },
+  {
+    "id": "burrow",
+    "name": "Galerie",
+    "type": "ground",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "charge",
+      "invulnerable": "underground"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur creuse au premier tour (il est alors intouchable), puis surgit au second.",
+    "machine": "DT25"
+  },
+  {
+    "id": "major_quake",
+    "name": "Secousse Majeure",
+    "type": "ground",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un tremblement de terre. Puissance doublée contre une cible cachée dans une galerie.",
+    "machine": "DT23"
+  },
+  {
+    "id": "gaping_rift",
+    "name": "Faille Béante",
+    "type": "ground",
+    "category": "physical",
+    "power": null,
+    "accuracy": 30,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "ohko"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Ouvre une faille qui engloutit la cible : K.O. en un seul coup.",
+    "machine": "DT24"
+  },
+  {
+    "id": "simoom",
+    "name": "Simoun",
+    "type": "ground",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "weather",
+      "weather": "sand"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Soulève une tempête de sable pendant 5 tours.",
+    "machine": "DT42"
+  },
+  {
+    "id": "mud_shovel",
+    "name": "Pelletée de Boue",
+    "type": "ground",
+    "category": "special",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spe": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Projette de la boue qui baisse la Vitesse de la cible.",
+    "machine": null
+  },
+  {
+    "id": "gust_hit",
+    "name": "Coup de Vent",
+    "type": "flying",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une rafale soulevée à coups d'ailes.",
+    "machine": null
+  },
+  {
+    "id": "beak_jab",
+    "name": "Coup de Bec",
+    "type": "flying",
+    "category": "physical",
+    "power": 35,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un coup de bec rapide.",
+    "machine": null
+  },
+  {
+    "id": "wing_beat",
+    "name": "Coup d'Aile",
+    "type": "flying",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Frappe la cible du plat de l'aile.",
+    "machine": null
+  },
+  {
+    "id": "piercing_dive",
+    "name": "Piqué Perçant",
+    "type": "flying",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un piqué en vrille, bec en avant.",
+    "machine": null
+  },
+  {
+    "id": "sky_plunge",
+    "name": "Chute Céleste",
+    "type": "flying",
+    "category": "physical",
+    "power": 140,
+    "accuracy": 90,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [],
+    "effect": {
+      "kind": "charge"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Prend de la hauteur au premier tour, plonge au second. Taux de critique élevé.",
+    "machine": "DT39"
+  },
+  {
+    "id": "take_flight",
+    "name": "Envol",
+    "type": "flying",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "charge",
+      "invulnerable": "air"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "S'envole au premier tour (intouchable), frappe au second. Hors combat, permet de voyager.",
+    "machine": "DE05"
+  },
+  {
+    "id": "squall",
+    "name": "Bourrasque",
+    "type": "flying",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "roar"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une bourrasque qui chasse l'adversaire. Met fin aux combats sauvages.",
+    "machine": "DT03"
+  },
+  {
+    "id": "mirror_echo",
+    "name": "Écho Inversé",
+    "type": "flying",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "mirrorMove"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Renvoie la dernière attaque utilisée par la cible.",
+    "machine": null
+  },
+  {
+    "id": "streamline",
+    "name": "Aérodynamisme",
+    "type": "flying",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "spe": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur affine sa silhouette. Augmente beaucoup la Vitesse.",
+    "machine": null
+  },
+  {
+    "id": "mind_wave",
+    "name": "Onde Mentale",
+    "type": "psychic",
+    "category": "special",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "confuse"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une onde psychique qui peut rendre confus.",
+    "machine": null
+  },
+  {
+    "id": "psychokinesis",
+    "name": "Psychokinésie",
+    "type": "psychic",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spd": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une puissante force mentale. Peut baisser la Défense Spéciale.",
+    "machine": "DT26"
+  },
+  {
+    "id": "erratic_wave",
+    "name": "Vague Erratique",
+    "type": "psychic",
+    "category": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "randomLevelDamage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une vague imprévisible : dégâts entre 0,5 et 1,5 fois le niveau du lanceur.",
+    "machine": null
+  },
+  {
+    "id": "dream_feast",
+    "name": "Festin Onirique",
+    "type": "psychic",
+    "category": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "drain",
+      "fraction": 0.5,
+      "requiresSleepingTarget": true
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Dévore les rêves d'une cible endormie. Le lanceur récupère la moitié des dégâts.",
+    "machine": "DT38"
+  },
+  {
+    "id": "spiral_gaze",
+    "name": "Regard Spiralé",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": 60,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "slp"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un regard hypnotique qui endort la cible.",
+    "machine": null
+  },
+  {
+    "id": "prism_hop",
+    "name": "Saut Prismatique",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "teleport"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur se téléporte et quitte un combat sauvage.",
+    "machine": null
+  },
+  {
+    "id": "blank_mind",
+    "name": "Esprit Vide",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "spd": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur fait le vide. Augmente beaucoup la Défense Spéciale.",
+    "machine": null
+  },
+  {
+    "id": "mental_wall",
+    "name": "Mur Mental",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "def": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une barrière mentale. Augmente beaucoup la Défense.",
+    "machine": null
+  },
+  {
+    "id": "prism_screen",
+    "name": "Écran Prisme",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "screen",
+      "screen": "light"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un écran prismatique qui réduit les dégâts spéciaux subis pendant 5 tours.",
+    "machine": "DT27"
+  },
+  {
+    "id": "mirror_wall",
+    "name": "Paroi Miroir",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "screen",
+      "screen": "reflect"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une paroi qui réduit les dégâts physiques subis pendant 5 tours.",
+    "machine": "DT30"
+  },
+  {
+    "id": "meditation",
+    "name": "Méditation",
+    "type": "psychic",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 40,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur médite. Augmente l'Attaque.",
+    "machine": null
+  },
+  {
+    "id": "mandibles",
+    "name": "Mandibules",
+    "type": "bug",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des mandibules qui se referment sur la cible.",
+    "machine": null
+  },
+  {
+    "id": "dart_salvo",
+    "name": "Salve de Dards",
+    "type": "bug",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "multiHit",
+      "min": 2,
+      "max": 5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Tire 2 à 5 dards d'affilée.",
+    "machine": null
+  },
+  {
+    "id": "sticky_thread",
+    "name": "Fil Collant",
+    "type": "bug",
+    "category": "status",
+    "power": null,
+    "accuracy": 95,
+    "pp": 40,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spe": -1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un fil collant qui baisse la Vitesse de la cible.",
+    "machine": null
+  },
+  {
+    "id": "suction",
+    "name": "Succion",
+    "type": "bug",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "drain",
+      "fraction": 0.5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Aspire les fluides de la cible. Le lanceur récupère la moitié des dégâts.",
+    "machine": null
+  },
+  {
+    "id": "buzz",
+    "name": "Bourdonnement",
+    "type": "bug",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spd": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Un bourdonnement assourdissant. Peut baisser la Défense Spéciale.",
+    "machine": "DT28"
+  },
+  {
+    "id": "razor_elytra",
+    "name": "Élytres Tranchants",
+    "type": "bug",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des élytres coupants comme des lames. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "stone_toss",
+    "name": "Jet de Pierres",
+    "type": "rock",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Lance une pierre sur la cible.",
+    "machine": null
+  },
+  {
+    "id": "rockfall",
+    "name": "Chute de Pierres",
+    "type": "rock",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "flinch"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Fait tomber des rochers. Peut apeurer la cible.",
+    "machine": "DT43"
+  },
+  {
+    "id": "flint_blade",
+    "name": "Lame de Silex",
+    "type": "rock",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des éclats de silex acérés. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "fossil_echo",
+    "name": "Écho Fossile",
+    "type": "rock",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 5,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1,
+        "def": 1,
+        "spa": 1,
+        "spd": 1,
+        "spe": 1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une force venue des âges anciens. Peut augmenter toutes les stats du lanceur.",
+    "machine": null
+  },
+  {
+    "id": "prism_shards",
+    "name": "Éclats de Prisme",
+    "type": "rock",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "confuse"
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Des éclats de cristal qui troublent la vue. Peut rendre confus.",
+    "machine": null
+  },
+  {
+    "id": "spectral_touch",
+    "name": "Caresse Spectrale",
+    "type": "ghost",
+    "category": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un contact glacé venu d'outre-tombe. Peut paralyser.",
+    "machine": null
+  },
+  {
+    "id": "night_veil",
+    "name": "Voile de Nuit",
+    "type": "ghost",
+    "category": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "levelDamage"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un voile d'ombre qui inflige des dégâts égaux au niveau du lanceur.",
+    "machine": null
+  },
+  {
+    "id": "misleading_halo",
+    "name": "Halo Égarant",
+    "type": "ghost",
+    "category": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "confuse"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une lueur trompeuse qui rend la cible confuse.",
+    "machine": null
+  },
+  {
+    "id": "spectral_orb",
+    "name": "Orbe Spectral",
+    "type": "ghost",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spd": -1
+      }
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Une sphère d'ombre. Peut baisser la Défense Spéciale.",
+    "machine": "DT47"
+  },
+  {
+    "id": "grave_talons",
+    "name": "Serres d'Outre-Tombe",
+    "type": "ghost",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des serres spectrales. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "ancestral_ire",
+    "name": "Ire Ancestrale",
+    "type": "dragon",
+    "category": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "fixedDamage",
+      "amount": 40
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une colère ancienne qui inflige toujours 40 PV de dégâts.",
+    "machine": "DT20"
+  },
+  {
+    "id": "scale_talons",
+    "name": "Serres d'Écailles",
+    "type": "dragon",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Des griffes couvertes d'écailles dures.",
+    "machine": null
+  },
+  {
+    "id": "aurora_breath",
+    "name": "Souffle Aurore",
+    "type": "dragon",
+    "category": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "par"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Un souffle aux reflets d'aurore. Peut paralyser.",
+    "machine": null
+  },
+  {
+    "id": "dragon_rite",
+    "name": "Rite du Dragon",
+    "type": "dragon",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1,
+        "spe": 1
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une danse ancestrale. Augmente l'Attaque et la Vitesse.",
+    "machine": null
+  },
+  {
+    "id": "sly_fang",
+    "name": "Croc Sournois",
+    "type": "dark",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "flinch"
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Une morsure en traître. Peut apeurer la cible.",
+    "machine": null
+  },
+  {
+    "id": "crushing_jaw",
+    "name": "Mâchoire Brisante",
+    "type": "dark",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "def": -1
+      }
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Des mâchoires qui broient. Peut baisser la Défense.",
+    "machine": "DT48"
+  },
+  {
+    "id": "dusk_blade",
+    "name": "Lame Crépusculaire",
+    "type": "dark",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 1,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une lame d'ombre portée au crépuscule. Taux de critique élevé.",
+    "machine": null
+  },
+  {
+    "id": "sinister_wave",
+    "name": "Onde Sinistre",
+    "type": "dark",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "pulse"
+    ],
+    "effect": {
+      "kind": "flinch"
+    },
+    "effectChance": 20,
+    "weatherAccuracy": null,
+    "description": "Une pulsation de pensées noires. Peut apeurer la cible.",
+    "machine": null
+  },
+  {
+    "id": "scheme",
+    "name": "Complot",
+    "type": "dark",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "spa": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur ourdit un plan. Augmente beaucoup l'Attaque Spéciale.",
+    "machine": null
+  },
+  {
+    "id": "metal_slash",
+    "name": "Taillade Métallique",
+    "type": "steel",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 95,
+    "pp": 35,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "atk": 1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Des griffes de métal. Peut augmenter l'Attaque du lanceur.",
+    "machine": null
+  },
+  {
+    "id": "iron_mace",
+    "name": "Masse de Fer",
+    "type": "steel",
+    "category": "physical",
+    "power": 100,
+    "accuracy": 75,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "def": -1
+      }
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Un coup de masse. Peut baisser la Défense de la cible.",
+    "machine": null
+  },
+  {
+    "id": "brass_salvo",
+    "name": "Salve de Laiton",
+    "type": "steel",
+    "category": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "pulse"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spd": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une salve d'éclats de laiton. Peut baisser la Défense Spéciale.",
+    "machine": "DT49"
+  },
+  {
+    "id": "steel_ram",
+    "name": "Bélier d'Acier",
+    "type": "steel",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une charge tête la première, cornes d'acier en avant.",
+    "machine": null
+  },
+  {
+    "id": "plating",
+    "name": "Blindage",
+    "type": "steel",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "self",
+      "changes": {
+        "def": 2
+      }
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Le lanceur se couvre de plaques. Augmente beaucoup la Défense.",
+    "machine": null
+  },
+  {
+    "id": "clear_chime",
+    "name": "Chant Clair",
+    "type": "fairy",
+    "category": "special",
+    "power": 40,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "sound"
+    ],
+    "effect": null,
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un chant cristallin qui touche à coup sûr.",
+    "machine": null
+  },
+  {
+    "id": "stardust",
+    "name": "Poussière d'Étoile",
+    "type": "fairy",
+    "category": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "spa": -1
+      }
+    },
+    "effectChance": 30,
+    "weatherAccuracy": null,
+    "description": "Une pluie de poussière stellaire. Peut baisser l'Attaque Spéciale.",
+    "machine": "DT50"
+  },
+  {
+    "id": "dreamy_kiss",
+    "name": "Bise Rêveuse",
+    "type": "fairy",
+    "category": "status",
+    "power": null,
+    "accuracy": 75,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "status",
+      "status": "slp"
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Un baiser qui endort la cible.",
+    "machine": null
+  },
+  {
+    "id": "playful_shove",
+    "name": "Bourrade Joueuse",
+    "type": "fairy",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [
+      "contact"
+    ],
+    "effect": {
+      "kind": "statChange",
+      "target": "foe",
+      "changes": {
+        "atk": -1
+      }
+    },
+    "effectChance": 10,
+    "weatherAccuracy": null,
+    "description": "Une bourrade un peu trop enthousiaste. Peut baisser l'Attaque.",
+    "machine": null
+  },
+  {
+    "id": "moon_dew",
+    "name": "Rosée de Lune",
+    "type": "fairy",
+    "category": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "critStage": 0,
+    "flags": [],
+    "effect": {
+      "kind": "heal",
+      "fraction": 0.5
+    },
+    "effectChance": null,
+    "weatherAccuracy": null,
+    "description": "Une rosée lunaire qui rend la moitié des PV max.",
+    "machine": null
+  }
+]

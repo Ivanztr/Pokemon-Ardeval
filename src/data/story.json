@@ -1,0 +1,2943 @@
+{
+  "characters": {
+    "aubepine": "Pr. Aubépine",
+    "helene": "Hélène",
+    "leo": "Léo",
+    "kael": "Kaël",
+    "masked": "Homme masqué",
+    "sabine": "Sabine",
+    "torin": "Torin",
+    "nyx": "Nyx",
+    "fontaine": "Fontaine",
+    "ombre": "Ombre",
+    "police": "Policier",
+    "employe": "Employé",
+    "gaspard": "Gaspard",
+    "mila": "Mila",
+    "nerea": "Néréa",
+    "ivan": "Ivan Ohm",
+    "samira": "Samira",
+    "ignace": "Ignace",
+    "hilda": "Hilda",
+    "elio": "Elio",
+    "valerian": "Valérian",
+    "chercheur": "Chercheur",
+    "gamin": "Gamin",
+    "tilleul": "Pr. Tilleul",
+    "orion": "Orion",
+    "gardien": "Gardien",
+    "hote": "Hôte de la Ligue"
+  },
+  "events": [
+    {
+      "id": "a1-intro",
+      "on": "enter",
+      "map": "maison-joueur",
+      "if": "!flag:starter",
+      "steps": [
+        {
+          "curtain": "on"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Bonjour ! Bienvenue dans le monde des Pokémon !",
+            "Ces créatures vivent partout en Ardéval : dans les herbes, les grottes, les mers… et dans le cœur des gens.",
+            "Ici, chaque lien compte… et chaque badge aussi.",
+            "Mais dis-moi d’abord : comment t’appelles-tu ?"
+          ]
+        },
+        {
+          "cinematic": "nameEntry"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "{player}… Quel joli nom.",
+            "Ton aventure commence aujourd’hui. Je t’attends au labo de Clairpré !"
+          ]
+        },
+        {
+          "act": "Acte 1",
+          "title": "Le départ"
+        },
+        {
+          "curtain": "off"
+        },
+        {
+          "face": "helene",
+          "toward": "player"
+        },
+        {
+          "emote": "helene",
+          "kind": "!"
+        },
+        {
+          "say": "helene",
+          "text": [
+            "Ah, tu es enfin debout ! Tu parlais en dormant, tu sais.",
+            "La Professeure Aubépine a appelé ce matin : elle t’attend au labo.",
+            "Ton premier Pokémon… Je n’arrive pas à y croire. Tu as tellement grandi.",
+            "Viens me voir avant de partir, j’ai quelque chose pour toi."
+          ]
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "helene",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "!flag:gift:maison-joueur:helene",
+          "then": [
+            {
+              "say": "helene",
+              "text": [
+                "Tu pars à l’aventure ? Alors prends cette Canne.",
+                "Avec elle, tu trouveras des Pokémon au bord de l’eau."
+              ]
+            },
+            {
+              "flag": "gift:maison-joueur:helene"
+            },
+            {
+              "give": "old_rod"
+            },
+            {
+              "say": "helene",
+              "text": "Et repose-toi dans ton lit quand tu passes par ici. Ta chambre t’attendra toujours."
+            }
+          ],
+          "else": [
+            {
+              "if": "flag:postgame",
+              "then": [
+                {
+                  "say": "helene",
+                  "text": [
+                    "Ton père et moi, on rattrape le temps perdu.",
+                    "Il ronfle toujours autant, tu sais. Certaines choses ne changent pas."
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "if": "flag:ev:a3-helene",
+                  "then": [
+                    {
+                      "say": "helene",
+                      "text": [
+                        "Ton père était un homme bon. Ne laisse personne te dire le contraire.",
+                        "Ramène-le-moi, d’accord ? Et reviens, toi aussi."
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": "flag:ev:a1-port-azur",
+                      "then": [
+                        {
+                          "say": "helene",
+                          "text": [
+                            "La Team Éclipse ? On en parle aux informations, oui…",
+                            "…",
+                            "Tu as mangé, au moins ? Il reste de la tarte aux baies sur la table."
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "say": "helene",
+                          "text": [
+                            "Sois prudent sur les routes.",
+                            "Ton père aussi aimait partir à l’aventure… Un explorateur, toujours sur les chemins.",
+                            "Allez, file. Et dis bonjour à la Professeure de ma part."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "lab-aubepine",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "!flag:starter",
+          "then": [
+            {
+              "say": "aubepine",
+              "text": [
+                "Te voilà, {player} ! Trois Sphères t’attendent sur la table.",
+                "Choisis bien : ce sera ton partenaire pour la vie."
+              ]
+            }
+          ],
+          "else": [
+            {
+              "if": "badges:8",
+              "then": [
+                {
+                  "say": "aubepine",
+                  "text": [
+                    "Huit badges… Tous les huit.",
+                    "Tu ne peux pas savoir à quel point je suis fière de toi. Va. La Ligue t’attend."
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "if": "badges:1",
+                  "then": [
+                    {
+                      "if": "!flag:hint:lab-recoil",
+                      "then": [
+                        {
+                          "spawn": "ardelin",
+                          "look": "creature:63",
+                          "at": [
+                            8,
+                            2
+                          ],
+                          "facing": "left"
+                        },
+                        {
+                          "say": "",
+                          "text": "Un Pokémon du labo s’approche… puis recule d’un bond en voyant la Professeure."
+                        },
+                        {
+                          "emote": "ardelin",
+                          "kind": "…"
+                        },
+                        {
+                          "walk": "ardelin",
+                          "path": "r2",
+                          "speed": "fast"
+                        },
+                        {
+                          "despawn": "ardelin"
+                        },
+                        {
+                          "flag": "hint:lab-recoil"
+                        },
+                        {
+                          "say": "aubepine",
+                          "text": "Ne fais pas attention. Les Pokémon du labo sont un peu nerveux, ces temps-ci."
+                        }
+                      ]
+                    },
+                    {
+                      "say": "aubepine",
+                      "text": [
+                        "Montre-moi tes badges… {badges} déjà ! Magnifique.",
+                        "Plus que quelques-uns."
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "say": "aubepine",
+                      "text": [
+                        "Le premier badge t’attend à Roccabrune, chez Gaspard.",
+                        "Il n’est pas commode, mais il est juste. Montre-lui ce que {partner} sait faire."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a1-rival",
+      "on": "auto",
+      "map": "labo-aubepine",
+      "if": "flag:starter",
+      "steps": [
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "say": "leo",
+          "text": "Enfin ! À mon tour !"
+        },
+        {
+          "walk": "leo",
+          "path": "l1"
+        },
+        {
+          "face": "leo",
+          "dir": "up"
+        },
+        {
+          "say": "",
+          "text": "Léo prend une Sphère sur la table. C’est {rivalStarter} !"
+        },
+        {
+          "face": "aubepine",
+          "toward": "player"
+        },
+        {
+          "say": "aubepine",
+          "text": "Prends-en soin. Il t’aidera à aller là où je ne peux plus aller."
+        },
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "battle": "leo-1",
+          "rival": true,
+          "friendly": true,
+          "lost": [
+            {
+              "say": "leo",
+              "text": [
+                "Ha ! Un point pour moi !",
+                "Allez, fais pas cette tête. Entraîne-toi, et on remet ça."
+              ]
+            }
+          ]
+        },
+        {
+          "say": "aubepine",
+          "text": "Bien joué, tous les deux. Vous ferez de grands dresseurs."
+        },
+        {
+          "say": "leo",
+          "text": [
+            "Je file à Roccabrune !",
+            "Le premier badge sera pour moi, tu vas voir !"
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "d1 l1 d4 l1 d1",
+          "speed": "fast"
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a1-mines",
+      "on": "zone",
+      "if": "flag:starter",
+      "steps": [
+        {
+          "spawn": "lino",
+          "look": "ombre",
+          "at": [
+            11,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "spawn": "maelle",
+          "look": "ombre_f",
+          "at": [
+            12,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "camera": [
+            11,
+            10
+          ]
+        },
+        {
+          "say": "ombre",
+          "text": "Plus vite ! On remplit les sacs de Prismite et on file avant la relève !"
+        },
+        {
+          "emote": "maelle",
+          "kind": "!"
+        },
+        {
+          "face": "lino",
+          "dir": "down"
+        },
+        {
+          "face": "maelle",
+          "dir": "down"
+        },
+        {
+          "say": "ombre",
+          "text": "Hé ! Il y a un gamin qui nous regarde !"
+        },
+        {
+          "camera": "player"
+        },
+        {
+          "battle": "ombre-mines-lino"
+        },
+        {
+          "battle": "ombre-mines-maelle"
+        },
+        {
+          "say": "ombre",
+          "text": "On se replie ! Vite !"
+        },
+        {
+          "walk": "lino",
+          "path": "u3",
+          "speed": "fast"
+        },
+        {
+          "despawn": "lino"
+        },
+        {
+          "walk": "maelle",
+          "path": "l1 u3",
+          "speed": "fast"
+        },
+        {
+          "despawn": "maelle"
+        },
+        {
+          "spawn": "gaspard",
+          "look": "gaspard",
+          "at": [
+            11,
+            14
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "gaspard",
+          "path": "u1"
+        },
+        {
+          "say": "gaspard",
+          "text": [
+            "Par les roches de mes ancêtres ! Encore ces Ombres !",
+            "Ça fait trois fois ce mois-ci qu’ils pillent la Prismite de ma mine.",
+            "Depuis que Prismatech rachète tout ce qu’on extrait, les voleurs suivent l’odeur de l’argent…",
+            "Merci pour le coup de main. Si tu les recroises, ne leur laisse rien passer !"
+          ]
+        },
+        {
+          "walk": "gaspard",
+          "path": "d1"
+        },
+        {
+          "despawn": "gaspard"
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a1-leo-route3",
+      "on": "zone",
+      "if": "flag:ev:a1-rival",
+      "steps": [
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            8,
+            6
+          ],
+          "facing": "down"
+        },
+        {
+          "walk": "leo",
+          "path": "d4",
+          "speed": "fast"
+        },
+        {
+          "battle": "leo-2",
+          "rival": true
+        },
+        {
+          "say": "leo",
+          "text": [
+            "La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre, en ce moment.",
+            "Des Pokémon blessés, des bruits de machines… On se retrouve de l’autre côté !"
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "u4",
+          "speed": "fast"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a1-forage",
+      "on": "zone",
+      "if": "flag:starter",
+      "steps": [
+        {
+          "spawn": "arsene",
+          "look": "ombre",
+          "at": [
+            16,
+            12
+          ],
+          "facing": "left"
+        },
+        {
+          "spawn": "blesse1",
+          "look": "creature:16",
+          "at": [
+            13,
+            12
+          ]
+        },
+        {
+          "spawn": "blesse2",
+          "look": "creature:10",
+          "at": [
+            12,
+            12
+          ]
+        },
+        {
+          "camera": [
+            15,
+            12
+          ]
+        },
+        {
+          "say": "",
+          "text": [
+            "Derrière un arbuste, des cages portent un logo gravé : PRISMATECH.",
+            "Une Ombre s’acharne sur les serrures."
+          ]
+        },
+        {
+          "say": "ombre",
+          "text": "Tenez bon, les petits… Je vous sors de là."
+        },
+        {
+          "emote": "blesse1",
+          "kind": "!"
+        },
+        {
+          "camera": "player"
+        },
+        {
+          "say": "ombre",
+          "text": "Qui va là ?! Toi, tu restes où tu es !"
+        },
+        {
+          "battle": "ombre-foret-arsene"
+        },
+        {
+          "camera": [
+            15,
+            12
+          ]
+        },
+        {
+          "say": "",
+          "text": "L’Ombre fait sauter les serrures. Les Pokémon blessés filent se cacher dans les fourrés."
+        },
+        {
+          "despawn": "blesse1"
+        },
+        {
+          "despawn": "blesse2"
+        },
+        {
+          "despawn": "arsene"
+        },
+        {
+          "camera": "player"
+        },
+        {
+          "say": "",
+          "text": "Un voleur qui libère des Pokémon… Pourquoi ?"
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a1-port-azur",
+      "on": "auto",
+      "map": "port-azur",
+      "if": "flag:beat:nerea",
+      "steps": [
+        {
+          "flash": "red",
+          "times": 2
+        },
+        {
+          "shake": 400
+        },
+        {
+          "say": "",
+          "text": "Une sirène hurle dans tout le port !"
+        },
+        {
+          "walk": "player",
+          "path": "d1"
+        },
+        {
+          "spawn": "kael",
+          "look": "kael_masked",
+          "at": [
+            24,
+            6
+          ],
+          "facing": "left"
+        },
+        {
+          "spawn": "noe",
+          "look": "ombre",
+          "at": [
+            25,
+            6
+          ],
+          "facing": "left"
+        },
+        {
+          "spawn": "sacha",
+          "look": "ombre_f",
+          "at": [
+            26,
+            6
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "kael",
+          "path": "l8",
+          "speed": "fast"
+        },
+        {
+          "walk": "noe",
+          "path": "l8",
+          "speed": "fast"
+        },
+        {
+          "walk": "sacha",
+          "path": "l8",
+          "speed": "fast"
+        },
+        {
+          "spawn": "nerea",
+          "look": "nerea",
+          "at": [
+            13,
+            4
+          ],
+          "facing": "down"
+        },
+        {
+          "say": "nerea",
+          "text": [
+            "Arrêtez-les ! Ils ont forcé le coffre de l’arène !",
+            "Les Badges Marée de réserve… ils ont tout pris !",
+            "Tes Pokémon sortent à peine de notre combat… Tiens, de quoi les remettre d’aplomb !"
+          ]
+        },
+        {
+          "heal": true
+        },
+        {
+          "say": "masked",
+          "text": "Ombres. Occupez-vous du gamin."
+        },
+        {
+          "battle": "ombre-port-azur-noe"
+        },
+        {
+          "battle": "ombre-port-azur-sacha"
+        },
+        {
+          "walk": "kael",
+          "path": "l2"
+        },
+        {
+          "face": "kael",
+          "toward": "player"
+        },
+        {
+          "say": "masked",
+          "text": [
+            "Tu te bats bien. Trop bien, même.",
+            "…"
+          ]
+        },
+        {
+          "say": "",
+          "text": "L’homme masqué fixe longuement {partner}… puis baisse la main sans donner d’ordre."
+        },
+        {
+          "say": "masked",
+          "text": "Rentre chez toi, gamin. Tu ne sais pas pour qui tu travailles."
+        },
+        {
+          "walk": "sacha",
+          "path": "r8",
+          "speed": "fast"
+        },
+        {
+          "despawn": "sacha"
+        },
+        {
+          "walk": "noe",
+          "path": "r8",
+          "speed": "fast"
+        },
+        {
+          "despawn": "noe"
+        },
+        {
+          "walk": "kael",
+          "path": "r10",
+          "speed": "fast"
+        },
+        {
+          "despawn": "kael"
+        },
+        {
+          "say": "nerea",
+          "text": [
+            "Ils filent vers le large… Je préviens la garde côtière.",
+            "Sans toi, ils auraient vidé toute l’arène. Merci !"
+          ]
+        },
+        {
+          "despawn": "nerea"
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            13,
+            11
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "aubepine",
+          "path": "u5"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "{player} ! J’ai entendu la sirène depuis le ponton. Tu n’as rien ?",
+            "Laisse-moi d’abord m’occuper de tes Pokémon. Voilà… Il faut qu’ils restent en forme. C’est important, pour la suite.",
+            "Ces Ombres veulent les badges… Raison de plus pour que tu les gagnes tous, les uns après les autres.",
+            "Tiens. Je les gardais pour le bon moment."
+          ]
+        },
+        {
+          "heal": true
+        },
+        {
+          "give": "prism_bracelet"
+        },
+        {
+          "starterGems": "own"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Le Bracelet Prisme, et la Gemme de ton {starter}.",
+            "Quand votre lien sera assez fort, ils lui permettront de s’éveiller en plein combat.",
+            "Il te faut tous les badges. Je crois en toi, vraiment."
+          ]
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            20,
+            6
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "leo",
+          "path": "l6",
+          "speed": "fast"
+        },
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "battle": "leo-3",
+          "rival": true
+        },
+        {
+          "say": "aubepine",
+          "text": "Allons, Léo. Chaque chose en son temps."
+        },
+        {
+          "say": "leo",
+          "text": "… Ouais. Chaque chose en son temps."
+        },
+        {
+          "walk": "leo",
+          "path": "r6",
+          "speed": "fast"
+        },
+        {
+          "despawn": "leo"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Ne lui en veux pas. Il a toujours voulu être le premier.",
+            "Prochaine étape : Voltaria, la ville de la lumière. J’ai hâte de voir ça."
+          ]
+        },
+        {
+          "walk": "aubepine",
+          "path": "d5"
+        },
+        {
+          "despawn": "aubepine"
+        }
+      ],
+      "file": "act1"
+    },
+    {
+      "id": "a2-voltaria-show",
+      "on": "enter",
+      "map": "voltaria",
+      "if": "flag:ev:a1-port-azur",
+      "steps": [
+        {
+          "act": "Acte 2",
+          "title": "La fausse piste"
+        },
+        {
+          "spawn": "fontaine",
+          "look": "fontaine",
+          "at": [
+            6,
+            6
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "garde1",
+          "look": "guard_prisma",
+          "at": [
+            5,
+            6
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "garde2",
+          "look": "guard_prisma",
+          "at": [
+            7,
+            6
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "foule1",
+          "look": "man",
+          "at": [
+            7,
+            7
+          ],
+          "facing": "up"
+        },
+        {
+          "spawn": "foule2",
+          "look": "girl",
+          "at": [
+            9,
+            7
+          ],
+          "facing": "up"
+        },
+        {
+          "camera": [
+            7,
+            7
+          ]
+        },
+        {
+          "say": "fontaine",
+          "text": [
+            "Mesdames et messieurs, chers habitants de Voltaria !",
+            "Prismatech est fière de vous présenter le Projet Prisme : une énergie propre et inépuisable, tirée de la Prismite d’Ardéval !",
+            "Dans dix ans, plus une seule ville de la région ne manquera de lumière !"
+          ]
+        },
+        {
+          "spawn": "kael",
+          "look": "kael_masked",
+          "at": [
+            12,
+            7
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "kael",
+          "path": "l2"
+        },
+        {
+          "say": "masked",
+          "text": "Une énergie propre ? Demande donc aux gens de Brumemarais ce qu’ils en pensent, Fontaine."
+        },
+        {
+          "say": "",
+          "text": "Au cou de l’homme masqué brille un pendentif d’argent : une étoile à huit branches."
+        },
+        {
+          "say": "fontaine",
+          "text": "Encore vous ! Gardes, arrêtez cet homme !"
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "shake": 600
+        },
+        {
+          "say": "",
+          "text": [
+            "BOUM ! Une explosion retentit du côté de la centrale.",
+            "Toute la ville est plongée dans le noir."
+          ]
+        },
+        {
+          "curtain": "on"
+        },
+        {
+          "despawn": "kael"
+        },
+        {
+          "wait": 600
+        },
+        {
+          "curtain": "off"
+        },
+        {
+          "say": "",
+          "text": "Quand les lampes de secours se rallument, l’homme masqué a disparu."
+        },
+        {
+          "say": "fontaine",
+          "text": [
+            "La centrale ! Qu’on rétablisse le courant immédiatement !",
+            "Et qu’on retrouve ce terroriste ! La Team Éclipse ne s’en tirera pas comme ça !"
+          ]
+        },
+        {
+          "despawn": "fontaine"
+        },
+        {
+          "despawn": "garde1"
+        },
+        {
+          "despawn": "garde2"
+        },
+        {
+          "despawn": "foule1"
+        },
+        {
+          "despawn": "foule2"
+        },
+        {
+          "camera": "player"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-torin",
+      "on": "talk",
+      "steps": [
+        {
+          "battle": "torin-1"
+        },
+        {
+          "say": "torin",
+          "text": [
+            "Regarde où va l’argent de la Prismite, petit. Pas dans la poche des mineurs, ça, je te le garantis.",
+            "On se reverra."
+          ]
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "flag": "torin:fled"
+        },
+        {
+          "say": "",
+          "text": [
+            "Torin disparaît dans un nuage de fumée !",
+            "Les générateurs se remettent à ronronner. La lumière revient dans toute la ville."
+          ]
+        },
+        {
+          "spawn": "ivan",
+          "look": "ivan_ohm",
+          "at": [
+            16,
+            12
+          ],
+          "facing": "right"
+        },
+        {
+          "walk": "ivan",
+          "path": "r1"
+        },
+        {
+          "say": "ivan",
+          "text": [
+            "Le courant est revenu ! C’est toi qui as chassé ces voyous ? Bravo !",
+            "La police pense que quelqu’un, chez Prismatech, renseigne la Team Éclipse. Je l’aide à surveiller le siège.",
+            "Mon arène rouvrira quand cette histoire sera réglée. Promis !"
+          ]
+        },
+        {
+          "walk": "ivan",
+          "path": "l1",
+          "speed": "fast"
+        },
+        {
+          "despawn": "ivan"
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            16,
+            12
+          ],
+          "facing": "right"
+        },
+        {
+          "walk": "aubepine",
+          "path": "r1"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Ah, {player} ! J’étais en ville pour la conférence de Fontaine… Quelle frayeur.",
+            "Tu n’as rien ? Et tes badges ? Montre-moi…",
+            "Bien. Ils sont tous là. Garde-les précieusement."
+          ]
+        },
+        {
+          "walk": "aubepine",
+          "path": "l1"
+        },
+        {
+          "despawn": "aubepine"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-siege",
+      "on": "talk",
+      "steps": [
+        {
+          "say": "fontaine",
+          "text": [
+            "Qui vous a laissé monter ?! … Ah. Le jeune prodige des arènes.",
+            "Vous croyez que je suis mêlé à cette affaire ? Moi ? Prismatech éclaire cette région !"
+          ]
+        },
+        {
+          "say": "",
+          "text": [
+            "Sur le bureau, un dossier est resté ouvert : « Amplificateurs Prisme — essais sur Pokémon ».",
+            "Une lettre dépasse, signée simplement « la Direction scientifique »."
+          ]
+        },
+        {
+          "emote": "fontaine",
+          "kind": "!"
+        },
+        {
+          "say": "fontaine",
+          "text": [
+            "Ne touchez pas à ça ! Ce sont des documents confidentiels.",
+            "Sortez. Et oubliez ce que vous avez vu, dans votre propre intérêt."
+          ]
+        },
+        {
+          "say": "",
+          "text": "Fontaine transpire à grosses gouttes. Il cache quelque chose, c’est certain."
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-leo4",
+      "on": "auto",
+      "map": "voltaria",
+      "if": "badge:4",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "d1"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            12,
+            17
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "leo",
+          "path": "l6",
+          "speed": "fast"
+        },
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "say": "leo",
+          "text": "Attends, tes Pokémon sont à plat. Tiens, mes potions ! Je veux te battre en pleine forme."
+        },
+        {
+          "heal": true
+        },
+        {
+          "battle": "leo-4",
+          "rival": true
+        },
+        {
+          "say": "leo",
+          "text": [
+            "Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines de Prismite.",
+            "Si la Team Éclipse traîne là-bas, il faut aller voir. Toi d’abord : moi, je m’entraîne encore un peu !"
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "r6",
+          "speed": "fast"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-sabine",
+      "on": "enter",
+      "map": "brumemarais",
+      "if": "flag:ev:a2-siege",
+      "steps": [
+        {
+          "spawn": "ombre1",
+          "look": "ombre",
+          "at": [
+            17,
+            13
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "ombre2",
+          "look": "ombre_f",
+          "at": [
+            19,
+            13
+          ],
+          "facing": "down"
+        },
+        {
+          "camera": [
+            18,
+            13
+          ]
+        },
+        {
+          "say": "",
+          "text": "Deux Ombres distribuent des sachets d’herbes aux villageois."
+        },
+        {
+          "say": "ombre",
+          "text": "Tiens, petit. Une tisane pour ta mère. Ça calmera sa toux."
+        },
+        {
+          "say": "gamin",
+          "text": "Merci, m’sieur !"
+        },
+        {
+          "spawn": "sabine",
+          "look": "sabine",
+          "at": [
+            21,
+            12
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "sabine",
+          "path": "l1"
+        },
+        {
+          "say": "sabine",
+          "text": "Encore un curieux. Tu viens arrêter des gens qui soignent un village ?"
+        },
+        {
+          "camera": "player"
+        },
+        {
+          "say": "sabine",
+          "text": [
+            "Prismatech rejette ses boues de Prismite dans le marais depuis des années.",
+            "Les Pokémon fuient, les enfants toussent… et c’est nous qu’on pourchasse."
+          ]
+        },
+        {
+          "battle": "sabine-1"
+        },
+        {
+          "say": "sabine",
+          "text": "Tu veux la vérité ? Les morts, eux, ne mentent pas."
+        },
+        {
+          "give": "spectral_lens"
+        },
+        {
+          "say": "sabine",
+          "text": "Une Lentille Spectrale. Va à la Tour des Âmes. Les esprits du marais ont des choses à te montrer."
+        },
+        {
+          "say": "ombre",
+          "text": "Le chef parle souvent d’un gamin de Clairpré… Je me demande bien pourquoi."
+        },
+        {
+          "despawn": "sabine"
+        },
+        {
+          "despawn": "ombre1"
+        },
+        {
+          "despawn": "ombre2"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-nyx",
+      "on": "enter",
+      "map": "arene-cendrecime",
+      "if": "badge:5",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "u1"
+        },
+        {
+          "spawn": "nyx",
+          "look": "nyx",
+          "at": [
+            6,
+            12
+          ],
+          "facing": "up"
+        },
+        {
+          "spawn": "basile",
+          "look": "ombre",
+          "at": [
+            7,
+            12
+          ],
+          "facing": "up"
+        },
+        {
+          "say": "",
+          "text": "Des Ombres ont envahi l’arène ! Ignace leur barre la route de la forge."
+        },
+        {
+          "say": "ignace",
+          "text": "Bas les pattes ! Ces badges sont forgés pour les dresseurs, pas pour les voleurs !"
+        },
+        {
+          "face": "nyx",
+          "dir": "down"
+        },
+        {
+          "face": "basile",
+          "dir": "down"
+        },
+        {
+          "say": "nyx",
+          "text": "Oh. De la visite."
+        },
+        {
+          "battle": "ombre-cendrecime-basile"
+        },
+        {
+          "battle": "nyx-1"
+        },
+        {
+          "say": "nyx",
+          "text": "On se reverra, Clairpré."
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "despawn": "nyx"
+        },
+        {
+          "despawn": "basile"
+        },
+        {
+          "say": "",
+          "text": "Les Ombres s’éclipsent dans un nuage de cendres."
+        },
+        {
+          "say": "ignace",
+          "text": [
+            "HA ! Ils ont détalé comme des braises au vent !",
+            "Merci, gamin. Maintenant, monte me voir : on a un combat à finir !"
+          ]
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            7,
+            14
+          ],
+          "facing": "up"
+        },
+        {
+          "face": "player",
+          "dir": "down"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "{player} ! J’ai vu des silhouettes sombres sortir d’ici… Tu n’as rien ?",
+            "Tant mieux. Tu es si près du but, maintenant. Ne t’arrête pas."
+          ]
+        },
+        {
+          "despawn": "aubepine"
+        },
+        {
+          "face": "player",
+          "dir": "up"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-leo5",
+      "on": "auto",
+      "map": "cendrecime",
+      "if": "badge:6",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "d1"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            12,
+            6
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "leo",
+          "path": "l5 u1",
+          "speed": "fast"
+        },
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "say": "leo",
+          "text": "Pff, il fait une chaleur, ici ! Reprends ton souffle, et tes Pokémon aussi. Voilà. Maintenant, en garde !"
+        },
+        {
+          "heal": true
+        },
+        {
+          "battle": "leo-5",
+          "rival": true
+        },
+        {
+          "say": "leo",
+          "text": [
+            "Il y a un vieux labo abandonné sur l’Île Cendrée, à l’ouest. Grand-mère dit qu’il y a eu un accident, là-bas, il y a longtemps.",
+            "Vas-y. Moi, je préviens la police."
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "d1 r5",
+          "speed": "fast"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a2-kael",
+      "on": "enter",
+      "map": "labo-abandonne",
+      "if": "flag:ev:a2-leo5",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "u2"
+        },
+        {
+          "say": "",
+          "text": "Le labo est en ruine. Des carnets à moitié brûlés jonchent le sol."
+        },
+        {
+          "give": "burnt_journal"
+        },
+        {
+          "say": "",
+          "text": [
+            "Sur la couverture : « Journal de recherche — Projet M2. Directeur : ……… » Le nom est illisible.",
+            "Tu déchiffres quelques lignes : « …le sujet M2 a brisé ses liens. K. dit que nous sommes allés trop loin. »",
+            "« Je ne l’écouterai pas. Pas maintenant. Pas si près du but. »",
+            "Le reste est illisible."
+          ]
+        },
+        {
+          "spawn": "kael",
+          "look": "kael_masked",
+          "at": [
+            9,
+            2
+          ],
+          "facing": "left"
+        },
+        {
+          "face": "player",
+          "toward": "kael"
+        },
+        {
+          "battle": "kael-1"
+        },
+        {
+          "walk": "kael",
+          "path": "d2 l4"
+        },
+        {
+          "face": "kael",
+          "toward": "player"
+        },
+        {
+          "face": "player",
+          "toward": "kael"
+        },
+        {
+          "say": "",
+          "text": "L’homme masqué porte la main à son visage… et retire lentement son masque."
+        },
+        {
+          "setLook": "kael",
+          "look": "kael"
+        },
+        {
+          "emote": "player",
+          "kind": "!"
+        },
+        {
+          "say": "kael",
+          "text": [
+            "J’aurais voulu te le dire autrement.",
+            "Je suis ton père."
+          ]
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "say": "kael",
+          "text": [
+            "Arrête les badges, je t’en supplie.",
+            "Je ne peux pas t’en dire plus. Si je te dis tout, il te fera du mal."
+          ]
+        },
+        {
+          "walk": "kael",
+          "path": "d1 l1 d1"
+        },
+        {
+          "despawn": "kael"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            4,
+            6
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "leo",
+          "path": "u1"
+        },
+        {
+          "face": "player",
+          "dir": "down"
+        },
+        {
+          "say": "leo",
+          "text": [
+            "J’ai tout entendu… Ton père ? Le chef de la Team Éclipse ?",
+            "« Il te fera du mal »… Il parlait de Fontaine, c’est sûr. Ce type est derrière tout ça.",
+            "…",
+            "Hé. Je suis là, d’accord ?"
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "d1"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act2"
+    },
+    {
+      "id": "a3-helene",
+      "on": "enter",
+      "map": "maison-joueur",
+      "if": "flag:ev:a2-kael",
+      "steps": [
+        {
+          "act": "Acte 3",
+          "title": "Vérités cachées"
+        },
+        {
+          "walk": "player",
+          "path": "u2"
+        },
+        {
+          "face": "helene",
+          "toward": "player"
+        },
+        {
+          "say": "helene",
+          "text": "Te voilà… Tu en fais une tête. Qu’est-ce qui s’est passé ?"
+        },
+        {
+          "say": "",
+          "text": "Tu racontes tout : le labo de l’Île Cendrée, l’homme masqué… Kaël."
+        },
+        {
+          "emote": "helene",
+          "kind": "…"
+        },
+        {
+          "say": "helene",
+          "text": [
+            "Alors il te l’a dit.",
+            "Ton père travaillait avec la Professeure, il y a vingt ans. Un projet secret, sur l’Île Cendrée.",
+            "Un jour, il y a eu un accident. Une créature s’est échappée, et tout le monde l’a accusé.",
+            "Il est parti pour nous protéger. Il ne m’a jamais dit de qui.",
+            "Ton père était un homme bon. Ne laisse personne te dire le contraire."
+          ]
+        },
+        {
+          "flag": "act3"
+        },
+        {
+          "say": "helene",
+          "text": [
+            "Si tu veux comprendre, va voir Hilda, à Givrecime. Elle le connaissait bien.",
+            "Le téléphérique part de Cendrecime. Hilda t’attendra là-haut, j’en suis sûre."
+          ]
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-hilda",
+      "on": "auto",
+      "map": "arene-givrecime",
+      "if": "flag:beat:hilda & flag:act3",
+      "steps": [
+        {
+          "say": "hilda",
+          "text": [
+            "Kaël… Ton père, c’est ça ? Tu as ses yeux.",
+            "On l’a accusé d’avoir créé une créature monstrueuse, Mewtwo, dans le labo de l’Île Cendrée. Je n’y ai jamais cru.",
+            "Il venait s’entraîner ici, autrefois, avec un garçon qui montait toujours plus haut… Lui aussi a disparu un jour, sans un mot.",
+            "Écoute. La Team Éclipse vise les réserves de Prismite : aux Pics Orageux, au nord de Voltaria, et au Cœur du Volcan, près de Cendrecime.",
+            "Si tu veux comprendre ce que ton père cherche, va là-bas."
+          ]
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-pic-glace",
+      "on": "enter",
+      "map": "pic-glace",
+      "if": "flag:ev:a3-hilda",
+      "steps": [
+        {
+          "spawn": "nivealis",
+          "look": "creature:144",
+          "at": [
+            10,
+            1
+          ]
+        },
+        {
+          "camera": [
+            10,
+            2
+          ]
+        },
+        {
+          "say": "",
+          "text": "Un souffle glacé traverse la grotte…"
+        },
+        {
+          "emote": "nivealis",
+          "kind": "!"
+        },
+        {
+          "say": "",
+          "text": "Un Pokémon aux ailes de givre se pose sur la glace : Artikodin !"
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "despawn": "nivealis"
+        },
+        {
+          "say": "",
+          "text": "Il s’envole par une faille de la voûte. Peut-être reviendra-t-il quand le calme sera revenu sur Ardéval."
+        },
+        {
+          "camera": "player"
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-pics",
+      "on": "zone",
+      "if": "flag:act3",
+      "steps": [
+        {
+          "spawn": "sabine",
+          "look": "sabine",
+          "at": [
+            11,
+            1
+          ],
+          "facing": "down"
+        },
+        {
+          "face": "player",
+          "toward": "sabine"
+        },
+        {
+          "battle": "sabine-2"
+        },
+        {
+          "say": "",
+          "text": "Le ciel se déchire. Un éclair frappe le sommet !"
+        },
+        {
+          "flash": "white",
+          "times": 2
+        },
+        {
+          "shake": 500
+        },
+        {
+          "spawn": "fulgibex",
+          "look": "creature:145",
+          "at": [
+            13,
+            1
+          ]
+        },
+        {
+          "say": "",
+          "text": "Un Pokémon aux ailes de foudre apparaît dans la lumière : Électhor !"
+        },
+        {
+          "emote": "sabine",
+          "kind": "!"
+        },
+        {
+          "say": "sabine",
+          "text": "Même le gardien des Pics fuit cette région… Tu comprends, maintenant ?"
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "despawn": "fulgibex"
+        },
+        {
+          "say": "",
+          "text": "Électhor disparaît dans les nuages d’orage."
+        },
+        {
+          "say": "sabine",
+          "text": [
+            "On ne fera pas sauter la réserve aujourd’hui. Mais ça ne change rien.",
+            "À qui profitent les badges que tu collectionnes ? Pose-toi la question."
+          ]
+        },
+        {
+          "despawn": "sabine"
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-volcan",
+      "on": "zone",
+      "if": "flag:act3",
+      "steps": [
+        {
+          "spawn": "torin",
+          "look": "torin",
+          "at": [
+            10,
+            3
+          ],
+          "facing": "down"
+        },
+        {
+          "face": "player",
+          "toward": "torin"
+        },
+        {
+          "battle": "torin-2"
+        },
+        {
+          "say": "",
+          "text": "La roche gronde. Une silhouette ailée jaillit de la lave en fusion !"
+        },
+        {
+          "shake": 600
+        },
+        {
+          "spawn": "obsidours",
+          "look": "creature:146",
+          "at": [
+            10,
+            2
+          ]
+        },
+        {
+          "flash": "red"
+        },
+        {
+          "say": "",
+          "text": "Sulfura, le gardien du volcan, pousse un cri terrible."
+        },
+        {
+          "say": "torin",
+          "text": "Les foreuses de Prismatech l’ont réveillé… Voilà ce qu’ils font à cette terre."
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "despawn": "obsidours"
+        },
+        {
+          "say": "",
+          "text": "Sulfura s’envole dans une pluie de braises et disparaît."
+        },
+        {
+          "say": "torin",
+          "text": [
+            "Le jour où tu sauras pour qui tu te bats, tu comprendras.",
+            "Kaël n’a jamais voulu que tu sois mêlé à tout ça."
+          ]
+        },
+        {
+          "despawn": "torin"
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-celestia",
+      "on": "enter",
+      "map": "celestia",
+      "if": "badge:7 & flag:ev:a3-pics & flag:ev:a3-volcan",
+      "steps": [
+        {
+          "spawn": "nyx",
+          "look": "nyx",
+          "at": [
+            23,
+            7
+          ],
+          "facing": "down"
+        },
+        {
+          "camera": [
+            23,
+            7
+          ]
+        },
+        {
+          "say": "nyx",
+          "text": [
+            "Hé, Clairpré. T’arrives au bon moment.",
+            "Ce soir, Kaël monte dans la tour de Fontaine. Il veut des preuves. Des vraies.",
+            "Je ne te demande pas de nous rejoindre. Juste de monter voir par toi-même.",
+            "Tu as encore ton badge d’accès de Voltaria, non ? Il ouvre aussi les étages de cette tour."
+          ]
+        },
+        {
+          "walk": "nyx",
+          "path": "u1"
+        },
+        {
+          "despawn": "nyx"
+        },
+        {
+          "camera": "player"
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-tower",
+      "on": "zone",
+      "if": "flag:ev:a3-celestia",
+      "steps": [
+        {
+          "spawn": "kael",
+          "look": "kael",
+          "at": [
+            7,
+            3
+          ],
+          "facing": "left"
+        },
+        {
+          "spawn": "nyx",
+          "look": "nyx",
+          "at": [
+            8,
+            3
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "player",
+          "path": "u1"
+        },
+        {
+          "say": "kael",
+          "text": "{player} ?! Qu’est-ce que tu fais ici ?"
+        },
+        {
+          "say": "nyx",
+          "text": "C’est moi qui l’ai fait monter. Après tout, c’est son histoire aussi."
+        },
+        {
+          "face": "player",
+          "toward": "fontaine"
+        },
+        {
+          "battle": "fontaine"
+        },
+        {
+          "say": "kael",
+          "text": "C’est fini, Fontaine. Dis-leur qui te donne les ordres. Dis-le !"
+        },
+        {
+          "say": "fontaine",
+          "text": "Les ordres ? Personne ne me donne d’ordres ! Je… je…"
+        },
+        {
+          "flash": "red",
+          "times": 2
+        },
+        {
+          "say": "",
+          "text": "Des sirènes montent de la rue. Des bruits de bottes résonnent dans l’escalier."
+        },
+        {
+          "spawn": "police1",
+          "look": "police",
+          "at": [
+            10,
+            7
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "police1",
+          "path": "l5 u3",
+          "speed": "fast"
+        },
+        {
+          "spawn": "police2",
+          "look": "police",
+          "at": [
+            10,
+            7
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "police2",
+          "path": "l4 u2",
+          "speed": "fast"
+        },
+        {
+          "say": "police",
+          "text": [
+            "Police d’Ardéval ! Personne ne bouge !",
+            "Nous avons reçu un appel anonyme : le chef de la Team Éclipse se trouverait ici.",
+            "Gérald Fontaine, vous êtes en état d’arrestation pour mise en danger de la population.",
+            "Et vous, Kaël : sabotage, vols de badges et terrorisme. Suivez-nous."
+          ]
+        },
+        {
+          "face": "kael",
+          "toward": "player"
+        },
+        {
+          "say": "kael",
+          "text": [
+            "{player}… Fais attention à toi.",
+            "Ne fais confiance à personne. À personne."
+          ]
+        },
+        {
+          "curtain": "on"
+        },
+        {
+          "despawn": "kael"
+        },
+        {
+          "despawn": "police1"
+        },
+        {
+          "despawn": "police2"
+        },
+        {
+          "flag": "fontaine:arrested"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "curtain": "off"
+        },
+        {
+          "face": "nyx",
+          "toward": "player"
+        },
+        {
+          "say": "nyx",
+          "text": [
+            "Ils l’ont eu… Quelqu’un les a prévenus. Quelqu’un qui savait exactement où il serait ce soir.",
+            "Ce n’était pas toi, hein ? … Non. Je sais que non."
+          ]
+        },
+        {
+          "flash": "white"
+        },
+        {
+          "despawn": "nyx"
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            10,
+            7
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "aubepine",
+          "path": "l5 u3"
+        },
+        {
+          "face": "player",
+          "toward": "aubepine"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "{player} ! Je suis venue dès que j’ai appris la nouvelle…",
+            "Ton père, arrêté… Je suis désolée pour toi. Vraiment.",
+            "Mais certaines personnes ne méritent pas qu’on les écoute.",
+            "Elio t’attend au temple. Le dernier badge, {player}. Le dernier."
+          ]
+        },
+        {
+          "walk": "aubepine",
+          "path": "d3 r5"
+        },
+        {
+          "despawn": "aubepine"
+        },
+        {
+          "say": "",
+          "text": [
+            "Dès le lendemain, la nouvelle fait le tour d’Ardéval : Fontaine et le chef de la Team Éclipse sont sous les verrous.",
+            "Les journaux titrent « La fin des Éclipses ». Tout le monde pense que l’histoire est terminée."
+          ]
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "police-celestia",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "flag:ev:a3-tower",
+          "then": [
+            {
+              "say": "police",
+              "text": [
+                "L’appel anonyme de l’autre soir ? On a fini par le tracer.",
+                "Il venait d’une cabine de Clairpré. Bizarre, non ? Qui, là-bas, pouvait savoir où serait Kaël ?",
+                "Lui, on l’a transféré à la prison centrale. Fontaine reste ici en attendant son procès."
+              ]
+            }
+          ],
+          "else": [
+            {
+              "say": "police",
+              "text": [
+                "Rien à signaler à Célestia.",
+                "Enfin… à part les allées et venues autour de la tour Prismatech."
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a3-leo6",
+      "on": "auto",
+      "map": "celestia",
+      "if": "badge:8",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "d1"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            14,
+            7
+          ],
+          "facing": "left"
+        },
+        {
+          "walk": "leo",
+          "path": "l6",
+          "speed": "fast"
+        },
+        {
+          "face": "leo",
+          "toward": "player"
+        },
+        {
+          "say": "leo",
+          "text": "Huit badges. On y est. Soigne tout le monde, j’ai pris de quoi faire. Je veux qu’on se donne à fond."
+        },
+        {
+          "heal": true
+        },
+        {
+          "battle": "leo-6",
+          "rival": true
+        },
+        {
+          "say": "leo",
+          "text": [
+            "On se retrouve à l’entrée de la Route Victoire, au nord.",
+            "Cette fois, je ne retiendrai rien. Promis."
+          ]
+        },
+        {
+          "walk": "leo",
+          "path": "r6",
+          "speed": "fast"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act3"
+    },
+    {
+      "id": "a4-leo7",
+      "on": "zone",
+      "if": "flag:ev:a3-leo6 & item:league_pass",
+      "steps": [
+        {
+          "act": "Acte 4",
+          "title": "La Ligue"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            11,
+            1
+          ],
+          "facing": "down"
+        },
+        {
+          "face": "player",
+          "toward": "leo"
+        },
+        {
+          "battle": "leo-7",
+          "rival": true
+        },
+        {
+          "say": "leo",
+          "text": "Qu’est-ce que t’attends ? La Ligue est juste derrière !"
+        },
+        {
+          "despawn": "leo"
+        }
+      ],
+      "file": "act4"
+    },
+    {
+      "id": "a4-pantheon",
+      "on": "enter",
+      "map": "pantheon",
+      "if": "flag:beat:valerian",
+      "steps": [
+        {
+          "spawn": "valerian",
+          "look": "valerian",
+          "at": [
+            7,
+            8
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "player",
+          "path": "u2"
+        },
+        {
+          "walk": "valerian",
+          "path": "u2"
+        },
+        {
+          "say": "valerian",
+          "text": [
+            "Voici le Panthéon. Chaque Maître y laisse son nom, et celui de ses Pokémon.",
+            "Ce portrait voilé, là-bas ? C’est celui de mon prédécesseur. Il a demandé qu’on le couvre le jour de son départ. Personne ne sait pourquoi.",
+            "Approche du sceau, {player}. La légende dit que les huit badges réunis…"
+          ]
+        },
+        {
+          "walk": "player",
+          "path": "u5"
+        },
+        {
+          "say": "",
+          "text": "Devant toi, une porte scellée par une lumière tremblante. Huit creux en forme d’étoile y sont gravés."
+        },
+        {
+          "cinematic": "badgesRise"
+        },
+        {
+          "flag": "pantheon:open"
+        },
+        {
+          "say": "",
+          "text": [
+            "Les huit badges se fondent en une clé de lumière. Le sceau se dissout.",
+            "Clap… clap… clap."
+          ]
+        },
+        {
+          "face": "player",
+          "dir": "down"
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            6,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "aubepine",
+          "path": "u4"
+        },
+        {
+          "say": "aubepine",
+          "text": "Merci, mon enfant. Tu as fait exactement ce que j’attendais de toi."
+        },
+        {
+          "say": "valerian",
+          "text": "Professeure Aubépine ? Iris… qu’est-ce que vous faites ici ?"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Vingt ans. Vingt ans que j’attends ce moment.",
+            "Le Projet M2, sur l’Île Cendrée… c’était le mien. Mewtwo, c’est moi qui l’ai créé.",
+            "Kaël voulait tout arrêter. Alors, quand Mewtwo s’est échappé, j’ai fait en sorte que tout le monde l’accuse.",
+            "Fontaine ? Une marionnette. Son argent, ses usines, ses Amplificateurs… tout servait mes recherches.",
+            "Et l’appel anonyme qui a fait arrêter ton père à Célestia ? C’était moi aussi.",
+            "Il me fallait les huit badges, les fragments du Prisme. Seul un dresseur reconnu par les huit Champions pouvait les réunir.",
+            "Alors je t’ai donné un starter, un bracelet, des encouragements… Et tu as tout fait pour moi, sans jamais poser de question.",
+            "Il y a vingt ans, Mewtwo a tué toute mon équipe de recherche sous mes yeux. Tous. En quelques secondes.",
+            "J’ai vu ce qu’un Pokémon peut faire à des humains. Plus jamais.",
+            "Avec le Prisme reformé, je lancerai l’Onde Prisme : tous les Pokémon de la région en Éveil Forcé, obéissants, contrôlés.",
+            "Plus jamais un Pokémon ne fera de mal à un humain. Je ne fais que protéger le monde."
+          ]
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            6,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "leo",
+          "path": "u3",
+          "speed": "fast"
+        },
+        {
+          "say": "leo",
+          "text": "Grand-mère… dis-moi que c’est une blague. Dis-le !"
+        },
+        {
+          "face": "aubepine",
+          "dir": "down"
+        },
+        {
+          "say": "aubepine",
+          "text": "Léo. Rentre à la maison. Tu n’as rien à faire ici."
+        },
+        {
+          "say": "leo",
+          "text": "Non."
+        },
+        {
+          "face": "aubepine",
+          "dir": "up"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Le Sanctuaire m’attend. Ne me suivez pas.",
+            "Vous ne comprendriez pas. Personne n’a jamais compris."
+          ]
+        },
+        {
+          "flash": "prism"
+        },
+        {
+          "despawn": "aubepine"
+        },
+        {
+          "say": "",
+          "text": "La Professeure disparaît dans un éclat de lumière, au-delà du sceau brisé."
+        },
+        {
+          "walk": "leo",
+          "path": "u3"
+        },
+        {
+          "say": "leo",
+          "text": [
+            "Ma grand-mère… a fait arrêter ton père. Elle nous a menti. À toi, à moi, à tout le monde.",
+            "…",
+            "Je me bats avec toi."
+          ]
+        },
+        {
+          "say": "valerian",
+          "text": [
+            "Je préviens la police et les Champions. Allez-y, tous les deux.",
+            "Ardéval compte sur vous."
+          ]
+        },
+        {
+          "heal": true
+        }
+      ],
+      "file": "act4"
+    },
+    {
+      "id": "a4-sanctuaire",
+      "on": "enter",
+      "map": "sanctuaire-originel",
+      "if": "flag:ev:a4-pantheon",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "u1 r1 u3"
+        },
+        {
+          "spawn": "leo",
+          "look": "leo",
+          "at": [
+            5,
+            6
+          ],
+          "facing": "up"
+        },
+        {
+          "spawn": "aubepine",
+          "look": "professor",
+          "at": [
+            6,
+            3
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "syntherion",
+          "look": "creature:150",
+          "at": [
+            7,
+            2
+          ],
+          "facing": "down"
+        },
+        {
+          "spawn": "aurelys",
+          "look": "creature:151",
+          "at": [
+            6,
+            1
+          ]
+        },
+        {
+          "say": "",
+          "text": "Au fond du Sanctuaire, un petit Pokémon dort, roulé en boule dans la lumière : Mew."
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Te voilà. Évidemment.",
+            "Regarde-le dormir. Quand Mew s’éveillera, le Prisme sera complet… et l’Onde partira d’ici vers toute la région."
+          ]
+        },
+        {
+          "spawn": "kael",
+          "look": "kael",
+          "at": [
+            6,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "kael",
+          "path": "u1 r2 u2",
+          "speed": "fast"
+        },
+        {
+          "spawn": "nyx",
+          "look": "nyx",
+          "at": [
+            6,
+            9
+          ],
+          "facing": "up"
+        },
+        {
+          "walk": "nyx",
+          "path": "u1 r1 u2",
+          "speed": "fast"
+        },
+        {
+          "say": "nyx",
+          "text": [
+            "Désolée pour le retard. Il fallait bien que quelqu’un sorte ton père de sa cellule.",
+            "Kaël m’a sauvée, il y a longtemps. Toi, t’as encore le choix de le sauver."
+          ]
+        },
+        {
+          "say": "kael",
+          "text": [
+            "Aubépine. Arrête. Il est encore temps.",
+            "Ce qu’on a fait sur l’Île Cendrée… ne le refais pas à toute une région."
+          ]
+        },
+        {
+          "say": "aubepine",
+          "text": "Kaël. Toujours aussi naïf."
+        },
+        {
+          "battle": "aubepine"
+        },
+        {
+          "say": "aubepine",
+          "text": "Tu te bats bien. Mais lui ne se bat pas : il obéit."
+        },
+        {
+          "say": "kael",
+          "text": "Tes Pokémon tiennent à peine debout ! Vite, prends mes potions. Toutes."
+        },
+        {
+          "heal": true
+        },
+        {
+          "walk": "syntherion",
+          "path": "d1"
+        },
+        {
+          "battle": "syntherion-controle"
+        },
+        {
+          "say": "aubepine",
+          "text": "Puisqu’il le faut… Onde Prisme, maintenant !"
+        },
+        {
+          "cinematic": "prismWave"
+        },
+        {
+          "say": "",
+          "text": "Une onde rouge balaie le Sanctuaire. Tes Pokémon se figent, les yeux vides…"
+        },
+        {
+          "cinematic": "dawn"
+        },
+        {
+          "say": "",
+          "text": "Au fond du Sanctuaire, Mew ouvre les yeux."
+        },
+        {
+          "say": "aubepine",
+          "text": "Oui… Il s’éveille ! Le Prisme est complet. Plus rien ne peut arrêter l’Onde !"
+        },
+        {
+          "cinematic": "prismWave"
+        },
+        {
+          "say": "",
+          "text": "Tous tes Pokémon sont figés… Tous, sauf un."
+        },
+        {
+          "cinematic": "starterAwaken"
+        },
+        {
+          "say": "",
+          "text": [
+            "{partner} se dresse devant toi. Sans Bracelet, sans Gemme… il s’éveille de lui-même !",
+            "Sa lumière brise l’Onde Prisme en mille éclats."
+          ]
+        },
+        {
+          "say": "",
+          "text": "Mewtwo secoue la tête, comme au sortir d’un long cauchemar… puis s’enfuit à travers la voûte."
+        },
+        {
+          "despawn": "syntherion"
+        },
+        {
+          "say": "",
+          "text": "Partout dans la région, les Pokémon sont libérés. Mew regarde {partner}, puis toi… et se rendort paisiblement."
+        },
+        {
+          "despawn": "aurelys"
+        },
+        {
+          "say": "aubepine",
+          "text": [
+            "Ce lien…",
+            "C’est donc ça que je n’ai jamais voulu voir."
+          ]
+        },
+        {
+          "say": "leo",
+          "text": "Grand-mère…"
+        },
+        {
+          "run": "epilogue"
+        }
+      ],
+      "file": "act4"
+    },
+    {
+      "id": "epilogue",
+      "on": "call",
+      "steps": [
+        {
+          "curtain": "on"
+        },
+        {
+          "say": "",
+          "text": "La police d’Ardéval arrive peu après. Brisée, la Professeure Aubépine se rend sans un mot."
+        },
+        {
+          "say": "leo",
+          "text": [
+            "Je viendrai te voir, grand-mère. Chaque semaine.",
+            "Même si je ne sais pas encore quoi te dire."
+          ]
+        },
+        {
+          "teleport": "maison-joueur",
+          "at": [
+            5,
+            6
+          ],
+          "facing": "up"
+        },
+        {
+          "spawn": "kael",
+          "look": "kael",
+          "at": [
+            6,
+            4
+          ],
+          "facing": "left"
+        },
+        {
+          "curtain": "off"
+        },
+        {
+          "say": "kael",
+          "text": "Je suis rentré. Pour de bon, cette fois."
+        },
+        {
+          "face": "helene",
+          "toward": "kael"
+        },
+        {
+          "say": "helene",
+          "text": [
+            "Tu en as mis, du temps.",
+            "…",
+            "Bienvenue à la maison, Kaël."
+          ]
+        },
+        {
+          "face": "kael",
+          "toward": "player"
+        },
+        {
+          "say": "kael",
+          "text": "{player}. Tu as tenu bon quand je n’étais pas là. Je ne l’oublierai jamais."
+        },
+        {
+          "curtain": "on"
+        },
+        {
+          "despawn": "kael"
+        },
+        {
+          "say": "",
+          "text": [
+            "Grâce aux aveux d’Aubépine, Kaël est innocenté.",
+            "Dans les semaines qui suivent, la Team Éclipse rend les badges volés et devient les Gardiens du Prisme.",
+            "Sabine dépollue le marais de Brumemarais. Torin rouvre son dojo. Nyx veille sur la Tour des Âmes.",
+            "Léo rend visite à sa grand-mère chaque semaine. Elle ne dit presque rien. Mais elle l’écoute.",
+            "Et ton nom est gravé au Panthéon, juste à côté du portrait voilé."
+          ]
+        },
+        {
+          "cinematic": "credits"
+        },
+        {
+          "flag": "postgame"
+        },
+        {
+          "teleport": "maison-joueur",
+          "at": [
+            7,
+            1
+          ],
+          "facing": "down"
+        },
+        {
+          "wait": 600
+        },
+        {
+          "curtain": "off"
+        },
+        {
+          "face": "helene",
+          "toward": "player"
+        },
+        {
+          "say": "helene",
+          "text": [
+            "Bien dormi ? Ton père t’attend dehors, devant la maison.",
+            "Il dit qu’il a quelque chose à te donner… et une revanche à prendre."
+          ]
+        }
+      ],
+      "file": "act4"
+    },
+    {
+      "id": "pg-kael",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "!flag:pg:kael-gems",
+          "then": [
+            {
+              "say": "kael",
+              "text": [
+                "Ces Gemmes dormaient dans le labo d’Aubépine. Elles te reviennent.",
+                "Elle étudiait chaque starter qu’elle confiait aux enfants de Clairpré. Le tien n’a jamais été un hasard."
+              ]
+            },
+            {
+              "starterGems": "others"
+            },
+            {
+              "flag": "pg:kael-gems"
+            }
+          ]
+        },
+        {
+          "if": "flag:beat:kael-bonus",
+          "then": [
+            {
+              "say": "kael",
+              "text": [
+                "Merci d’avoir tenu bon, quand je n’étais pas là.",
+                "Va. Ardéval a encore des sommets à t’offrir."
+              ]
+            }
+          ],
+          "else": [
+            {
+              "choose": "Kaël : Un combat, toi et moi ? Sans retenue, cette fois.",
+              "yes": [
+                {
+                  "battle": "kael-bonus"
+                }
+              ],
+              "no": [
+                {
+                  "say": "kael",
+                  "text": "Quand tu veux. Je ne bouge plus d’ici."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "postgame"
+    },
+    {
+      "id": "pg-professeur",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "!flag:pg:tilleul",
+          "then": [
+            {
+              "say": "tilleul",
+              "text": [
+                "Ah, {player} ! Pr. Tilleul, enchanté. On m’a confié le labo de Clairpré.",
+                "Première décision : ouvrir les fenêtres. Deuxième décision : changer la plaque. On me la livre… un jour.",
+                "Et j’ai le meilleur assistant d’Ardéval. Léo classe les dossiers plus vite que moi !"
+              ]
+            },
+            {
+              "flag": "pg:tilleul"
+            }
+          ]
+        },
+        {
+          "if": "flag:legend",
+          "then": [
+            {
+              "say": "tilleul",
+              "text": [
+                "Mes instruments ont relevé un rayon de soleil au sommet du Mont Zénith. J’ai cru à une panne !",
+                "Orion, de retour à la Ligue… Et toi, une légende. Je vais devoir agrandir la plaque."
+              ]
+            }
+          ],
+          "else": [
+            {
+              "if": "flag:orion_open",
+              "then": [
+                {
+                  "say": "tilleul",
+                  "text": [
+                    "Le Mont Zénith ? Personne n’en a jamais relevé la carte. La grêle abîme tous les appareils.",
+                    "Il y a un vieux refuge à mi-chemin. Repose-toi là-bas avant de monter plus haut."
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "if": "flag:tour:complete & flag:league:won",
+                  "then": [
+                    {
+                      "say": "tilleul",
+                      "text": [
+                        "La Tournée et la Ligue revanche ? Toutes les deux ? Remarquable !",
+                        "Au fait : le gardien du téléphérique de Givrecime a appelé. Il demandait si tu avais « fini ton tour ». Il n’a rien voulu dire d’autre."
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": "flag:tour:complete",
+                      "then": [
+                        {
+                          "say": "tilleul",
+                          "text": "Les huit Champions, battus deux fois ! Il te reste la Ligue : parle à son hôte, au Plateau Aurore, et reprends ta place de Maître."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "say": "tilleul",
+                          "text": [
+                            "Les huit Champions lancent leur Tournée : chacun t’attend dans son arène pour une revanche, une fois par jour.",
+                            "La Ligue rouvre ses portes aussi. Et au Plateau Aurore, une tour s’est allumée… On y combat sans jamais se soigner !"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "postgame"
+    },
+    {
+      "id": "pg-gardien",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        {
+          "if": "flag:legend",
+          "then": [
+            {
+              "say": "gardien",
+              "text": [
+                "Trente ans que je garde cette gare. Trente ans que je regarde le sommet sans jamais le voir.",
+                "Et l’autre matin, il y avait du soleil dessus. Je suis resté là, comme un idiot, mon café à la main."
+              ]
+            }
+          ],
+          "else": [
+            {
+              "if": "flag:orion_open",
+              "then": [
+                {
+                  "say": "gardien",
+                  "text": [
+                    "La Route 24 est ouverte, au nord de la ville.",
+                    "Couvre-toi bien. Et arrête-toi au refuge : là-haut, il n’y a pas d’autre lit."
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "if": "flag:tour:complete & flag:league:won",
+                  "then": [
+                    {
+                      "emote": "gardien",
+                      "kind": "!"
+                    },
+                    {
+                      "say": "gardien",
+                      "text": [
+                        "Les huit Champions. Et la Ligue, encore une fois. Alors c’est toi.",
+                        "Je garde ce chemin depuis quinze ans. J’attendais quelqu’un comme toi. Et lui aussi.",
+                        "On dit qu’il t’attend depuis longtemps…"
+                      ]
+                    },
+                    {
+                      "flag": "orion_open"
+                    },
+                    {
+                      "say": "",
+                      "text": "Le gardien ouvre la barrière de la Route 24. Le chemin du Mont Zénith est libre."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "say": "gardien",
+                      "text": [
+                        "Je suis le gardien du téléphérique… et de la Route 24.",
+                        "Le sentier du Mont Zénith est fermé. Là-haut, la grêle ne cesse jamais."
+                      ]
+                    },
+                    {
+                      "if": "flag:postgame",
+                      "then": [
+                        {
+                          "say": "gardien",
+                          "text": "Fais d’abord la Tournée des huit Champions, puis la Ligue revanche. Après, on en reparlera, toi et moi."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "say": "gardien",
+                          "text": "Seul un dresseur d’exception, reconnu par tous les Champions, pourrait y monter."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "file": "postgame"
+    },
+    {
+      "id": "pg-orion",
+      "on": "zone",
+      "if": "flag:orion_open",
+      "steps": [
+        {
+          "walk": "player",
+          "path": "u",
+          "speed": "slow"
+        },
+        {
+          "wait": 1200
+        },
+        {
+          "face": "orion",
+          "toward": "player"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "say": "orion",
+          "text": "…"
+        },
+        {
+          "battle": "orion",
+          "lines": false
+        },
+        {
+          "face": "orion",
+          "toward": "player"
+        },
+        {
+          "face": "player",
+          "toward": "orion"
+        },
+        {
+          "wait": 800
+        },
+        {
+          "cinematic": "sunrise"
+        },
+        {
+          "say": "",
+          "text": [
+            "Pour la première fois, la neige s’arrête.",
+            "Orion lève les yeux vers le soleil. Puis il sourit."
+          ]
+        },
+        {
+          "say": "orion",
+          "text": "Tu as fait ce que je n’ai pas eu le courage de faire. Merci."
+        },
+        {
+          "say": "",
+          "text": "Il ouvre la main. Un éclat de lumière froide y brille encore."
+        },
+        {
+          "badge": 9
+        },
+        {
+          "say": "",
+          "text": "Un nouveau titre s’inscrit sur votre carte de dresseur : « Légende d’Ardéval »."
+        },
+        {
+          "curtain": "on"
+        },
+        {
+          "flag": "legend"
+        },
+        {
+          "say": "",
+          "text": "Ce soir-là, au Panthéon, quelqu’un retire un voile."
+        },
+        {
+          "cinematic": "portraitUnveiled"
+        },
+        {
+          "say": "",
+          "text": "Orion est redescendu du Mont Zénith. On dit qu’une fois par semaine, il accepte de combattre au Plateau Aurore."
+        },
+        {
+          "curtain": "off"
+        }
+      ],
+      "file": "postgame"
+    }
+  ]
+}

@@ -1,0 +1,8040 @@
+[
+  {
+    "id": "r1-gamin-theo",
+    "title": "Gamin",
+    "name": "Théo",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 19,
+        "level": 4,
+        "heldItem": null
+      },
+      {
+        "species": 16,
+        "level": 4,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Hé ! Tu viens de Clairpré ? Combat !"
+    ],
+    "defeat": [
+      "Déjà ?!"
+    ],
+    "after": [
+      "Je vais m’entraîner dans les herbes."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r1-fillette-lou",
+    "title": "Fillette",
+    "name": "Lou",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 29,
+        "level": 5,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ma Nidoran♀ est trop mignonne, tu vas voir !"
+    ],
+    "defeat": [
+      "Elle est quand même mignonne…"
+    ],
+    "after": [
+      "Les hautes herbes sont pleines de surprises."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r2-randonneur-marc",
+    "title": "Randonneur",
+    "name": "Marc",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 74,
+        "level": 6,
+        "heldItem": null
+      },
+      {
+        "species": 74,
+        "level": 7,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les cailloux, c’est la vie !"
+    ],
+    "defeat": [
+      "Je me suis pris un rocher."
+    ],
+    "after": [
+      "Les Mines sont juste au nord."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r2-gamin-hugo",
+    "title": "Gamin",
+    "name": "Hugo",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 21,
+        "level": 6,
+        "heldItem": null
+      },
+      {
+        "species": 27,
+        "level": 7,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mon Piafabec vole plus haut que toi !"
+    ],
+    "defeat": [
+      "Il a atterri…"
+    ],
+    "after": [
+      "Gaspard est trop fort pour moi."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "mines-mineur-joel",
+    "title": "Mineur",
+    "name": "Joël",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 74,
+        "level": 8,
+        "heldItem": null
+      },
+      {
+        "species": 66,
+        "level": 9,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Pas de visite sans casque !"
+    ],
+    "defeat": [
+      "Bon, garde le tien."
+    ],
+    "after": [
+      "On a entendu des voleurs dans les galeries…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "mines-mineur-rene",
+    "title": "Mineur",
+    "name": "René",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 41,
+        "level": 8,
+        "heldItem": null
+      },
+      {
+        "species": 50,
+        "level": 9,
+        "heldItem": null
+      },
+      {
+        "species": 74,
+        "level": 9,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ces galeries sont à nous !"
+    ],
+    "defeat": [
+      "Effondrement !"
+    ],
+    "after": [
+      "Les chariots t’emmènent plus loin, monte dedans."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "mines-randonneur-paul",
+    "title": "Randonneur",
+    "name": "Paul",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 35,
+        "level": 9,
+        "heldItem": null
+      },
+      {
+        "species": 95,
+        "level": 10,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu cherches les fossiles, toi aussi ?"
+    ],
+    "defeat": [
+      "Pas d’éboulement, j’espère."
+    ],
+    "after": [
+      "Un rocher bloque une galerie au fond. Il faudrait le pousser."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r3-scout-leon",
+    "title": "Petit Scout",
+    "name": "Léon",
+    "payout": 12,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 10,
+        "level": 8,
+        "heldItem": null
+      },
+      {
+        "species": 13,
+        "level": 8,
+        "heldItem": null
+      },
+      {
+        "species": 11,
+        "level": 9,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Regarde ma collection d’insectes !"
+    ],
+    "defeat": [
+      "Ils se sont envolés…"
+    ],
+    "after": [
+      "La forêt en est pleine."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r3-fillette-zoe",
+    "title": "Fillette",
+    "name": "Zoé",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 39,
+        "level": 9,
+        "heldItem": null
+      },
+      {
+        "species": 43,
+        "level": 9,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mes fleurs vont te piquer !"
+    ],
+    "defeat": [
+      "Elles ont perdu leurs pétales."
+    ],
+    "after": [
+      "Sylvebois sent bon la sève."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "foret-scout-tim",
+    "title": "Petit Scout",
+    "name": "Tim",
+    "payout": 12,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 11,
+        "level": 10,
+        "heldItem": null
+      },
+      {
+        "species": 14,
+        "level": 10,
+        "heldItem": null
+      },
+      {
+        "species": 46,
+        "level": 11,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Chut ! Tu fais fuir les insectes !"
+    ],
+    "defeat": [
+      "Ils sont partis…"
+    ],
+    "after": [
+      "On se perd vite, dans cette forêt."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "foret-botaniste-flore",
+    "title": "Botaniste",
+    "name": "Flore",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 43,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 69,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 48,
+        "level": 12,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ne marche pas sur les jeunes pousses !"
+    ],
+    "defeat": [
+      "Tu as la main verte."
+    ],
+    "after": [
+      "Un arbuste cache un passage, mais il faut savoir le couper."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "foret-scout-axel",
+    "title": "Petit Scout",
+    "name": "Axel",
+    "payout": 12,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 12,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 15,
+        "level": 12,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mes insectes ont mué, ils sont prêts !"
+    ],
+    "defeat": [
+      "Encore une mue à faire."
+    ],
+    "after": [
+      "Le forage de Prismatech fait un bruit terrible."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r4-pecheur-gaston",
+    "title": "Pêcheur",
+    "name": "Gaston",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 60,
+        "level": 15,
+        "heldItem": null
+      },
+      {
+        "species": 118,
+        "level": 15,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ça mord ! Ah non, c’est toi."
+    ],
+    "defeat": [
+      "J’ai perdu l’hameçon."
+    ],
+    "after": [
+      "Avec une bonne canne, la rivière est généreuse."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r4-fillette-ines",
+    "title": "Fillette",
+    "name": "Inès",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 16,
+        "level": 14,
+        "heldItem": null
+      },
+      {
+        "species": 114,
+        "level": 15,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu vas à la plage ? Moi aussi !"
+    ],
+    "defeat": [
+      "Bon voyage, alors."
+    ],
+    "after": [
+      "Port-Azur est au bout de la plage."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r4-gamin-noe",
+    "title": "Gamin",
+    "name": "Noé",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 48,
+        "level": 14,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 15,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mon Mimitoss lit dans tes pensées !"
+    ],
+    "defeat": [
+      "Il n’avait pas prévu ça."
+    ],
+    "after": [
+      "Les arbres de la rive sont très anciens."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r5-nageuse-marine",
+    "title": "Nageuse",
+    "name": "Marine",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 54,
+        "level": 17,
+        "heldItem": null
+      },
+      {
+        "species": 98,
+        "level": 17,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "L’eau est bonne ! Le combat aussi ?"
+    ],
+    "defeat": [
+      "Je retourne bronzer."
+    ],
+    "after": [
+      "Plus loin en mer, on trouve des créatures rares."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r5-gamin-enzo",
+    "title": "Gamin",
+    "name": "Enzo",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 21,
+        "level": 17,
+        "heldItem": null
+      },
+      {
+        "species": 52,
+        "level": 17,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mon Miaouss a volé ton goûter !"
+    ],
+    "defeat": [
+      "Il le rend…"
+    ],
+    "after": [
+      "La Championne de Port-Azur adore le surf."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r5-pecheur-loic",
+    "title": "Pêcheur",
+    "name": "Loïc",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 118,
+        "level": 18,
+        "heldItem": null
+      },
+      {
+        "species": 72,
+        "level": 19,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Rien ne mord aujourd’hui. Toi, peut-être ?"
+    ],
+    "defeat": [
+      "Toujours rien…"
+    ],
+    "after": [
+      "Le phare de Port-Azur a un gardien très gentil."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r6-marin-yves",
+    "title": "Marin",
+    "name": "Yves",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 84,
+        "level": 22,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ahoy ! Le pont tangue, tiens-toi bien !"
+    ],
+    "defeat": [
+      "Mal de mer…"
+    ],
+    "after": [
+      "Voltaria brille même la nuit."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r6-fillette-anna",
+    "title": "Fillette",
+    "name": "Anna",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 54,
+        "level": 21,
+        "heldItem": null
+      },
+      {
+        "species": 79,
+        "level": 22,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le vent du large me rend invincible !"
+    ],
+    "defeat": [
+      "Le vent a tourné."
+    ],
+    "after": [
+      "On dit que Voltaria ne dort jamais."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r6-gamin-sacha",
+    "title": "Gamin",
+    "name": "Sacha",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 52,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 84,
+        "level": 23,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu ne passeras pas le pont !"
+    ],
+    "defeat": [
+      "Bon, passe…"
+    ],
+    "after": [
+      "La centrale fait vibrer tout le pont."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r7-ouvrier-hector",
+    "title": "Ouvrier",
+    "name": "Hector",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 109,
+        "level": 28,
+        "heldItem": null
+      },
+      {
+        "species": 88,
+        "level": 28,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Zone de travaux ! Interdit aux enfants !"
+    ],
+    "defeat": [
+      "Bon, tu as le droit."
+    ],
+    "after": [
+      "Les Pics Orageux grondent tout le temps."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r7-scientifique-celia",
+    "title": "Scientifique",
+    "name": "Célia",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 81,
+        "level": 28,
+        "heldItem": null
+      },
+      {
+        "species": 20,
+        "level": 29,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Je mesure les orages. Toi, je te mesure aussi."
+    ],
+    "defeat": [
+      "Données insuffisantes."
+    ],
+    "after": [
+      "La foudre frappe souvent les mêmes falaises."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r8-ranger-maud",
+    "title": "Ranger",
+    "name": "Maud",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 23,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 44,
+        "level": 30,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le marais est malade. Tu le sens ?"
+    ],
+    "defeat": [
+      "Tu as du cœur."
+    ],
+    "after": [
+      "L’eau était claire, avant."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r8-medium-ezra",
+    "title": "Médium",
+    "name": "Ezra",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 47,
+        "level": 30,
+        "heldItem": null
+      },
+      {
+        "species": 48,
+        "level": 29,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les brumes parlent… elles disent : combat."
+    ],
+    "defeat": [
+      "Les brumes se dissipent."
+    ],
+    "after": [
+      "La Tour des Âmes est pleine de murmures."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r8-pecheur-basile",
+    "title": "Pêcheur",
+    "name": "Basile",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 61,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 61,
+        "level": 30,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les Têtarte aiment l’eau trouble."
+    ],
+    "defeat": [
+      "Ils préfèrent l’eau claire, en fait."
+    ],
+    "after": [
+      "Quelqu’un pollue le marais, j’en suis sûr."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "tour-medium-agathe",
+    "title": "Médium",
+    "name": "Agathe",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 92,
+        "level": 31,
+        "heldItem": null
+      },
+      {
+        "species": 92,
+        "level": 31,
+        "heldItem": null
+      },
+      {
+        "species": 93,
+        "level": 33,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les esprits t’observent…"
+    ],
+    "defeat": [
+      "Ils t’ont accepté."
+    ],
+    "after": [
+      "Plus haut, on ne voit plus rien sans lentille."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "tour-medium-silas",
+    "title": "Médium",
+    "name": "Silas",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 92,
+        "level": 32,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 32,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu entends les pleurs ?"
+    ],
+    "defeat": [
+      "Silence…"
+    ],
+    "after": [
+      "Les spectres du sommet ne se laissent pas voir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r9-randonneur-karim",
+    "title": "Randonneur",
+    "name": "Karim",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 27,
+        "level": 33,
+        "heldItem": null
+      },
+      {
+        "species": 50,
+        "level": 33,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Sans lunettes, tu serais aveugle ici !"
+    ],
+    "defeat": [
+      "Le sable m’est entré dans les yeux."
+    ],
+    "after": [
+      "L’oasis de Dunesol n’est plus très loin."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r9-archeologue-nadia",
+    "title": "Archéologue",
+    "name": "Nadia",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 104,
+        "level": 32,
+        "heldItem": null
+      },
+      {
+        "species": 84,
+        "level": 33,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Je cherche les ruines. Et toi, un combat ?"
+    ],
+    "defeat": [
+      "Je reprends mes fouilles."
+    ],
+    "after": [
+      "Les ruines de Dunesol cachent des fresques magnifiques."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ruines-archeologue-felix",
+    "title": "Archéologue",
+    "name": "Félix",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 104,
+        "level": 34,
+        "heldItem": null
+      },
+      {
+        "species": 28,
+        "level": 35,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ne touche à rien !"
+    ],
+    "defeat": [
+      "Bon, touche un peu."
+    ],
+    "after": [
+      "Les fossiles d’ici sont d’une rareté !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ruines-medium-selma",
+    "title": "Médium",
+    "name": "Selma",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 63,
+        "level": 33,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 35,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les anciens dorment ici."
+    ],
+    "defeat": [
+      "Ils se sont réveillés…"
+    ],
+    "after": [
+      "Les fresques parlent d’un cristal brisé."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r10-randonneur-gilles",
+    "title": "Randonneur",
+    "name": "Gilles",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 75,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 111,
+        "level": 36,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le canyon est rouge comme ma colère !"
+    ],
+    "defeat": [
+      "Je suis calmé."
+    ],
+    "after": [
+      "Les rochers du fond se poussent avec de la force."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r10-karateka-ryo",
+    "title": "Karatéka",
+    "name": "Ryo",
+    "payout": 25,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 56,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 56,
+        "level": 37,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Hiya ! Mes Férosinge sont prêts !"
+    ],
+    "defeat": [
+      "Ils sont épuisés."
+    ],
+    "after": [
+      "Le volcan est juste après les pentes."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r11-ranger-sol",
+    "title": "Ranger",
+    "name": "Sol",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 37,
+        "level": 37,
+        "heldItem": null
+      },
+      {
+        "species": 58,
+        "level": 37,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Sans bottes, tu brûlerais ici."
+    ],
+    "defeat": [
+      "Joli jeu de jambes."
+    ],
+    "after": [
+      "Cendrecime est dans la caldeira."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r11-randonneur-ike",
+    "title": "Randonneur",
+    "name": "Ike",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 77,
+        "level": 37,
+        "heldItem": null
+      },
+      {
+        "species": 75,
+        "level": 38,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "La lave, c’est chaud. Moi aussi !"
+    ],
+    "defeat": [
+      "Je refroidis."
+    ],
+    "after": [
+      "Les sources chaudes soignent tout."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "coeur-scientifique-vera",
+    "title": "Scientifique",
+    "name": "Véra",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 126,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 78,
+        "level": 40,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "J’étudie la Prismite du volcan."
+    ],
+    "defeat": [
+      "Mes mesures s’envolent."
+    ],
+    "after": [
+      "Une créature de feu veille tout au fond."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r12-nageur-titouan",
+    "title": "Nageur",
+    "name": "Titouan",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 73,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 86,
+        "level": 40,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "L’eau est tiède, ici ! Grâce au volcan !"
+    ],
+    "defeat": [
+      "Je retourne barboter."
+    ],
+    "after": [
+      "Au large, il y a une île toute noire."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r12-pecheur-armand",
+    "title": "Pêcheur",
+    "name": "Armand",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 99,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 55,
+        "level": 40,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Je pêche du poisson grillé !"
+    ],
+    "defeat": [
+      "Ça ne mord plus."
+    ],
+    "after": [
+      "La forêt de conifères commence au nord."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r13-ranger-elsa",
+    "title": "Ranger",
+    "name": "Elsa",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 102,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 96,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 17,
+        "level": 41,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Une énorme créature dort sur le chemin."
+    ],
+    "defeat": [
+      "Tu as du souffle."
+    ],
+    "after": [
+      "Il faudrait une flûte pour la réveiller."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r13-fillette-mia",
+    "title": "Fillette",
+    "name": "Mia",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 44,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 114,
+        "level": 41,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ça sent le sapin ! Combat !"
+    ],
+    "defeat": [
+      "Ça sent la défaite…"
+    ],
+    "after": [
+      "Le téléphérique monte jusqu’à Givrecime."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r14-skieuse-ana",
+    "title": "Skieuse",
+    "name": "Ana",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 124,
+        "level": 42,
+        "heldItem": null
+      },
+      {
+        "species": 53,
+        "level": 42,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu montes à pied ? Courageux !"
+    ],
+    "defeat": [
+      "Brrr…"
+    ],
+    "after": [
+      "Avec un forfait, le téléphérique t’y monte en deux minutes."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r14-randonneur-hugues",
+    "title": "Randonneur",
+    "name": "Hugues",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 67,
+        "level": 42,
+        "heldItem": null
+      },
+      {
+        "species": 75,
+        "level": 43,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le col se mérite !"
+    ],
+    "defeat": [
+      "Tu l’as mérité."
+    ],
+    "after": [
+      "Givrecime est tout en haut."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "pic-skieur-sven",
+    "title": "Skieur",
+    "name": "Sven",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 87,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 91,
+        "level": 46,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Plus haut, il fait encore plus froid !"
+    ],
+    "defeat": [
+      "J’ai les doigts gelés."
+    ],
+    "after": [
+      "Un oiseau de glace vit au sommet, dit-on."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "pics-scientifique-nikola",
+    "title": "Scientifique",
+    "name": "Nikola",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 82,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 46,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "La foudre tombe ici cent fois par jour !"
+    ],
+    "defeat": [
+      "Survolté…"
+    ],
+    "after": [
+      "Une créature de foudre plane au-dessus des pics."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r15-ranger-yann",
+    "title": "Ranger",
+    "name": "Yann",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 53,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 85,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "La toundra est vaste. Tu t’es perdu ?"
+    ],
+    "defeat": [
+      "Je te montre le chemin, alors."
+    ],
+    "after": [
+      "Le Lac Miroir est au sud-est."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r15-skieuse-ingrid",
+    "title": "Skieuse",
+    "name": "Ingrid",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 111,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 124,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu glisses bien ?"
+    ],
+    "defeat": [
+      "Toi, oui."
+    ],
+    "after": [
+      "Le lac reflète le ciel comme un miroir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "lac-pecheur-remi",
+    "title": "Pêcheur",
+    "name": "Rémi",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 118,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 119,
+        "level": 45,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ce lac est le plus beau d’Ardéval !"
+    ],
+    "defeat": [
+      "Et le plus calme…"
+    ],
+    "after": [
+      "Une île se cache au milieu du lac."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "lac-nageuse-alice",
+    "title": "Nageuse",
+    "name": "Alice",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 54,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 86,
+        "level": 45,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "L’eau est glacée, mais je m’en fiche !"
+    ],
+    "defeat": [
+      "Brrr, je sors."
+    ],
+    "after": [
+      "On voit le fond du lac, tellement l’eau est pure."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r16-fillette-capucine",
+    "title": "Fillette",
+    "name": "Capucine",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 35,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 70,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu sens le parfum des fleurs ?"
+    ],
+    "defeat": [
+      "Elles sentent encore bon."
+    ],
+    "after": [
+      "Fleurville a une pension pour les créatures."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r16-gentleman-octave",
+    "title": "Gentleman",
+    "name": "Octave",
+    "payout": 60,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 40,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 12,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Un duel courtois, jeune dresseur ?"
+    ],
+    "defeat": [
+      "Fort bien joué."
+    ],
+    "after": [
+      "La pension de Fleurville offre un cadeau aux plus patients."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r17-ranger-aria",
+    "title": "Ranger",
+    "name": "Aria",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 18,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 22,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le vent t’emporte ? Accroche-toi !"
+    ],
+    "defeat": [
+      "Tu tiens bien debout."
+    ],
+    "after": [
+      "Le vent souffle toujours dans le même sens."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r17-medium-cyrus",
+    "title": "Médium",
+    "name": "Cyrus",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 42,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 83,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le vent m’a soufflé ton nom."
+    ],
+    "defeat": [
+      "Il s’est trompé de nom…"
+    ],
+    "after": [
+      "Célestia flotte au-dessus des nuages."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r18-medium-astrid",
+    "title": "Médium",
+    "name": "Astrid",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 64,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 97,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Marcher sur les nuages… quel rêve !"
+    ],
+    "defeat": [
+      "Je me réveille."
+    ],
+    "after": [
+      "Le grand temple domine la ville."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r18-fillette-celeste",
+    "title": "Fillette",
+    "name": "Céleste",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 49,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 36,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Je touche le ciel !"
+    ],
+    "defeat": [
+      "Je redescends sur terre."
+    ],
+    "after": [
+      "Elio voit l’avenir, tu sais."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r19-nageuse-perle",
+    "title": "Nageuse",
+    "name": "Perle",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 72,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 116,
+        "level": 36,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu nages jusqu’à Corallia ?"
+    ],
+    "defeat": [
+      "Bonne nage !"
+    ],
+    "after": [
+      "La Réserve Safari est sur l’île."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r19-nageur-kai",
+    "title": "Nageur",
+    "name": "Kai",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 120,
+        "level": 37,
+        "heldItem": null
+      },
+      {
+        "species": 86,
+        "level": 38,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Personne ne nage plus vite que moi !"
+    ],
+    "defeat": [
+      "Toi, peut-être."
+    ],
+    "after": [
+      "Une grotte marine s’ouvre dans la falaise."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "grotte-pecheur-yvon",
+    "title": "Pêcheur",
+    "name": "Yvon",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 79,
+        "level": 35,
+        "heldItem": null
+      },
+      {
+        "species": 99,
+        "level": 35,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "L’écho de la grotte fait fuir les poissons !"
+    ],
+    "defeat": [
+      "Chut…"
+    ],
+    "after": [
+      "Les créatures d’ici sont rares."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "corallia-ranger-jade",
+    "title": "Ranger",
+    "name": "Jade",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 46,
+        "level": 35,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 35,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "La jungle est un labyrinthe."
+    ],
+    "defeat": [
+      "Tu t’y retrouves bien."
+    ],
+    "after": [
+      "On dit qu’une Gemme brille quelque part dans la jungle."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r20-aguerri-victor",
+    "title": "Dresseur Aguerri",
+    "name": "Victor",
+    "payout": 50,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 33,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 30,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 112,
+        "level": 50,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Huit badges ? Montre-les par un combat !"
+    ],
+    "defeat": [
+      "Tu les mérites."
+    ],
+    "after": [
+      "La Route Victoire est la dernière épreuve."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r20-aguerrie-diane",
+    "title": "Dresseuse Aguerrie",
+    "name": "Diane",
+    "payout": 50,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 85,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 53,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 18,
+        "level": 50,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Seuls les meilleurs passent ici."
+    ],
+    "defeat": [
+      "Tu en fais partie."
+    ],
+    "after": [
+      "Bonne chance à la Ligue."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "victoire-aguerri-roland",
+    "title": "Dresseur Aguerri",
+    "name": "Roland",
+    "payout": 50,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 68,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 76,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 59,
+        "level": 55,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "La Ligue se mérite !"
+    ],
+    "defeat": [
+      "Tu la mérites."
+    ],
+    "after": [
+      "La sortie brille au bout du tunnel."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "victoire-aguerrie-tess",
+    "title": "Dresseuse Aguerrie",
+    "name": "Tess",
+    "payout": 50,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 95,
+        "level": 54,
+        "heldItem": null
+      },
+      {
+        "species": 105,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 112,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 36,
+        "level": 55,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les cristaux reflètent ta peur."
+    ],
+    "defeat": [
+      "Ou ton courage…"
+    ],
+    "after": [
+      "Encore un effort."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "victoire-karateka-ken",
+    "title": "Karatéka",
+    "name": "Ken",
+    "payout": 25,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 106,
+        "level": 54,
+        "heldItem": null
+      },
+      {
+        "species": 107,
+        "level": 54,
+        "heldItem": null
+      },
+      {
+        "species": 68,
+        "level": 55,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mes poings sont de cristal !"
+    ],
+    "defeat": [
+      "Fêlés…"
+    ],
+    "after": [
+      "Le Plateau Aurore est juste derrière."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r21-aguerri-lucas",
+    "title": "Dresseur Aguerri",
+    "name": "Lucas",
+    "payout": 50,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 85,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 87,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 22,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 56,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Les aurores te souhaitent bonne chance… pas moi !"
+    ],
+    "defeat": [
+      "Elles avaient raison."
+    ],
+    "after": [
+      "La Ligue est droit devant."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r21-skieuse-freya",
+    "title": "Skieuse",
+    "name": "Freya",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 124,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 53,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 87,
+        "level": 56,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Regarde le ciel ! Puis regarde-moi gagner !"
+    ],
+    "defeat": [
+      "Le ciel est plus beau que ma défaite."
+    ],
+    "after": [
+      "Le Plateau Aurore brille de mille couleurs."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r22-nageur-oscar",
+    "title": "Nageur",
+    "name": "Oscar",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 73,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 87,
+        "level": 45,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Nager près d’un volcan, ça réchauffe !"
+    ],
+    "defeat": [
+      "Je refroidis vite."
+    ],
+    "after": [
+      "L’île noire est sinistre…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r23-gamin-jules",
+    "title": "Gamin",
+    "name": "Jules",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 85,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 53,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ce raccourci est à moi !"
+    ],
+    "defeat": [
+      "Bon, partageons-le."
+    ],
+    "after": [
+      "Fleurville est au bout du chemin."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r23-fillette-margot",
+    "title": "Fillette",
+    "name": "Margot",
+    "payout": 16,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 40,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 36,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Je cueille des fleurs. Et toi ?"
+    ],
+    "defeat": [
+      "Tu cueilles des victoires."
+    ],
+    "after": [
+      "Voltaria est de l’autre côté."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "r24-randonneur-boris",
+    "title": "Randonneur",
+    "name": "Boris",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 124,
+        "level": 62,
+        "heldItem": null
+      },
+      {
+        "species": 91,
+        "level": 62,
+        "heldItem": null
+      },
+      {
+        "species": 131,
+        "level": 64,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Personne ne revient du Mont Zénith…"
+    ],
+    "defeat": [
+      "Toi, tu reviendras peut-être."
+    ],
+    "after": [
+      "Le refuge est à mi-chemin du sommet."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-roccabrune-mineur-gus",
+    "title": "Mineur",
+    "name": "Gus",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 74,
+        "level": 10,
+        "heldItem": null
+      },
+      {
+        "species": 27,
+        "level": 11,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Halte ! Les galeries du patron se méritent !"
+    ],
+    "defeat": [
+      "Ouille, ma pioche…"
+    ],
+    "after": [
+      "Le patron cogne plus fort que moi."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-roccabrune-mineur-ada",
+    "title": "Mineur",
+    "name": "Ada",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 50,
+        "level": 10,
+        "heldItem": null
+      },
+      {
+        "species": 74,
+        "level": 11,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu sens la poussière ? C’est l’odeur du travail !"
+    ],
+    "defeat": [
+      "Bon, tu creuses bien."
+    ],
+    "after": [
+      "Gaspard t’attend au fond de la mine."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "gaspard",
+    "title": "Champion d'Arène",
+    "name": "Gaspard",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 74,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 95,
+        "level": 14,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Hmpf. Encore un gamin qui veut un badge.",
+      "J’ai creusé ces galeries de mes mains pendant quarante ans. La roche, ça ne plie pas. Voyons si toi, tu plies !"
+    ],
+    "defeat": [
+      "Ha ! Tu tapes dur, pour une demi-portion.",
+      "Bon. Tu l’as gagné, ton caillou. Prends-en soin, il vient du cœur de la montagne."
+    ],
+    "after": [
+      "Le Badge Granit, c’est un éclat de la vieille pierre de l’arène. Ça ne paie pas de mine…",
+      "… mais ça tient. Comme les gens d’ici."
+    ],
+    "reward": {
+      "badge": 1,
+      "items": [],
+      "text": [
+        "Tu reçois le Badge Granit des mains de Gaspard !"
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-gaspard"
+  },
+  {
+    "id": "arene-sylvebois-botaniste-rose",
+    "title": "Botaniste",
+    "name": "Rose",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 69,
+        "level": 15,
+        "heldItem": null
+      },
+      {
+        "species": 43,
+        "level": 16,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Chut… tu vas réveiller les fleurs !"
+    ],
+    "defeat": [
+      "Elles ont fané…"
+    ],
+    "after": [
+      "Mila parle aux arbres, tu sais."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-sylvebois-botaniste-sylvain",
+    "title": "Botaniste",
+    "name": "Sylvain",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 46,
+        "level": 16,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 17,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Cet arbre a mille ans. Respecte-le !"
+    ],
+    "defeat": [
+      "Tu as de bonnes racines."
+    ],
+    "after": [
+      "Le cœur de l’arbre est tout là-haut."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "mila",
+    "title": "Championne d'Arène",
+    "name": "Mila",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 43,
+        "level": 17,
+        "heldItem": null
+      },
+      {
+        "species": 69,
+        "level": 17,
+        "heldItem": null
+      },
+      {
+        "species": 70,
+        "level": 19,
+        "heldItem": null
+      },
+      {
+        "species": 114,
+        "level": 20,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "super_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Oh… bonjour. Tu entends ? L’arbre respire.",
+      "Il veut voir comment tu combats. Moi aussi, d’ailleurs. Doucement, d’accord ?"
+    ],
+    "defeat": [
+      "C’est joli, la façon dont vous vous comprenez, toi et tes Pokémon.",
+      "Les fleurs se sont toutes tournées vers toi. Ça veut dire oui."
+    ],
+    "after": [
+      "Les racines de cet arbre courent sous toute la forêt.",
+      "Parfois, je me demande ce qu’elles pensent des forages de Prismatech…"
+    ],
+    "reward": {
+      "badge": 2,
+      "items": [
+        {
+          "item": "DE01",
+          "count": 1
+        }
+      ],
+      "text": [
+        "Tu reçois le Badge Sève ! Mila te donne aussi la DE01 Fauchage."
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-mila"
+  },
+  {
+    "id": "arene-port-azur-nageuse-lina",
+    "title": "Nageuse",
+    "name": "Lina",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 120,
+        "level": 21,
+        "heldItem": null
+      },
+      {
+        "species": 72,
+        "level": 22,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Plouf ! Le bassin est à moi !"
+    ],
+    "defeat": [
+      "Je bois la tasse…"
+    ],
+    "after": [
+      "Néréa surfe mieux que tout le monde."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-port-azur-nageur-malo",
+    "title": "Nageur",
+    "name": "Malo",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 54,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 116,
+        "level": 23,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu sais nager au moins ?"
+    ],
+    "defeat": [
+      "Tu as le pied marin."
+    ],
+    "after": [
+      "Les courants, c’est son truc à elle."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "nerea",
+    "title": "Championne d'Arène",
+    "name": "Néréa",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 120,
+        "level": 23,
+        "heldItem": null
+      },
+      {
+        "species": 54,
+        "level": 23,
+        "heldItem": null
+      },
+      {
+        "species": 72,
+        "level": 24,
+        "heldItem": null
+      },
+      {
+        "species": 121,
+        "level": 26,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "super_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Yo ! Bienvenue dans mon bassin !",
+      "Ici, on ne nage pas à contre-courant : on prend la vague, ou on boit la tasse. Prêt ?"
+    ],
+    "defeat": [
+      "Waouh ! Quelle vague ! Tu m’as complètement retournée !",
+      "Ça faisait longtemps que je n’avais pas pris un tel bouillon. Merci !"
+    ],
+    "after": [
+      "Déferlante te portera sur l’eau dès que tu auras le Badge Volt.",
+      "Et si tu vois encore ces types en gris, préviens-moi. J’ai deux mots à leur dire."
+    ],
+    "reward": {
+      "badge": 3,
+      "items": [
+        {
+          "item": "DE03",
+          "count": 1
+        }
+      ],
+      "text": [
+        "Tu reçois le Badge Marée ! Néréa te donne aussi la DE03 Déferlante."
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-nerea"
+  },
+  {
+    "id": "arene-voltaria-ouvrier-max",
+    "title": "Ouvrier",
+    "name": "Max",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 100,
+        "level": 26,
+        "heldItem": null
+      },
+      {
+        "species": 81,
+        "level": 27,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Attention, haute tension !"
+    ],
+    "defeat": [
+      "Court-circuit !"
+    ],
+    "after": [
+      "Le chef bricole encore un transformateur."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-voltaria-scientifique-ines",
+    "title": "Scientifique",
+    "name": "Inès",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 25,
+        "level": 27,
+        "heldItem": null
+      },
+      {
+        "species": 118,
+        "level": 28,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mesurons ta résistance… électrique !"
+    ],
+    "defeat": [
+      "Résultat inattendu."
+    ],
+    "after": [
+      "Ivan Ohm a breveté douze inventions cette année."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ivan-ohm",
+    "title": "Champion d'Arène",
+    "name": "Ivan Ohm",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 100,
+        "level": 28,
+        "heldItem": null
+      },
+      {
+        "species": 82,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 26,
+        "level": 30,
+        "heldItem": null
+      },
+      {
+        "species": 125,
+        "level": 31,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ah ! Un visiteur ! Parfait, mon circuit avait justement besoin d’une résistance !",
+      "Ne bouge pas, je mesure ton ampérage… en combat, évidemment !"
+    ],
+    "defeat": [
+      "Fascinant ! Ta courbe d’intensité dépasse toutes mes prévisions !",
+      "Je vais devoir recalibrer tous mes instruments. Et peut-être mon ego."
+    ],
+    "after": [
+      "Échange ce bon au magasin de vélos. Pédaler, c’est de l’énergie propre !",
+      "Plus propre que la Prismite, entre nous. Mais ne le répète pas à Fontaine."
+    ],
+    "reward": {
+      "badge": 4,
+      "items": [
+        {
+          "item": "bike_voucher",
+          "count": 1
+        }
+      ],
+      "text": [
+        "Tu reçois le Badge Volt ! Ivan Ohm te glisse aussi un Bon de Vélo."
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-ivan-ohm"
+  },
+  {
+    "id": "arene-dunesol-archeologue-omar",
+    "title": "Archéologue",
+    "name": "Omar",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 27,
+        "level": 32,
+        "heldItem": null
+      },
+      {
+        "species": 104,
+        "level": 33,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ne touche pas aux hiéroglyphes !"
+    ],
+    "defeat": [
+      "Tu as dérangé la poussière des siècles."
+    ],
+    "after": [
+      "Samira lit les pierres comme un livre."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-dunesol-archeologue-lila",
+    "title": "Archéologue",
+    "name": "Lila",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 50,
+        "level": 33,
+        "heldItem": null
+      },
+      {
+        "species": 111,
+        "level": 34,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le sable garde ses secrets."
+    ],
+    "defeat": [
+      "Tu en as percé un."
+    ],
+    "after": [
+      "Marche avec respect dans la pyramide."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "samira",
+    "title": "Championne d'Arène",
+    "name": "Samira",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 27,
+        "level": 34,
+        "heldItem": null
+      },
+      {
+        "species": 104,
+        "level": 34,
+        "heldItem": null
+      },
+      {
+        "species": 51,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 111,
+        "level": 37,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le désert efface tout. Les villes, les noms, les promesses.",
+      "Tout, sauf ce qui a un cœur solide. Montre-moi le tien."
+    ],
+    "defeat": [
+      "Les dunes t’ont laissé passer. C’est rare.",
+      "Le sable se souviendra de toi. Il se souvient toujours de ceux qui ne reculent pas."
+    ],
+    "after": [
+      "As-tu vu les fresques des ruines ? Huit éclats d’un même cristal…",
+      "Quelqu’un a effacé la fin de l’histoire. Avec soin. Ce n’est pas l’œuvre du temps."
+    ],
+    "reward": {
+      "badge": 5,
+      "items": [],
+      "text": [
+        "Tu reçois le Badge Dune des mains de Samira !"
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-samira"
+  },
+  {
+    "id": "arene-cendrecime-forgeron-bran",
+    "title": "Ouvrier",
+    "name": "Bran",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 37,
+        "level": 38,
+        "heldItem": null
+      },
+      {
+        "species": 58,
+        "level": 39,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ça chauffe, ici !"
+    ],
+    "defeat": [
+      "Je refroidis…"
+    ],
+    "after": [
+      "Le patron forge ses propres armures."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-cendrecime-karateka-ugo",
+    "title": "Karatéka",
+    "name": "Ugo",
+    "payout": 25,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 77,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 126,
+        "level": 39,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Mes poings sont brûlants !"
+    ],
+    "defeat": [
+      "Tu as éteint ma flamme."
+    ],
+    "after": [
+      "Ignace explose pour un rien. Bonne chance."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ignace",
+    "title": "Champion d'Arène",
+    "name": "Ignace",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 77,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 38,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 126,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 59,
+        "level": 43,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "HA ! Tu as survécu à la chaleur jusqu’ici ?!",
+      "Alors j’attise le feu ! Ma forge n’a jamais refroidi, et elle ne va pas commencer aujourd’hui !"
+    ],
+    "defeat": [
+      "BOUM ! Quel combat ! Tu m’as fait fondre !",
+      "Il y a du métal en toi, gamin. Du bon. Celui qui ne casse pas."
+    ],
+    "after": [
+      "Avec Envol, tu voleras jusqu’à toutes les villes où tu as déjà mis les pieds.",
+      "Et ces voleurs de badges, s’ils reviennent, je les forge en fer à cheval !"
+    ],
+    "reward": {
+      "badge": 6,
+      "items": [
+        {
+          "item": "DE05",
+          "count": 1
+        }
+      ],
+      "text": [
+        "Tu reçois le Badge Brasier ! Ignace te donne aussi la DE05 Envol."
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-ignace"
+  },
+  {
+    "id": "arene-givrecime-skieuse-nina",
+    "title": "Skieuse",
+    "name": "Nina",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 86,
+        "level": 43,
+        "heldItem": null
+      },
+      {
+        "species": 91,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu glisses déjà ?"
+    ],
+    "defeat": [
+      "J’ai pris une gamelle."
+    ],
+    "after": [
+      "Hilda a gravi tous les sommets d’Ardéval."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-givrecime-skieur-erik",
+    "title": "Skieur",
+    "name": "Erik",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 124,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 87,
+        "level": 45,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le froid forge le caractère !"
+    ],
+    "defeat": [
+      "Tu as du sang chaud."
+    ],
+    "after": [
+      "Respire lentement, l’air est rare là-haut."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "hilda",
+    "title": "Championne d'Arène",
+    "name": "Hilda",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 87,
+        "level": 45,
+        "heldItem": null
+      },
+      {
+        "species": 91,
+        "level": 45,
+        "heldItem": null
+      },
+      {
+        "species": 124,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 131,
+        "level": 48,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Bienvenue au sommet. Respire lentement, l’air est rare ici.",
+      "En montagne, on avance pas à pas. Sans se presser. Montre-moi ton pas."
+    ],
+    "defeat": [
+      "Tu as le pied sûr. Le sommet te va bien.",
+      "Tu me rappelles quelqu’un… plusieurs personnes, en fait."
+    ],
+    "after": [
+      "La montagne apprend la patience. Ne l’oublie pas.",
+      "Et la patience apprend à écouter ceux qu’on n’écoute plus."
+    ],
+    "reward": {
+      "badge": 7,
+      "items": [],
+      "text": [
+        "Tu reçois le Badge Glacier des mains de Hilda !"
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-hilda"
+  },
+  {
+    "id": "arene-celestia-medium-luce",
+    "title": "Médium",
+    "name": "Luce",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 64,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 96,
+        "level": 49,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "J’ai vu ta venue en rêve."
+    ],
+    "defeat": [
+      "Je n’avais pas vu ça…"
+    ],
+    "after": [
+      "Elio voit plus loin que nous tous."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "arene-celestia-medium-oriane",
+    "title": "Médium",
+    "name": "Oriane",
+    "payout": 30,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 49,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 97,
+        "level": 50,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ton esprit est-il clair ?"
+    ],
+    "defeat": [
+      "Le mien s’embrouille."
+    ],
+    "after": [
+      "Il t’attend depuis ce matin."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "elio",
+    "title": "Champion d'Arène",
+    "name": "Elio",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 122,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 97,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 49,
+        "level": 51,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 53,
+        "heldItem": "gem_hareacle"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      },
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Je savais que tu viendrais aujourd’hui. À cette heure-ci, exactement.",
+      "Mais je ne sais pas encore comment ça finit. C’est ce qui me plaît."
+    ],
+    "defeat": [
+      "Tiens… ça, je ne l’avais pas vu.",
+      "L’avenir n’est pas écrit. Il est seulement… très bavard."
+    ],
+    "after": [
+      "Garde cette Gemme. Un jour, quelqu’un saura s’en servir avec toi.",
+      "Je vois huit lumières qui montent, puis une ombre qui applaudit. C’est bizarre, non ?"
+    ],
+    "reward": {
+      "badge": 8,
+      "items": [
+        {
+          "item": "gem_hareacle",
+          "count": 1
+        }
+      ],
+      "text": [
+        "Tu reçois le Badge Céleste ! Elio te confie aussi une Gemme Alakazam."
+      ]
+    },
+    "requires": [],
+    "source": "spreadsheet",
+    "rematch": "tour-elio"
+  },
+  {
+    "id": "vipera",
+    "title": "Conseil 4",
+    "name": "Vipéra",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 24,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 89,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 110,
+        "level": 57,
+        "heldItem": null
+      },
+      {
+        "species": 31,
+        "level": 57,
+        "heldItem": null
+      },
+      {
+        "species": 34,
+        "level": 59,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Bienvenue à la Ligue, petit chimiste.",
+      "Le poison agit lentement… mais toujours. Voyons combien de temps tu tiens."
+    ],
+    "defeat": [
+      "Tu as résisté au venin. Fascinant.",
+      "J’aimerais beaucoup étudier ta résistance. Une autre fois, peut-être."
+    ],
+    "after": [
+      "Passe. Les autres membres du Conseil t’attendent.",
+      "Et ne touche à rien en sortant."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "bastien",
+    "title": "Conseil 4",
+    "name": "Bastien",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 106,
+        "level": 57,
+        "heldItem": null
+      },
+      {
+        "species": 107,
+        "level": 57,
+        "heldItem": null
+      },
+      {
+        "species": 57,
+        "level": 58,
+        "heldItem": null
+      },
+      {
+        "species": 105,
+        "level": 58,
+        "heldItem": null
+      },
+      {
+        "species": 68,
+        "level": 60,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Pas de discours. Des poings.",
+      "Torin était mon élève. Il frappait juste. Voyons si tu frappes aussi juste que lui. En garde !"
+    ],
+    "defeat": [
+      "Respect. Tu frappes juste.",
+      "Torin disait que la Ligue fermait les yeux sur certaines choses. Je ne l’ai pas écouté. J’aurais peut-être dû."
+    ],
+    "after": [
+      "Va. La suite est plus sombre.",
+      "Garde ta garde haute, petit."
+    ],
+    "reward": null,
+    "requires": [
+      "vipera"
+    ],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "octavia",
+    "title": "Conseil 4",
+    "name": "Octavia",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 93,
+        "level": 58,
+        "heldItem": null
+      },
+      {
+        "species": 94,
+        "level": 58,
+        "heldItem": null
+      },
+      {
+        "species": 44,
+        "level": 59,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 59,
+        "heldItem": null
+      },
+      {
+        "species": 94,
+        "level": 61,
+        "heldItem": "gem_miasmire"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Ah… Les ombres murmurent ton nom depuis des semaines.",
+      "Approche, approche. Écoutons-les ensemble… et voyons ce qu’elles pensent de toi !"
+    ],
+    "defeat": [
+      "Les ombres se taisent… Quel silence délicieux.",
+      "Elles disent qu’une vérité t’attend derrière la dernière porte. Elles ont l’air… inquiètes."
+    ],
+    "after": [
+      "Le dragon t’attend. Lui ne murmure pas.",
+      "Il rugit."
+    ],
+    "reward": null,
+    "requires": [
+      "bastien"
+    ],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "azur",
+    "title": "Conseil 4",
+    "name": "Azur",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 148,
+        "level": 59,
+        "heldItem": null
+      },
+      {
+        "species": 148,
+        "level": 59,
+        "heldItem": null
+      },
+      {
+        "species": 142,
+        "level": 60,
+        "heldItem": null
+      },
+      {
+        "species": 149,
+        "level": 61,
+        "heldItem": null
+      },
+      {
+        "species": 130,
+        "level": 62,
+        "heldItem": "gem_abysspike"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Les dragons ne s’inclinent devant personne.",
+      "Moi non plus. Prouve-moi le contraire."
+    ],
+    "defeat": [
+      "… Tu as dompté la tempête.",
+      "Peu de gens savent faire ça sans fouet ni chaîne. Juste avec un lien."
+    ],
+    "after": [
+      "Le Maître t’attend. Va."
+    ],
+    "reward": null,
+    "requires": [
+      "octavia"
+    ],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "valerian",
+    "title": "Maître de la Ligue",
+    "name": "Valérian",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 128,
+        "level": 62,
+        "heldItem": null
+      },
+      {
+        "species": 134,
+        "level": 62,
+        "heldItem": null
+      },
+      {
+        "species": 112,
+        "level": 63,
+        "heldItem": null
+      },
+      {
+        "species": 131,
+        "level": 63,
+        "heldItem": null
+      },
+      {
+        "species": 149,
+        "level": 64,
+        "heldItem": null
+      },
+      {
+        "species": 115,
+        "level": 65,
+        "heldItem": "gem_mopossum"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 3
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Te voilà enfin. Toute la région a suivi ton voyage.",
+      "Il y a quinze ans, j’ai hérité de ce titre d’un homme que personne n’avait jamais battu. Il est parti sans un mot.",
+      "Offrons à Ardéval un combat digne de lui !"
+    ],
+    "defeat": [
+      "Magnifique. Simplement magnifique.",
+      "Tu es le nouveau Maître de la Ligue d’Ardéval."
+    ],
+    "after": [
+      "Le Panthéon t’attend derrière moi.",
+      "Va. Ton nom mérite d’y être gravé."
+    ],
+    "reward": null,
+    "requires": [
+      "azur"
+    ],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-1-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 1,
+        "level": 5,
+        "heldItem": null,
+        "moves": [
+          "shoulder_bash",
+          "cute_squeak"
+        ]
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ma grand-mère m’a appris tout ce qu’il faut savoir. Prépare-toi !"
+    ],
+    "defeat": [
+      "Quoi ?! … Bon, c’était juste un échauffement."
+    ],
+    "after": [
+      "La prochaine fois, je gagne."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-2-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 16,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 63,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 1,
+        "level": 14,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Te voilà enfin ! J’ai déjà fait trois fois le tour de la mine en t’attendant !"
+    ],
+    "defeat": [
+      "Pfff… T’as de la chance, c’est tout."
+    ],
+    "after": [
+      "La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre en ce moment."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-3-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 21,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 20,
+        "heldItem": null
+      },
+      {
+        "species": 2,
+        "level": 24,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Grand-mère t’a donné un Bracelet Prisme ?! À toi ?!",
+      "Elle ne m’a jamais rien donné, à moi. Combat. Maintenant !"
+    ],
+    "defeat": [
+      "… T’as mérité ce bracelet. Mais la prochaine fois, c’est moi qui gagne."
+    ],
+    "after": [
+      "Elle a dit que tu avais quelque chose de spécial. Moi, je dis que t’as surtout de la chance."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-4-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 30,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 2,
+        "level": 32,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "T’as vu la conférence de Fontaine ? Ce type ne m’inspire pas confiance.",
+      "Pour me changer les idées, rien de tel qu’un combat !"
+    ],
+    "defeat": [
+      "Encore ?! Mais comment tu fais ?"
+    ],
+    "after": [
+      "Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines. On devrait aller voir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-5-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 38,
+        "heldItem": null
+      },
+      {
+        "species": 3,
+        "level": 42,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "{player} ! J’ai vu le type masqué monter sur un bateau, cap sur l’Île Cendrée !",
+      "Mais d’abord… montre-moi que t’es prêt à le suivre !"
+    ],
+    "defeat": [
+      "OK, OK, t’es prêt. Largement."
+    ],
+    "after": [
+      "Il y a un vieux labo abandonné, là-bas. Grand-mère dit qu’il y a eu un accident, il y a longtemps."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-6-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 3,
+        "level": 52,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Huit badges ! Toi aussi ?!",
+      "Alors avant la Ligue, un dernier combat entre nous. Pour la forme !"
+    ],
+    "defeat": [
+      "Ha… Tu sais quoi ? Je suis presque content que ce soit toi."
+    ],
+    "after": [
+      "On se retrouve à l’entrée de la Route Victoire. Cette fois, je ne retiendrai rien."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-7-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 3,
+        "level": 58,
+        "heldItem": "gem_moundbrock"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Je t’attendais.",
+      "Grand-mère est venue me voir hier. Elle a dit que tu irais jusqu’au bout. Alors moi aussi, je vais jusqu’au bout. Allez !"
+    ],
+    "defeat": [
+      "T’es le meilleur dresseur que je connaisse.",
+      "Va. Gagne. Pour nous deux."
+    ],
+    "after": [
+      "Qu’est-ce que t’attends ? La Ligue est juste derrière !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-1-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 4,
+        "level": 5,
+        "heldItem": null,
+        "moves": [
+          "shoulder_bash",
+          "cute_squeak"
+        ]
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ma grand-mère m’a appris tout ce qu’il faut savoir. Prépare-toi !"
+    ],
+    "defeat": [
+      "Quoi ?! … Bon, c’était juste un échauffement."
+    ],
+    "after": [
+      "La prochaine fois, je gagne."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-2-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 16,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 63,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 4,
+        "level": 14,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Te voilà enfin ! J’ai déjà fait trois fois le tour de la mine en t’attendant !"
+    ],
+    "defeat": [
+      "Pfff… T’as de la chance, c’est tout."
+    ],
+    "after": [
+      "La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre en ce moment."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-3-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 21,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 20,
+        "heldItem": null
+      },
+      {
+        "species": 5,
+        "level": 24,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Grand-mère t’a donné un Bracelet Prisme ?! À toi ?!",
+      "Elle ne m’a jamais rien donné, à moi. Combat. Maintenant !"
+    ],
+    "defeat": [
+      "… T’as mérité ce bracelet. Mais la prochaine fois, c’est moi qui gagne."
+    ],
+    "after": [
+      "Elle a dit que tu avais quelque chose de spécial. Moi, je dis que t’as surtout de la chance."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-4-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 30,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 5,
+        "level": 32,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "T’as vu la conférence de Fontaine ? Ce type ne m’inspire pas confiance.",
+      "Pour me changer les idées, rien de tel qu’un combat !"
+    ],
+    "defeat": [
+      "Encore ?! Mais comment tu fais ?"
+    ],
+    "after": [
+      "Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines. On devrait aller voir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-5-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 38,
+        "heldItem": null
+      },
+      {
+        "species": 6,
+        "level": 42,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "{player} ! J’ai vu le type masqué monter sur un bateau, cap sur l’Île Cendrée !",
+      "Mais d’abord… montre-moi que t’es prêt à le suivre !"
+    ],
+    "defeat": [
+      "OK, OK, t’es prêt. Largement."
+    ],
+    "after": [
+      "Il y a un vieux labo abandonné, là-bas. Grand-mère dit qu’il y a eu un accident, il y a longtemps."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-6-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 6,
+        "level": 52,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Huit badges ! Toi aussi ?!",
+      "Alors avant la Ligue, un dernier combat entre nous. Pour la forme !"
+    ],
+    "defeat": [
+      "Ha… Tu sais quoi ? Je suis presque content que ce soit toi."
+    ],
+    "after": [
+      "On se retrouve à l’entrée de la Route Victoire. Cette fois, je ne retiendrai rien."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-7-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 6,
+        "level": 58,
+        "heldItem": "gem_pyroram_forge"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Je t’attendais.",
+      "Grand-mère est venue me voir hier. Elle a dit que tu irais jusqu’au bout. Alors moi aussi, je vais jusqu’au bout. Allez !"
+    ],
+    "defeat": [
+      "T’es le meilleur dresseur que je connaisse.",
+      "Va. Gagne. Pour nous deux."
+    ],
+    "after": [
+      "Qu’est-ce que t’attends ? La Ligue est juste derrière !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-1-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 7,
+        "level": 5,
+        "heldItem": null,
+        "moves": [
+          "shoulder_bash",
+          "cute_squeak"
+        ]
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ma grand-mère m’a appris tout ce qu’il faut savoir. Prépare-toi !"
+    ],
+    "defeat": [
+      "Quoi ?! … Bon, c’était juste un échauffement."
+    ],
+    "after": [
+      "La prochaine fois, je gagne."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-2-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 16,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 63,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 7,
+        "level": 14,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Te voilà enfin ! J’ai déjà fait trois fois le tour de la mine en t’attendant !"
+    ],
+    "defeat": [
+      "Pfff… T’as de la chance, c’est tout."
+    ],
+    "after": [
+      "La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre en ce moment."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-3-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 21,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 22,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 20,
+        "heldItem": null
+      },
+      {
+        "species": 8,
+        "level": 24,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Grand-mère t’a donné un Bracelet Prisme ?! À toi ?!",
+      "Elle ne m’a jamais rien donné, à moi. Combat. Maintenant !"
+    ],
+    "defeat": [
+      "… T’as mérité ce bracelet. Mais la prochaine fois, c’est moi qui gagne."
+    ],
+    "after": [
+      "Elle a dit que tu avais quelque chose de spécial. Moi, je dis que t’as surtout de la chance."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-4-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 17,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 64,
+        "level": 30,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 8,
+        "level": 32,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "T’as vu la conférence de Fontaine ? Ce type ne m’inspire pas confiance.",
+      "Pour me changer les idées, rien de tel qu’un combat !"
+    ],
+    "defeat": [
+      "Encore ?! Mais comment tu fais ?"
+    ],
+    "after": [
+      "Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines. On devrait aller voir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-5-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 39,
+        "heldItem": null
+      },
+      {
+        "species": 102,
+        "level": 38,
+        "heldItem": null
+      },
+      {
+        "species": 9,
+        "level": 42,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "{player} ! J’ai vu le type masqué monter sur un bateau, cap sur l’Île Cendrée !",
+      "Mais d’abord… montre-moi que t’es prêt à le suivre !"
+    ],
+    "defeat": [
+      "OK, OK, t’es prêt. Largement."
+    ],
+    "after": [
+      "Il y a un vieux labo abandonné, là-bas. Grand-mère dit qu’il y a eu un accident, il y a longtemps."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-6-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 50,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 9,
+        "level": 52,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Huit badges ! Toi aussi ?!",
+      "Alors avant la Ligue, un dernier combat entre nous. Pour la forme !"
+    ],
+    "defeat": [
+      "Ha… Tu sais quoi ? Je suis presque content que ce soit toi."
+    ],
+    "after": [
+      "On se retrouve à l’entrée de la Route Victoire. Cette fois, je ne retiendrai rien."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "leo-7-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 65,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 128,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 103,
+        "level": 56,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 55,
+        "heldItem": null
+      },
+      {
+        "species": 9,
+        "level": 58,
+        "heldItem": "gem_diveropus"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Je t’attendais.",
+      "Grand-mère est venue me voir hier. Elle a dit que tu irais jusqu’au bout. Alors moi aussi, je vais jusqu’au bout. Allez !"
+    ],
+    "defeat": [
+      "T’es le meilleur dresseur que je connaisse.",
+      "Va. Gagne. Pour nous deux."
+    ],
+    "after": [
+      "Qu’est-ce que t’attends ? La Ligue est juste derrière !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "ombre-mines-lino",
+    "title": "Ombre",
+    "name": "Lino",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 19,
+        "level": 11,
+        "heldItem": null
+      },
+      {
+        "species": 41,
+        "level": 12,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Un gamin ? Dégage, on a du travail !"
+    ],
+    "defeat": [
+      "Mon père a perdu son travail à la mine. Prismatech ne lui a même pas dit merci.",
+      "Alors cette Prismite, on la reprend. Elle était à nous avant d’être à eux."
+    ],
+    "after": [
+      "Fiche le camp, je t’ai dit."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-mines-maelle",
+    "title": "Ombre",
+    "name": "Maëlle",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 23,
+        "level": 12,
+        "heldItem": null
+      },
+      {
+        "species": 109,
+        "level": 12,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Lino, tu laisses un enfant te battre ? Pousse-toi."
+    ],
+    "defeat": [
+      "Ils arrachent la montagne sans rien demander à personne, et c’est nous les voleurs ?",
+      "Retourne jouer. Ce n’est pas ta guerre."
+    ],
+    "after": [
+      "…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-foret-arsene",
+    "title": "Ombre",
+    "name": "Arsène",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 52,
+        "level": 15,
+        "heldItem": null
+      },
+      {
+        "species": 88,
+        "level": 16,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Toi, tu restes là. On a des cages à ouvrir."
+    ],
+    "defeat": [
+      "On les libère, idiot ! Regarde dans quel état ils sont !",
+      "Mon Ponyta tousse depuis qu’ils ont ouvert ce forage. Tu trouves ça normal, toi ?"
+    ],
+    "after": [
+      "Va donc demander à Prismatech ce qu’ils font de leurs « échantillons »."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-port-azur-noe",
+    "title": "Ombre",
+    "name": "Noé",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 20,
+        "level": 23,
+        "heldItem": null
+      },
+      {
+        "species": 24,
+        "level": 24,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ordre du chef : personne ne bouge pendant qu’on vide le coffre !"
+    ],
+    "defeat": [
+      "J’avais une boutique de souvenirs, à Voltaria. Prismatech a racheté la rue. Puis la mienne.",
+      "Tu crois que les badges, c’est juste des médailles ? Ouvre les yeux."
+    ],
+    "after": [
+      "Le chef a dit de ne pas te faire de mal. Je me demande bien pourquoi."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-port-azur-sacha",
+    "title": "Ombre",
+    "name": "Sacha",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 42,
+        "level": 24,
+        "heldItem": null
+      },
+      {
+        "species": 109,
+        "level": 24,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Encore toi ? Tu ne lâches jamais, hein ?"
+    ],
+    "defeat": [
+      "Ma petite sœur respire mal depuis qu’on a bu l’eau du marais.",
+      "On est les méchants, hein ? Attends de voir qui tire les ficelles."
+    ],
+    "after": [
+      "…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-centrale-tom",
+    "title": "Ombre",
+    "name": "Tom",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 66,
+        "level": 26,
+        "heldItem": null
+      },
+      {
+        "species": 96,
+        "level": 27,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Pas un pas de plus ! On coupe le jus à toute la ville, et toi avec !"
+    ],
+    "defeat": [
+      "J’étais technicien, ici. On m’a viré quand j’ai signalé les fuites de Prismite.",
+      "Une ville dans le noir, ça se remarque. Des fuites, non."
+    ],
+    "after": [
+      "Torin est au fond. Il ne te fera pas de cadeau."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-centrale-lison",
+    "title": "Ombre",
+    "name": "Lison",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 88,
+        "level": 27,
+        "heldItem": null
+      },
+      {
+        "species": 20,
+        "level": 27,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu travailles pour Prismatech, toi aussi ?"
+    ],
+    "defeat": [
+      "Non ? Alors pourquoi tu nous combats ?",
+      "Mon Kicklee est mort d’avoir bu l’eau des bassins de la centrale. Moi, je n’oublie pas."
+    ],
+    "after": [
+      "Réfléchis à qui tu sers, gamin."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "torin-1",
+    "title": "Admin Éclipse",
+    "name": "Torin",
+    "payout": 60,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 56,
+        "level": 28,
+        "heldItem": null
+      },
+      {
+        "species": 106,
+        "level": 29,
+        "heldItem": null
+      },
+      {
+        "species": 67,
+        "level": 30,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "super_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Un enfant ? Ils envoient des enfants, maintenant ?",
+      "Soit. Je m’appelle Torin. Montre-moi ce que la Ligue t’a appris."
+    ],
+    "defeat": [
+      "Tu frappes juste, petit. Comme moi, autrefois."
+    ],
+    "after": [
+      "Regarde où va l’argent de la Prismite."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "garde-siege-hugo",
+    "title": "Garde Prismatech",
+    "name": "Hugo",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 100,
+        "level": 27,
+        "heldItem": null
+      },
+      {
+        "species": 81,
+        "level": 27,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Zone réservée ! Votre badge d’accès ne vous autorise pas à… attendez, d’où vient-il ?!"
+    ],
+    "defeat": [
+      "Je ne suis qu’un garde, moi ! Je fais ce qu’on me dit !"
+    ],
+    "after": [
+      "Le patron est dans son bureau. Il déteste qu’on le dérange."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "garde-siege",
+    "title": "Garde Prismatech",
+    "name": "Igor",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 81,
+        "level": 28,
+        "heldItem": null
+      },
+      {
+        "species": 15,
+        "level": 30,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": true,
+    "intro": [
+      "Intrus détecté. Activation de l’Amplificateur Prisme."
+    ],
+    "defeat": [
+      "Mon Amplificateur… Il s’est brisé. On m’avait dit qu’ils étaient sans risque…"
+    ],
+    "after": [
+      "Ne dites pas à M. Fontaine que j’ai perdu l’Amplificateur. S’il vous plaît."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "sabine-1",
+    "title": "Admin Éclipse",
+    "name": "Sabine",
+    "payout": 60,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 109,
+        "level": 32,
+        "heldItem": null
+      },
+      {
+        "species": 88,
+        "level": 32,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 34,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "super_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu veux savoir pourquoi on fait tout ça ? Bats-moi, et je te raconte."
+    ],
+    "defeat": [
+      "Tu es têtu. Ça me plaît, au fond."
+    ],
+    "after": [
+      "Va à la Tour des Âmes. Les esprits du marais ont des choses à te montrer."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "ombre-cendrecime-basile",
+    "title": "Ombre",
+    "name": "Basile",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 53,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 89,
+        "level": 37,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Nyx a dit : on prend le badge, on ne fait de mal à personne. Alors écarte-toi."
+    ],
+    "defeat": [
+      "J’ai trois gosses et plus de travail depuis que les forges utilisent l’énergie Prisme.",
+      "Toi, tu as des badges. Moi, j’ai des factures."
+    ],
+    "after": [
+      "Nyx a filé. Elle est rapide, la gamine."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "nyx-1",
+    "title": "Admin Éclipse",
+    "name": "Nyx",
+    "payout": 60,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 92,
+        "level": 36,
+        "heldItem": null
+      },
+      {
+        "species": 93,
+        "level": 37,
+        "heldItem": null
+      },
+      {
+        "species": 93,
+        "level": 38,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tiens, tiens. Le petit héros des arènes.",
+      "Désolée, on est un peu pressés. Mais si tu insistes…"
+    ],
+    "defeat": [
+      "Pfff. Tu ressembles à quelqu’un que je connais. C’est agaçant."
+    ],
+    "after": [
+      "On se reverra, Clairpré."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "kael-1",
+    "title": "Chef Éclipse",
+    "name": "Kaël",
+    "payout": 80,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 105,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 34,
+        "level": 41,
+        "heldItem": null
+      },
+      {
+        "species": 22,
+        "level": 40,
+        "heldItem": null
+      },
+      {
+        "species": 127,
+        "level": 42,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu n’aurais pas dû venir ici.",
+      "Puisque tu ne m’écoutes pas, je vais devoir te convaincre autrement."
+    ],
+    "defeat": [
+      "… Tu es devenu fort."
+    ],
+    "after": [
+      "Arrête les badges. Je t’en supplie."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet",
+    "portrait": "masked"
+  },
+  {
+    "id": "ombre-pics-remi",
+    "title": "Ombre",
+    "name": "Rémi",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 110,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 44,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Personne ne monte ! Les charges sont posées !"
+    ],
+    "defeat": [
+      "Si la réserve saute, plus de Prismite. Plus de mines. Plus de poison.",
+      "C’est si compliqué à comprendre ?"
+    ],
+    "after": [
+      "Sabine est au sommet. Elle ne reculera pas."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "sabine-2",
+    "title": "Admin Éclipse",
+    "name": "Sabine",
+    "payout": 60,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 110,
+        "level": 45,
+        "heldItem": null
+      },
+      {
+        "species": 89,
+        "level": 45,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 24,
+        "level": 46,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Encore toi. Tu sais ce qu’on fait ici ? On détruit la réserve.",
+      "Plus de Prismite, plus de mines, plus de poison. Tu veux m’en empêcher ? Viens."
+    ],
+    "defeat": [
+      "Tu te bats pour eux sans même savoir pourquoi."
+    ],
+    "after": [
+      "À qui profitent les badges que tu collectionnes ? Pose-toi la question."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "ombre-volcan-elsa",
+    "title": "Ombre",
+    "name": "Elsa",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 24,
+        "level": 44,
+        "heldItem": null
+      },
+      {
+        "species": 57,
+        "level": 45,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ici, il fait chaud. Et ça va chauffer encore plus !"
+    ],
+    "defeat": [
+      "Mon grand-père était guide au volcan. Les foreuses de Prismatech ont tout fissuré.",
+      "Le gardien du volcan s’est caché. Tu sais ce que ça veut dire, quand un gardien se cache ?"
+    ],
+    "after": [
+      "Torin est plus loin. Il était Champion, avant. Un vrai."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "torin-2",
+    "title": "Admin Éclipse",
+    "name": "Torin",
+    "payout": 60,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 57,
+        "level": 45,
+        "heldItem": null
+      },
+      {
+        "species": 106,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 107,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 68,
+        "level": 47,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Encore toi. Le destin a de l’humour.",
+      "La réserve du volcan saute ce soir. À moins que tu ne m’arrêtes. Essaie !"
+    ],
+    "defeat": [
+      "Encore battu. Par un enfant qui ne sait même pas pour qui il se bat."
+    ],
+    "after": [
+      "Le jour où tu sauras, tu comprendras."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "ombre-tour-yanis",
+    "title": "Ombre",
+    "name": "Yanis",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 89,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 93,
+        "level": 47,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "C’est l’assaut final, gamin ! Tu te mets en travers, tu tombes avec la tour !"
+    ],
+    "defeat": [
+      "Fontaine a vendu de l’air empoisonné à toute la région, et on l’applaudit.",
+      "Ce soir, on le fait tomber. Toi, tu fais ce que tu veux."
+    ],
+    "after": [
+      "Monte. Le chef est déjà là-haut."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ombre-tour-clara",
+    "title": "Ombre",
+    "name": "Clara",
+    "payout": 20,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 20,
+        "level": 46,
+        "heldItem": null
+      },
+      {
+        "species": 42,
+        "level": 47,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu montes aider Fontaine ? Sérieusement ?"
+    ],
+    "defeat": [
+      "J’ai été soignée par la Guérisseuse de Brumemarais quand j’étais petite. Elle tousse, maintenant.",
+      "Va voir ce qu’il y a au sommet. Juge par toi-même."
+    ],
+    "after": [
+      "Nyx t’a ouvert les portes, hein ? Elle t’aime bien, on dirait."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "garde-tour-marc",
+    "title": "Garde Prismatech",
+    "name": "Marc",
+    "payout": 40,
+    "ai": "trainer",
+    "team": [
+      {
+        "species": 82,
+        "level": 47,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 47,
+        "heldItem": null
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Tour sous alerte ! Personne ne passe, ni Ombre ni gamin !"
+    ],
+    "defeat": [
+      "Bon… Je n’étais pas payé pour ça, de toute façon."
+    ],
+    "after": [
+      "La direction est au dernier étage. Bonne chance."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "fontaine",
+    "title": "PDG de Prismatech",
+    "name": "Fontaine",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 82,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 48,
+        "heldItem": null
+      },
+      {
+        "species": 53,
+        "level": 49,
+        "heldItem": null
+      },
+      {
+        "species": 80,
+        "level": 50,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "hyper_potion",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": true,
+    "intro": [
+      "Encore toi ! Tu tombes bien : j’ai un prototype à tester.",
+      "Amplificateur Prisme, activation !"
+    ],
+    "defeat": [
+      "Impossible… Mon Amplificateur… Ma tour… Tout ce que j’ai bâti !"
+    ],
+    "after": [
+      "Vous n’avez arrêté que la marionnette."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "aubepine",
+    "title": "Pr.",
+    "name": "Aubépine",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 137,
+        "level": 66,
+        "heldItem": null
+      },
+      {
+        "species": 101,
+        "level": 66,
+        "heldItem": null
+      },
+      {
+        "species": 110,
+        "level": 67,
+        "heldItem": null
+      },
+      {
+        "species": 97,
+        "level": 67,
+        "heldItem": null
+      },
+      {
+        "species": 82,
+        "level": 68,
+        "heldItem": null
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Alors montre-moi ce que vaut ce fameux lien."
+    ],
+    "defeat": [
+      "Ça ne change rien. Rien du tout."
+    ],
+    "after": [
+      "Ce lien… c’est donc ça que je n’ai jamais voulu voir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "syntherion-controle",
+    "title": "Pr.",
+    "name": "Aubépine",
+    "payout": 0,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 150,
+        "level": 70,
+        "heldItem": "gem_syntherion_mind",
+        "moves": [
+          "mind_wave",
+          "shard_rain",
+          "seal_lock",
+          "mental_wall"
+        ],
+        "ivs": 0
+      }
+    ],
+    "items": [],
+    "hasBracelet": false,
+    "hasAmplifier": true,
+    "intro": [
+      "Mewtwo. Écrase-les."
+    ],
+    "defeat": [
+      "Non… Non ! Mewtwo, relève-toi !"
+    ],
+    "after": [
+      "…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "kael-bonus",
+    "title": "Chef Éclipse",
+    "name": "Kaël",
+    "payout": 80,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 105,
+        "level": 68,
+        "heldItem": null
+      },
+      {
+        "species": 34,
+        "level": 68,
+        "heldItem": null
+      },
+      {
+        "species": 22,
+        "level": 68,
+        "heldItem": null
+      },
+      {
+        "species": 59,
+        "level": 69,
+        "heldItem": null
+      },
+      {
+        "species": 131,
+        "level": 69,
+        "heldItem": null
+      },
+      {
+        "species": 127,
+        "level": 70,
+        "heldItem": "gem_acridor"
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Montre-moi jusqu’où ce lien t’a mené. Et cette fois, je ne retiens rien.",
+      "Bracelet Prisme… Je n’avais plus porté ça depuis vingt ans."
+    ],
+    "defeat": [
+      "Tu es plus fort que moi. Bien plus fort.",
+      "Ta mère serait fière. Moi, je le suis."
+    ],
+    "after": [
+      "Merci d’avoir tenu bon. Quand je n’étais pas là."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet"
+  },
+  {
+    "id": "tour-gaspard",
+    "title": "Champion d'Arène",
+    "name": "Gaspard",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 95,
+        "level": 60,
+        "heldItem": null,
+        "moves": [
+          "flint_blade",
+          "major_quake",
+          "iron_mace",
+          "mass_slam"
+        ]
+      },
+      {
+        "species": 141,
+        "level": 61,
+        "heldItem": null,
+        "moves": [
+          "flint_blade",
+          "undertow_strike",
+          "heavy_pincer",
+          "dusk_blade"
+        ]
+      },
+      {
+        "species": 139,
+        "level": 62,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "prism_shards",
+          "frost_bolt",
+          "nap"
+        ]
+      },
+      {
+        "species": 112,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "flint_blade",
+          "mass_slam",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 76,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "shattering_fist",
+          "flint_blade",
+          "major_quake",
+          "mass_slam"
+        ]
+      },
+      {
+        "species": 142,
+        "level": 65,
+        "heldItem": "gem_fossifly",
+        "moves": [
+          "flint_blade",
+          "crushing_jaw",
+          "wing_beat",
+          "major_quake"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Hmpf. Te revoilà.",
+      "J’ai creusé plus profond, depuis. La roche du dessous, elle est plus dure. Voyons ça !"
+    ],
+    "defeat": [
+      "Ha ! Toujours aussi solide, demi-portion.",
+      "Redescends demain. La montagne ne bouge pas, moi non plus."
+    ],
+    "after": [
+      "Mes Pokémon récupèrent. Moi aussi, d’ailleurs."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-mila",
+    "title": "Championne d'Arène",
+    "name": "Mila",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 45,
+        "level": 60,
+        "heldItem": null,
+        "moves": [
+          "petal_whirl",
+          "toxic_deluge",
+          "stardust",
+          "slumber_pollen"
+        ]
+      },
+      {
+        "species": 114,
+        "level": 61,
+        "heldItem": null,
+        "moves": [
+          "bramble_strike",
+          "mass_slam",
+          "creeping_venom",
+          "nap"
+        ]
+      },
+      {
+        "species": 71,
+        "level": 62,
+        "heldItem": null,
+        "moves": [
+          "chloro_beam",
+          "toxic_deluge",
+          "great_sap",
+          "stiff_spores"
+        ]
+      },
+      {
+        "species": 47,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "bramble_strike",
+          "razor_elytra",
+          "clean_cut",
+          "slumber_pollen"
+        ]
+      },
+      {
+        "species": 103,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "great_sap",
+          "slumber_pollen",
+          "dream_feast"
+        ]
+      },
+      {
+        "species": 3,
+        "level": 66,
+        "heldItem": "gem_moundbrock",
+        "moves": [
+          "chloro_beam",
+          "toxic_deluge",
+          "major_quake",
+          "hungry_seed"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Oh, bonjour… L’arbre a fait de nouvelles feuilles, tu as vu ?",
+      "Il a grandi en pensant à toi. Nous aussi. On recommence, doucement ?"
+    ],
+    "defeat": [
+      "Les fleurs se tournent encore vers toi.",
+      "Elles sont têtues. Comme toi, je crois."
+    ],
+    "after": [
+      "Laisse-nous dormir jusqu’à demain. Même les arbres se reposent."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-nerea",
+    "title": "Championne d'Arène",
+    "name": "Néréa",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 121,
+        "level": 61,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "psychokinesis",
+          "electric_arc",
+          "frost_bolt"
+        ]
+      },
+      {
+        "species": 62,
+        "level": 62,
+        "heldItem": null,
+        "moves": [
+          "undertow_strike",
+          "shattering_fist",
+          "major_quake",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 73,
+        "level": 62,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "toxic_deluge",
+          "frost_bolt",
+          "creeping_venom"
+        ]
+      },
+      {
+        "species": 99,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "undertow_strike",
+          "heavy_pincer",
+          "iron_mace",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 130,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "undertow_strike",
+          "crushing_jaw",
+          "mass_slam",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 9,
+        "level": 66,
+        "heldItem": "gem_diveropus",
+        "moves": [
+          "abyss_cannon",
+          "brass_salvo",
+          "frost_bolt",
+          "sinister_wave"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Yo ! La marée est remontée, et cette fois c’est une grande !",
+      "Accroche-toi, je ne retiens plus rien !"
+    ],
+    "defeat": [
+      "Waouh ! Encore retournée !",
+      "Un jour, je l’aurai, cette vague. Un jour !"
+    ],
+    "after": [
+      "Marée basse pour aujourd’hui. Reviens demain, elle sera haute !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-ivan-ohm",
+    "title": "Champion d'Arène",
+    "name": "Ivan Ohm",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 101,
+        "level": 62,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "shard_rain",
+          "numbing_field",
+          "prism_screen"
+        ]
+      },
+      {
+        "species": 82,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "brass_salvo",
+          "shard_rain",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 137,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "triple_prism",
+          "psychokinesis",
+          "second_wind"
+        ]
+      },
+      {
+        "species": 26,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "stardust",
+          "shard_rain",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 135,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "spectral_orb",
+          "shard_rain",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 125,
+        "level": 67,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "psychokinesis",
+          "shattering_fist",
+          "numbing_field"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Ah ! Ma résistance préférée ! J’ai tout recalibré !",
+      "Tous mes instruments prévoient ma victoire. Enfin, presque tous. J’ai débranché les autres !"
+    ],
+    "defeat": [
+      "Fascinant ! Le fusible a encore sauté !",
+      "Je note : prévoir un plus gros fusible."
+    ],
+    "after": [
+      "Recharge en cours. Compte une bonne nuit !"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-samira",
+    "title": "Championne d'Arène",
+    "name": "Samira",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 51,
+        "level": 63,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "all_out_rush",
+          "rockfall",
+          "creeping_venom"
+        ]
+      },
+      {
+        "species": 28,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "venom_point",
+          "flint_blade",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 105,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "shattering_fist",
+          "rockfall",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 31,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "venom_point",
+          "crushing_jaw",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 112,
+        "level": 66,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "flint_blade",
+          "mass_slam",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 34,
+        "level": 68,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "venom_point",
+          "mass_slam",
+          "rockfall"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Le vent a tourné, et il t’a ramené.",
+      "Les dunes ont changé de forme. Pas mon regard. Combats."
+    ],
+    "defeat": [
+      "Le sable te connaît, maintenant.",
+      "Tu marches dessus comme si tu étais né ici."
+    ],
+    "after": [
+      "Le désert dort. Reviens quand il se lèvera."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-ignace",
+    "title": "Champion d'Arène",
+    "name": "Ignace",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 38,
+        "level": 64,
+        "heldItem": null,
+        "moves": [
+          "ardent_breath",
+          "psychokinesis",
+          "spectral_orb",
+          "great_sap"
+        ]
+      },
+      {
+        "species": 78,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "searing_charge",
+          "all_out_rush",
+          "ember_ring",
+          "streamline"
+        ]
+      },
+      {
+        "species": 136,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "searing_charge",
+          "mass_slam",
+          "creeping_venom",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 126,
+        "level": 66,
+        "heldItem": null,
+        "moves": [
+          "ardent_breath",
+          "psychokinesis",
+          "shattering_fist",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 59,
+        "level": 67,
+        "heldItem": null,
+        "moves": [
+          "conflagration",
+          "crushing_jaw",
+          "major_quake",
+          "scorching_sky"
+        ]
+      },
+      {
+        "species": 6,
+        "level": 69,
+        "heldItem": "gem_pyroram_solar",
+        "moves": [
+          "ardent_breath",
+          "chloro_beam",
+          "wing_beat",
+          "major_quake"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "HA ! Je t’attendais, le soufflet à la main !",
+      "J’ai chauffé la forge à blanc ! Personne n’en ressort entier !"
+    ],
+    "defeat": [
+      "BOUM ! Et c’est encore moi qui fonds !",
+      "Du métal pareil, gamin, on n’en trouve pas deux fois !"
+    ],
+    "after": [
+      "La forge refroidit… Non, je plaisante ! Mais reviens demain."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-hilda",
+    "title": "Championne d'Arène",
+    "name": "Hilda",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 87,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "tide_pulse",
+          "mass_slam",
+          "nap"
+        ]
+      },
+      {
+        "species": 143,
+        "level": 66,
+        "heldItem": null,
+        "moves": [
+          "frost_claws",
+          "mass_slam",
+          "major_quake",
+          "nap"
+        ]
+      },
+      {
+        "species": 124,
+        "level": 67,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "psychokinesis",
+          "spectral_orb",
+          "dreamy_kiss"
+        ]
+      },
+      {
+        "species": 91,
+        "level": 67,
+        "heldItem": null,
+        "moves": [
+          "frost_claws",
+          "abyss_cannon",
+          "mass_slam",
+          "nap"
+        ]
+      },
+      {
+        "species": 80,
+        "level": 69,
+        "heldItem": "gem_pearlmit",
+        "moves": [
+          "tide_pulse",
+          "psychokinesis",
+          "frost_bolt",
+          "nap"
+        ]
+      },
+      {
+        "species": 131,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "abyss_cannon",
+          "electric_arc",
+          "nap"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Tu as repris le chemin. C’est bien.",
+      "Le sommet ne s’en va jamais. C’est nous qui changeons. Montre-moi."
+    ],
+    "defeat": [
+      "Ton pas est plus sûr qu’avant. Et le mien aussi, je crois.",
+      "Continue de monter. Pas à pas."
+    ],
+    "after": [
+      "Respire. La montagne sera encore là demain."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "tour-elio",
+    "title": "Champion d'Arène",
+    "name": "Elio",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 80,
+        "level": 65,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "tide_pulse",
+          "frost_bolt",
+          "nap"
+        ]
+      },
+      {
+        "species": 122,
+        "level": 66,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "stardust",
+          "electric_arc",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 121,
+        "level": 67,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "abyss_cannon",
+          "frost_bolt",
+          "electric_arc"
+        ]
+      },
+      {
+        "species": 103,
+        "level": 68,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "great_sap",
+          "slumber_pollen",
+          "dream_feast"
+        ]
+      },
+      {
+        "species": 97,
+        "level": 68,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "spectral_orb",
+          "scheme",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 65,
+        "level": 70,
+        "heldItem": "gem_hareacle",
+        "moves": [
+          "psychokinesis",
+          "stardust",
+          "shard_rain",
+          "second_wind"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Bonjour. Tu as deux minutes d’avance sur ma vision.",
+      "J’ai regardé la fin de ce combat des dizaines de fois. Elle change à chaque fois. C’est merveilleux."
+    ],
+    "defeat": [
+      "Ça, je l’avais vu. Une fois sur dix.",
+      "Garde cet avenir-là. Il te va bien."
+    ],
+    "after": [
+      "Je te vois revenir demain. Ou alors c’est quelqu’un qui te ressemble."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "period": "day"
+  },
+  {
+    "id": "ligue2-vipera",
+    "title": "Conseil 4",
+    "name": "Vipéra",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 89,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "venom_point",
+          "crushing_jaw",
+          "major_quake",
+          "liquid_body"
+        ]
+      },
+      {
+        "species": 31,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "venom_point",
+          "major_quake",
+          "crushing_jaw",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 34,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "venom_point",
+          "all_out_rush",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 110,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "toxic_deluge",
+          "sinister_wave",
+          "spectral_orb",
+          "creeping_venom"
+        ]
+      },
+      {
+        "species": 15,
+        "level": 72,
+        "heldItem": "gem_pincerwig",
+        "moves": [
+          "razor_elytra",
+          "venom_point",
+          "crushing_jaw",
+          "war_dance"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Bon retour dans mon laboratoire, petit chimiste.",
+      "J’ai étudié ta résistance. J’ai changé la formule. Goûte."
+    ],
+    "defeat": [
+      "Encore immunisé. Tu es un sujet exaspérant.",
+      "Je t’adore."
+    ],
+    "after": [
+      "Passe. Et ne touche toujours à rien."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new"
+  },
+  {
+    "id": "ligue2-bastien",
+    "title": "Conseil 4",
+    "name": "Bastien",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 106,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "martial_leap",
+          "major_quake",
+          "rockfall",
+          "afterimages"
+        ]
+      },
+      {
+        "species": 107,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "shattering_fist",
+          "frost_claws",
+          "volt_strike",
+          "martial_focus"
+        ]
+      },
+      {
+        "species": 57,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "shattering_fist",
+          "crushing_jaw",
+          "major_quake",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 62,
+        "level": 72,
+        "heldItem": null,
+        "moves": [
+          "shattering_fist",
+          "undertow_strike",
+          "major_quake",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 68,
+        "level": 73,
+        "heldItem": null,
+        "moves": [
+          "shattering_fist",
+          "major_quake",
+          "rockfall",
+          "martial_focus"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": false,
+    "hasAmplifier": false,
+    "intro": [
+      "Torin a rouvert son dojo. J’y passe tous les soirs. L’élève apprend au maître.",
+      "Pas de discours. En garde !"
+    ],
+    "defeat": [
+      "Respect. Encore.",
+      "Je dirai à Torin que tu frappes toujours aussi juste."
+    ],
+    "after": [
+      "Va. Garde haute."
+    ],
+    "reward": null,
+    "requires": [
+      "ligue2-vipera"
+    ],
+    "source": "new"
+  },
+  {
+    "id": "ligue2-octavia",
+    "title": "Conseil 4",
+    "name": "Octavia",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 42,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "venom_point",
+          "piercing_dive",
+          "crushing_jaw",
+          "misleading_halo"
+        ]
+      },
+      {
+        "species": 93,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "spectral_orb",
+          "toxic_deluge",
+          "grave_talons",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 97,
+        "level": 72,
+        "heldItem": null,
+        "moves": [
+          "spectral_orb",
+          "psychokinesis",
+          "scheme",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 94,
+        "level": 72,
+        "heldItem": null,
+        "moves": [
+          "spectral_orb",
+          "toxic_deluge",
+          "electric_arc",
+          "spiral_gaze"
+        ]
+      },
+      {
+        "species": 94,
+        "level": 73,
+        "heldItem": "gem_miasmire",
+        "moves": [
+          "spectral_orb",
+          "sinister_wave",
+          "spiral_gaze",
+          "dream_feast"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Ah, te revoilà… Les ombres t’ont gardé une place.",
+      "Elles n’ont plus peur, tu sais. Elles sont seulement… curieuses !"
+    ],
+    "defeat": [
+      "Elles applaudissent. Tu les entends ? Non ? Dommage.",
+      "C’est très joli."
+    ],
+    "after": [
+      "Le dragon t’attend. Il fait les cent pas depuis ce matin."
+    ],
+    "reward": null,
+    "requires": [
+      "ligue2-bastien"
+    ],
+    "source": "new"
+  },
+  {
+    "id": "ligue2-azur",
+    "title": "Conseil 4",
+    "name": "Azur",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 117,
+        "level": 71,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "aurora_breath",
+          "frost_bolt",
+          "dragon_rite"
+        ]
+      },
+      {
+        "species": 142,
+        "level": 72,
+        "heldItem": null,
+        "moves": [
+          "flint_blade",
+          "crushing_jaw",
+          "major_quake",
+          "wing_beat"
+        ]
+      },
+      {
+        "species": 6,
+        "level": 73,
+        "heldItem": null,
+        "moves": [
+          "forge_hammer",
+          "major_quake",
+          "scale_talons",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 149,
+        "level": 74,
+        "heldItem": null,
+        "moves": [
+          "aurora_breath",
+          "conflagration",
+          "frost_bolt",
+          "electric_arc"
+        ]
+      },
+      {
+        "species": 130,
+        "level": 74,
+        "heldItem": "gem_abysspike",
+        "moves": [
+          "undertow_strike",
+          "crushing_jaw",
+          "mass_slam",
+          "war_dance"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Je ne me suis pas incliné. Je me suis entraîné.",
+      "Le ciel entier est avec moi. Viens."
+    ],
+    "defeat": [
+      "… Deux fois.",
+      "Bien. Alors je volerai plus haut."
+    ],
+    "after": [
+      "Valérian t’attend. Il sourit déjà."
+    ],
+    "reward": null,
+    "requires": [
+      "ligue2-octavia"
+    ],
+    "source": "new"
+  },
+  {
+    "id": "ligue2-valerian",
+    "title": "Maître de la Ligue",
+    "name": "Valérian",
+    "payout": 100,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 128,
+        "level": 73,
+        "heldItem": null,
+        "moves": [
+          "all_out_rush",
+          "shattering_fist",
+          "major_quake",
+          "war_dance"
+        ]
+      },
+      {
+        "species": 134,
+        "level": 73,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "frost_bolt",
+          "spectral_orb",
+          "nap"
+        ]
+      },
+      {
+        "species": 112,
+        "level": 74,
+        "heldItem": null,
+        "moves": [
+          "major_quake",
+          "flint_blade",
+          "mass_slam",
+          "numbing_field"
+        ]
+      },
+      {
+        "species": 131,
+        "level": 74,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "abyss_cannon",
+          "electric_arc",
+          "psychokinesis"
+        ]
+      },
+      {
+        "species": 149,
+        "level": 74,
+        "heldItem": null,
+        "moves": [
+          "aurora_breath",
+          "frost_bolt",
+          "electric_arc",
+          "conflagration"
+        ]
+      },
+      {
+        "species": 115,
+        "level": 75,
+        "heldItem": "gem_mopossum",
+        "moves": [
+          "mass_slam",
+          "shattering_fist",
+          "major_quake",
+          "second_wind"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 2
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Te voilà, Maître. Oui, c’est ton titre, à présent. Et j’aimerais beaucoup te le reprendre.",
+      "Mes compagnons et moi n’avons jamais été aussi prêts. Offrons-leur le plus beau des combats !"
+    ],
+    "defeat": [
+      "Magnifique. J’ai donné tout ce que j’avais, et tu en avais encore.",
+      "Il n’y a qu’un seul dresseur dont j’ai dit ça avant toi."
+    ],
+    "after": [
+      "Reviens quand tu veux. La Ligue n’a jamais été aussi vivante."
+    ],
+    "reward": null,
+    "requires": [
+      "ligue2-azur"
+    ],
+    "source": "new"
+  },
+  {
+    "id": "leo-8-s1",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "piercing_dive",
+          "mass_slam",
+          "creeping_venom",
+          "streamline"
+        ]
+      },
+      {
+        "species": 65,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "stardust",
+          "shard_rain",
+          "second_wind"
+        ]
+      },
+      {
+        "species": 128,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "all_out_rush",
+          "shattering_fist",
+          "major_quake",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 103,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "great_sap",
+          "slumber_pollen",
+          "dream_feast"
+        ]
+      },
+      {
+        "species": 101,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "shard_rain",
+          "numbing_field",
+          "sky_bolt"
+        ]
+      },
+      {
+        "species": 3,
+        "level": 72,
+        "heldItem": "gem_moundbrock",
+        "moves": [
+          "chloro_beam",
+          "toxic_deluge",
+          "major_quake",
+          "hungry_seed"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Assistant du professeur, ça veut surtout dire ranger des Sphères. J’ai eu le temps de m’entraîner !",
+      "Notre combat de la semaine, c’est sacré. Allez, donne tout !"
+    ],
+    "defeat": [
+      "Raaah ! Encore toi !",
+      "T’inquiète, la semaine prochaine, je t’ai."
+    ],
+    "after": [
+      "J’ai des dossiers à classer… et une stratégie à revoir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet",
+    "period": "week"
+  },
+  {
+    "id": "leo-8-s4",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "piercing_dive",
+          "mass_slam",
+          "creeping_venom",
+          "streamline"
+        ]
+      },
+      {
+        "species": 65,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "stardust",
+          "shard_rain",
+          "second_wind"
+        ]
+      },
+      {
+        "species": 128,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "all_out_rush",
+          "shattering_fist",
+          "major_quake",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 103,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "great_sap",
+          "slumber_pollen",
+          "dream_feast"
+        ]
+      },
+      {
+        "species": 101,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "shard_rain",
+          "numbing_field",
+          "sky_bolt"
+        ]
+      },
+      {
+        "species": 6,
+        "level": 72,
+        "heldItem": "gem_pyroram_forge",
+        "moves": [
+          "forge_hammer",
+          "major_quake",
+          "scale_talons",
+          "war_dance"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Assistant du professeur, ça veut surtout dire ranger des Sphères. J’ai eu le temps de m’entraîner !",
+      "Notre combat de la semaine, c’est sacré. Allez, donne tout !"
+    ],
+    "defeat": [
+      "Raaah ! Encore toi !",
+      "T’inquiète, la semaine prochaine, je t’ai."
+    ],
+    "after": [
+      "J’ai des dossiers à classer… et une stratégie à revoir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet",
+    "period": "week"
+  },
+  {
+    "id": "leo-8-s7",
+    "title": "Rival",
+    "name": "Léo",
+    "payout": 35,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 18,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "piercing_dive",
+          "mass_slam",
+          "creeping_venom",
+          "streamline"
+        ]
+      },
+      {
+        "species": 65,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "stardust",
+          "shard_rain",
+          "second_wind"
+        ]
+      },
+      {
+        "species": 128,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "all_out_rush",
+          "shattering_fist",
+          "major_quake",
+          "rockfall"
+        ]
+      },
+      {
+        "species": 103,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "great_sap",
+          "slumber_pollen",
+          "dream_feast"
+        ]
+      },
+      {
+        "species": 101,
+        "level": 70,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "shard_rain",
+          "numbing_field",
+          "sky_bolt"
+        ]
+      },
+      {
+        "species": 9,
+        "level": 72,
+        "heldItem": "gem_diveropus",
+        "moves": [
+          "abyss_cannon",
+          "brass_salvo",
+          "frost_bolt",
+          "sinister_wave"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "itemId": "full_restore",
+        "count": 1
+      }
+    ],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Assistant du professeur, ça veut surtout dire ranger des Sphères. J’ai eu le temps de m’entraîner !",
+      "Notre combat de la semaine, c’est sacré. Allez, donne tout !"
+    ],
+    "defeat": [
+      "Raaah ! Encore toi !",
+      "T’inquiète, la semaine prochaine, je t’ai."
+    ],
+    "after": [
+      "J’ai des dossiers à classer… et une stratégie à revoir."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet",
+    "period": "week"
+  },
+  {
+    "id": "maitre-tour",
+    "title": "Maître de la Tour",
+    "name": "",
+    "payout": 0,
+    "ai": "champion",
+    "team": [
+      {
+        "species": 121,
+        "level": 50,
+        "heldItem": null,
+        "moves": [
+          "abyss_cannon",
+          "psychokinesis",
+          "electric_arc",
+          "frost_bolt"
+        ],
+        "ivs": 31
+      },
+      {
+        "species": 143,
+        "level": 50,
+        "heldItem": null,
+        "moves": [
+          "mass_slam",
+          "major_quake",
+          "frost_claws",
+          "nap"
+        ],
+        "ivs": 31
+      },
+      {
+        "species": 82,
+        "level": 50,
+        "heldItem": null,
+        "moves": [
+          "electric_arc",
+          "brass_salvo",
+          "numbing_field",
+          "shard_rain"
+        ],
+        "ivs": 31
+      },
+      {
+        "species": 149,
+        "level": 50,
+        "heldItem": null,
+        "moves": [
+          "aurora_breath",
+          "frost_bolt",
+          "electric_arc",
+          "conflagration"
+        ],
+        "ivs": 31
+      },
+      {
+        "species": 18,
+        "level": 50,
+        "heldItem": "gem_highsoar",
+        "moves": [
+          "piercing_dive",
+          "mass_slam",
+          "triple_prism",
+          "streamline"
+        ],
+        "ivs": 31
+      }
+    ],
+    "items": [],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "Quarante-huit victoires. Le quarante-neuvième étage n’a pas de fenêtre : on y voit mieux ainsi.",
+      "Il y a plus de quinze ans, quelqu’un est monté jusqu’à moi. Il n’a pas dit un mot. Il a gagné.",
+      "Voyons si vous faites plus de bruit."
+    ],
+    "defeat": [
+      "Voilà. La Tour a retrouvé quelqu’un à regarder.",
+      "Reprenez l’ascension quand il vous plaira. Je garderai la lumière allumée."
+    ],
+    "after": [
+      "Quarante-huit marches, et la dernière était la bonne. Ne vous découragez pas."
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "portrait": "maitre-tour"
+  },
+  {
+    "id": "orion",
+    "title": "",
+    "name": "Orion",
+    "payout": 200,
+    "ai": "perfect",
+    "team": [
+      {
+        "species": 131,
+        "level": 80,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "breaker_wave",
+          "electric_arc",
+          "nap"
+        ],
+        "ivs": 31,
+        "nature": "studious",
+        "evs": {
+          "hp": 252,
+          "spa": 252,
+          "spd": 6
+        }
+      },
+      {
+        "species": 143,
+        "level": 82,
+        "heldItem": null,
+        "moves": [
+          "mass_slam",
+          "major_quake",
+          "all_out_rush",
+          "nap"
+        ],
+        "ivs": 31,
+        "nature": "brawler",
+        "evs": {
+          "hp": 252,
+          "atk": 252,
+          "spd": 6
+        }
+      },
+      {
+        "species": 59,
+        "level": 82,
+        "heldItem": null,
+        "moves": [
+          "conflagration",
+          "all_out_rush",
+          "sly_fang",
+          "streamline"
+        ],
+        "ivs": 31,
+        "nature": "dreamy",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "atk": 6
+        }
+      },
+      {
+        "species": 94,
+        "level": 83,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "electric_arc",
+          "spiral_gaze",
+          "dream_feast"
+        ],
+        "ivs": 31,
+        "nature": "studious",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "hp": 6
+        }
+      },
+      {
+        "species": 149,
+        "level": 84,
+        "heldItem": null,
+        "moves": [
+          "absolute_ray",
+          "major_quake",
+          "whiteout",
+          "streamline"
+        ],
+        "ivs": 31,
+        "nature": "dreamy",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "atk": 6
+        }
+      },
+      {
+        "species": 6,
+        "level": 85,
+        "heldItem": "gem_pyroram_forge",
+        "moves": [
+          "conflagration",
+          "major_quake",
+          "clean_cut",
+          "war_dance"
+        ],
+        "ivs": 31,
+        "nature": "fiery",
+        "evs": {
+          "atk": 252,
+          "spe": 252,
+          "hp": 6
+        }
+      }
+    ],
+    "items": [],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "…"
+    ],
+    "defeat": [
+      "Tu as fait ce que je n’ai pas eu le courage de faire. Merci."
+    ],
+    "after": [
+      "…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "spreadsheet",
+    "music": "battle-orion"
+  },
+  {
+    "id": "orion-revanche",
+    "title": "",
+    "name": "Orion",
+    "payout": 200,
+    "ai": "perfect",
+    "team": [
+      {
+        "species": 131,
+        "level": 80,
+        "heldItem": null,
+        "moves": [
+          "frost_bolt",
+          "breaker_wave",
+          "electric_arc",
+          "nap"
+        ],
+        "ivs": 31,
+        "nature": "studious",
+        "evs": {
+          "hp": 252,
+          "spa": 252,
+          "spd": 6
+        }
+      },
+      {
+        "species": 143,
+        "level": 82,
+        "heldItem": null,
+        "moves": [
+          "mass_slam",
+          "major_quake",
+          "all_out_rush",
+          "nap"
+        ],
+        "ivs": 31,
+        "nature": "brawler",
+        "evs": {
+          "hp": 252,
+          "atk": 252,
+          "spd": 6
+        }
+      },
+      {
+        "species": 59,
+        "level": 82,
+        "heldItem": null,
+        "moves": [
+          "conflagration",
+          "all_out_rush",
+          "sly_fang",
+          "streamline"
+        ],
+        "ivs": 31,
+        "nature": "dreamy",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "atk": 6
+        }
+      },
+      {
+        "species": 94,
+        "level": 83,
+        "heldItem": null,
+        "moves": [
+          "psychokinesis",
+          "electric_arc",
+          "spiral_gaze",
+          "dream_feast"
+        ],
+        "ivs": 31,
+        "nature": "studious",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "hp": 6
+        }
+      },
+      {
+        "species": 149,
+        "level": 84,
+        "heldItem": null,
+        "moves": [
+          "absolute_ray",
+          "major_quake",
+          "whiteout",
+          "streamline"
+        ],
+        "ivs": 31,
+        "nature": "dreamy",
+        "evs": {
+          "spa": 252,
+          "spe": 252,
+          "atk": 6
+        }
+      },
+      {
+        "species": 6,
+        "level": 85,
+        "heldItem": "gem_pyroram_forge",
+        "moves": [
+          "conflagration",
+          "major_quake",
+          "clean_cut",
+          "war_dance"
+        ],
+        "ivs": 31,
+        "nature": "fiery",
+        "evs": {
+          "atk": 252,
+          "spe": 252,
+          "hp": 6
+        }
+      }
+    ],
+    "items": [],
+    "hasBracelet": true,
+    "hasAmplifier": false,
+    "intro": [
+      "…"
+    ],
+    "defeat": [
+      "…"
+    ],
+    "after": [
+      "…"
+    ],
+    "reward": null,
+    "requires": [],
+    "source": "new",
+    "music": "battle-champion",
+    "period": "week",
+    "pool": {
+      "size": 5,
+      "members": [
+        {
+          "species": 131,
+          "level": 80,
+          "heldItem": null,
+          "moves": [
+            "frost_bolt",
+            "breaker_wave",
+            "electric_arc",
+            "nap"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "hp": 252,
+            "spa": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 143,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "mass_slam",
+            "major_quake",
+            "all_out_rush",
+            "nap"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 59,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "conflagration",
+            "all_out_rush",
+            "sly_fang",
+            "streamline"
+          ],
+          "ivs": 31,
+          "nature": "dreamy",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "atk": 6
+          }
+        },
+        {
+          "species": 94,
+          "level": 83,
+          "heldItem": null,
+          "moves": [
+            "psychokinesis",
+            "electric_arc",
+            "spiral_gaze",
+            "dream_feast"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 149,
+          "level": 84,
+          "heldItem": null,
+          "moves": [
+            "absolute_ray",
+            "major_quake",
+            "whiteout",
+            "streamline"
+          ],
+          "ivs": 31,
+          "nature": "dreamy",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "atk": 6
+          }
+        },
+        {
+          "species": 3,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "chloro_beam",
+            "toxic_deluge",
+            "major_quake",
+            "hungry_seed"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "hp": 252,
+            "spa": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 9,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "abyss_cannon",
+            "brass_salvo",
+            "frost_bolt",
+            "sinister_wave"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "hp": 252,
+            "spa": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 65,
+          "level": 83,
+          "heldItem": null,
+          "moves": [
+            "psychokinesis",
+            "stardust",
+            "shard_rain",
+            "second_wind"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 68,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "shattering_fist",
+            "major_quake",
+            "rockfall",
+            "martial_focus"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 82,
+          "level": 81,
+          "heldItem": null,
+          "moves": [
+            "electric_arc",
+            "brass_salvo",
+            "shard_rain",
+            "numbing_field"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "hp": 252,
+            "spa": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 103,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "psychokinesis",
+            "great_sap",
+            "slumber_pollen",
+            "dream_feast"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "hp": 252,
+            "spa": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 112,
+          "level": 83,
+          "heldItem": null,
+          "moves": [
+            "major_quake",
+            "flint_blade",
+            "mass_slam",
+            "numbing_field"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "spd": 6
+          }
+        },
+        {
+          "species": 121,
+          "level": 83,
+          "heldItem": null,
+          "moves": [
+            "abyss_cannon",
+            "psychokinesis",
+            "electric_arc",
+            "frost_bolt"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 123,
+          "level": 82,
+          "heldItem": null,
+          "moves": [
+            "razor_elytra",
+            "wing_beat",
+            "dusk_blade",
+            "war_dance"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "atk": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 130,
+          "level": 84,
+          "heldItem": null,
+          "moves": [
+            "undertow_strike",
+            "crushing_jaw",
+            "mass_slam",
+            "war_dance"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "atk": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 142,
+          "level": 83,
+          "heldItem": null,
+          "moves": [
+            "flint_blade",
+            "crushing_jaw",
+            "major_quake",
+            "wing_beat"
+          ],
+          "ivs": 31,
+          "nature": "brawler",
+          "evs": {
+            "atk": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        }
+      ],
+      "last": [
+        {
+          "species": 6,
+          "level": 85,
+          "heldItem": "gem_pyroram_forge",
+          "moves": [
+            "conflagration",
+            "major_quake",
+            "clean_cut",
+            "war_dance"
+          ],
+          "ivs": 31,
+          "nature": "fiery",
+          "evs": {
+            "atk": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        },
+        {
+          "species": 6,
+          "level": 85,
+          "heldItem": "gem_pyroram_solar",
+          "moves": [
+            "ardent_breath",
+            "chloro_beam",
+            "major_quake",
+            "scorching_sky"
+          ],
+          "ivs": 31,
+          "nature": "studious",
+          "evs": {
+            "spa": 252,
+            "spe": 252,
+            "hp": 6
+          }
+        }
+      ]
+    }
+  }
+]

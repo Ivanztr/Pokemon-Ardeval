@@ -1,0 +1,1637 @@
+[
+  {
+    "id": "route-01",
+    "name": "Route 1",
+    "biome": "Prairie",
+    "tables": {
+      "grass": [
+        {
+          "species": 16,
+          "min": 2,
+          "max": 4,
+          "rate": 40
+        },
+        {
+          "species": 19,
+          "min": 2,
+          "max": 4,
+          "rate": 40
+        },
+        {
+          "species": 29,
+          "min": 3,
+          "max": 4,
+          "rate": 7
+        },
+        {
+          "species": 32,
+          "min": 3,
+          "max": 4,
+          "rate": 8
+        },
+        {
+          "species": 25,
+          "min": 3,
+          "max": 5,
+          "rate": 5
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-02",
+    "name": "Route 2",
+    "biome": "Sentier rocheux",
+    "tables": {
+      "grass": [
+        {
+          "species": 21,
+          "min": 5,
+          "max": 7,
+          "rate": 35
+        },
+        {
+          "species": 27,
+          "min": 5,
+          "max": 7,
+          "rate": 30
+        },
+        {
+          "species": 74,
+          "min": 5,
+          "max": 7,
+          "rate": 25
+        },
+        {
+          "species": 23,
+          "min": 5,
+          "max": 7,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "mines-roccabrune",
+    "name": "Mines de Roccabrune",
+    "biome": "Grotte",
+    "tables": {
+      "cave": [
+        {
+          "species": 41,
+          "min": 6,
+          "max": 9,
+          "rate": 35
+        },
+        {
+          "species": 74,
+          "min": 6,
+          "max": 9,
+          "rate": 25
+        },
+        {
+          "species": 66,
+          "min": 7,
+          "max": 9,
+          "rate": 15
+        },
+        {
+          "species": 50,
+          "min": 7,
+          "max": 9,
+          "rate": 15
+        },
+        {
+          "species": 95,
+          "min": 8,
+          "max": 10,
+          "rate": 5
+        },
+        {
+          "species": 35,
+          "min": 8,
+          "max": 8,
+          "rate": 5
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-03",
+    "name": "Route 3",
+    "biome": "Lisière boisée",
+    "tables": {
+      "grass": [
+        {
+          "species": 10,
+          "min": 6,
+          "max": 8,
+          "rate": 25
+        },
+        {
+          "species": 13,
+          "min": 6,
+          "max": 8,
+          "rate": 25
+        },
+        {
+          "species": 16,
+          "min": 7,
+          "max": 9,
+          "rate": 20
+        },
+        {
+          "species": 39,
+          "min": 7,
+          "max": 9,
+          "rate": 10
+        },
+        {
+          "species": 43,
+          "min": 7,
+          "max": 9,
+          "rate": 10
+        },
+        {
+          "species": 69,
+          "min": 7,
+          "max": 9,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "foret-sylvebois",
+    "name": "Forêt de Sylvebois",
+    "biome": "Forêt",
+    "tables": {
+      "grass": [
+        {
+          "species": 11,
+          "min": 9,
+          "max": 11,
+          "rate": 15
+        },
+        {
+          "species": 14,
+          "min": 9,
+          "max": 11,
+          "rate": 15
+        },
+        {
+          "species": 46,
+          "min": 10,
+          "max": 12,
+          "rate": 20
+        },
+        {
+          "species": 48,
+          "min": 10,
+          "max": 12,
+          "rate": 20
+        },
+        {
+          "species": 43,
+          "min": 10,
+          "max": 12,
+          "rate": 15
+        },
+        {
+          "species": 69,
+          "min": 10,
+          "max": 12,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-04",
+    "name": "Route 4",
+    "biome": "Rivière forestière",
+    "tables": {
+      "grass": [
+        {
+          "species": 16,
+          "min": 13,
+          "max": 15,
+          "rate": 25
+        },
+        {
+          "species": 48,
+          "min": 12,
+          "max": 14,
+          "rate": 20
+        },
+        {
+          "species": 46,
+          "min": 12,
+          "max": 14,
+          "rate": 20
+        },
+        {
+          "species": 102,
+          "min": 13,
+          "max": 15,
+          "rate": 15
+        },
+        {
+          "species": 114,
+          "min": 14,
+          "max": 16,
+          "rate": 10
+        },
+        {
+          "species": 25,
+          "min": 12,
+          "max": 14,
+          "rate": 10
+        }
+      ],
+      "old": [
+        {
+          "species": 129,
+          "min": 5,
+          "max": 10,
+          "rate": 100
+        }
+      ],
+      "good": [
+        {
+          "species": 60,
+          "min": 15,
+          "max": 25,
+          "rate": 60
+        },
+        {
+          "species": 118,
+          "min": 15,
+          "max": 25,
+          "rate": 40
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-05",
+    "name": "Route 5",
+    "biome": "Plage",
+    "tables": {
+      "grass": [
+        {
+          "species": 98,
+          "min": 15,
+          "max": 17,
+          "rate": 30
+        },
+        {
+          "species": 54,
+          "min": 15,
+          "max": 17,
+          "rate": 25
+        },
+        {
+          "species": 21,
+          "min": 16,
+          "max": 18,
+          "rate": 25
+        },
+        {
+          "species": 52,
+          "min": 15,
+          "max": 17,
+          "rate": 20
+        }
+      ],
+      "surf": [
+        {
+          "species": 72,
+          "min": 20,
+          "max": 30,
+          "rate": 100
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "port-azur",
+    "name": "Port-Azur",
+    "biome": "Côte",
+    "tables": {
+      "good": [
+        {
+          "species": 90,
+          "min": 15,
+          "max": 25,
+          "rate": 60
+        },
+        {
+          "species": 98,
+          "min": 15,
+          "max": 25,
+          "rate": 40
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-06",
+    "name": "Route 6",
+    "biome": "Pont maritime",
+    "tables": {
+      "grass": [
+        {
+          "species": 17,
+          "min": 20,
+          "max": 22,
+          "rate": 25
+        },
+        {
+          "species": 84,
+          "min": 20,
+          "max": 22,
+          "rate": 25
+        },
+        {
+          "species": 54,
+          "min": 20,
+          "max": 22,
+          "rate": 20
+        },
+        {
+          "species": 79,
+          "min": 20,
+          "max": 22,
+          "rate": 15
+        },
+        {
+          "species": 52,
+          "min": 20,
+          "max": 22,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "centrale-voltaria",
+    "name": "Centrale de Voltaria",
+    "biome": "Intérieur industriel",
+    "tables": {
+      "cave": [
+        {
+          "species": 81,
+          "min": 25,
+          "max": 28,
+          "rate": 35
+        },
+        {
+          "species": 100,
+          "min": 25,
+          "max": 28,
+          "rate": 35
+        },
+        {
+          "species": 25,
+          "min": 25,
+          "max": 27,
+          "rate": 20
+        },
+        {
+          "species": 125,
+          "min": 28,
+          "max": 30,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-07",
+    "name": "Route 7",
+    "biome": "Zone industrielle",
+    "tables": {
+      "grass": [
+        {
+          "species": 109,
+          "min": 26,
+          "max": 28,
+          "rate": 30
+        },
+        {
+          "species": 88,
+          "min": 26,
+          "max": 28,
+          "rate": 30
+        },
+        {
+          "species": 81,
+          "min": 26,
+          "max": 28,
+          "rate": 20
+        },
+        {
+          "species": 20,
+          "min": 27,
+          "max": 29,
+          "rate": 20
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-08",
+    "name": "Route 8",
+    "biome": "Marécages",
+    "tables": {
+      "grass": [
+        {
+          "species": 23,
+          "min": 27,
+          "max": 29,
+          "rate": 25
+        },
+        {
+          "species": 44,
+          "min": 28,
+          "max": 30,
+          "rate": 20
+        },
+        {
+          "species": 47,
+          "min": 28,
+          "max": 30,
+          "rate": 15
+        },
+        {
+          "species": 54,
+          "min": 27,
+          "max": 29,
+          "rate": 15
+        },
+        {
+          "species": 48,
+          "min": 27,
+          "max": 29,
+          "rate": 15
+        },
+        {
+          "species": 61,
+          "min": 28,
+          "max": 30,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "tour-des-ames",
+    "name": "Tour des Âmes",
+    "biome": "Tour hantée",
+    "tables": {
+      "cave": [
+        {
+          "species": 92,
+          "min": 28,
+          "max": 32,
+          "rate": 70
+        },
+        {
+          "species": 41,
+          "min": 28,
+          "max": 30,
+          "rate": 20
+        },
+        {
+          "species": 93,
+          "min": 32,
+          "max": 34,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-09",
+    "name": "Route 9",
+    "biome": "Dunes",
+    "tables": {
+      "grass": [
+        {
+          "species": 27,
+          "min": 30,
+          "max": 33,
+          "rate": 35
+        },
+        {
+          "species": 50,
+          "min": 30,
+          "max": 32,
+          "rate": 25
+        },
+        {
+          "species": 104,
+          "min": 30,
+          "max": 32,
+          "rate": 20
+        },
+        {
+          "species": 84,
+          "min": 30,
+          "max": 32,
+          "rate": 20
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "ruines-dunesol",
+    "name": "Ruines de Dunesol",
+    "biome": "Ruines",
+    "tables": {
+      "cave": [
+        {
+          "species": 104,
+          "min": 32,
+          "max": 34,
+          "rate": 30
+        },
+        {
+          "species": 28,
+          "min": 33,
+          "max": 35,
+          "rate": 20
+        },
+        {
+          "species": 63,
+          "min": 30,
+          "max": 32,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 33,
+          "max": 35,
+          "rate": 20
+        },
+        {
+          "species": 111,
+          "min": 33,
+          "max": 35,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-10",
+    "name": "Route 10",
+    "biome": "Canyon Écarlate",
+    "tables": {
+      "grass": [
+        {
+          "species": 75,
+          "min": 34,
+          "max": 36,
+          "rate": 25
+        },
+        {
+          "species": 111,
+          "min": 34,
+          "max": 36,
+          "rate": 20
+        },
+        {
+          "species": 56,
+          "min": 33,
+          "max": 35,
+          "rate": 20
+        },
+        {
+          "species": 132,
+          "min": 33,
+          "max": 35,
+          "rate": 15
+        },
+        {
+          "species": 51,
+          "min": 35,
+          "max": 37,
+          "rate": 10
+        },
+        {
+          "species": 95,
+          "min": 34,
+          "max": 36,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-11",
+    "name": "Route 11",
+    "biome": "Pentes volcaniques",
+    "tables": {
+      "grass": [
+        {
+          "species": 37,
+          "min": 35,
+          "max": 37,
+          "rate": 30
+        },
+        {
+          "species": 58,
+          "min": 35,
+          "max": 37,
+          "rate": 30
+        },
+        {
+          "species": 77,
+          "min": 35,
+          "max": 37,
+          "rate": 25
+        },
+        {
+          "species": 56,
+          "min": 35,
+          "max": 37,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "coeur-du-volcan",
+    "name": "Cœur du Volcan",
+    "biome": "Volcan",
+    "tables": {
+      "cave": [
+        {
+          "species": 126,
+          "min": 38,
+          "max": 40,
+          "rate": 25
+        },
+        {
+          "species": 75,
+          "min": 38,
+          "max": 40,
+          "rate": 25
+        },
+        {
+          "species": 77,
+          "min": 38,
+          "max": 40,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 38,
+          "max": 40,
+          "rate": 20
+        },
+        {
+          "species": 78,
+          "min": 40,
+          "max": 40,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 146,
+        "level": 50
+      }
+    ]
+  },
+  {
+    "id": "route-12",
+    "name": "Route 12",
+    "biome": "Côte de lave refroidie",
+    "tables": {
+      "grass": [
+        {
+          "species": 22,
+          "min": 38,
+          "max": 40,
+          "rate": 30
+        },
+        {
+          "species": 85,
+          "min": 38,
+          "max": 40,
+          "rate": 20
+        },
+        {
+          "species": 77,
+          "min": 38,
+          "max": 40,
+          "rate": 20
+        },
+        {
+          "species": 99,
+          "min": 38,
+          "max": 40,
+          "rate": 15
+        },
+        {
+          "species": 55,
+          "min": 38,
+          "max": 40,
+          "rate": 15
+        }
+      ],
+      "surf": [
+        {
+          "species": 73,
+          "min": 35,
+          "max": 40,
+          "rate": 70
+        },
+        {
+          "species": 86,
+          "min": 35,
+          "max": 40,
+          "rate": 30
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-13",
+    "name": "Route 13",
+    "biome": "Forêt de conifères",
+    "tables": {
+      "grass": [
+        {
+          "species": 102,
+          "min": 38,
+          "max": 40,
+          "rate": 25
+        },
+        {
+          "species": 96,
+          "min": 38,
+          "max": 40,
+          "rate": 25
+        },
+        {
+          "species": 17,
+          "min": 38,
+          "max": 40,
+          "rate": 25
+        },
+        {
+          "species": 44,
+          "min": 38,
+          "max": 40,
+          "rate": 15
+        },
+        {
+          "species": 114,
+          "min": 39,
+          "max": 41,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 143,
+        "level": 40
+      }
+    ]
+  },
+  {
+    "id": "route-14",
+    "name": "Route 14",
+    "biome": "Col enneigé",
+    "tables": {
+      "grass": [
+        {
+          "species": 67,
+          "min": 40,
+          "max": 42,
+          "rate": 25
+        },
+        {
+          "species": 75,
+          "min": 40,
+          "max": 42,
+          "rate": 25
+        },
+        {
+          "species": 22,
+          "min": 40,
+          "max": 42,
+          "rate": 25
+        },
+        {
+          "species": 53,
+          "min": 40,
+          "max": 42,
+          "rate": 15
+        },
+        {
+          "species": 124,
+          "min": 41,
+          "max": 43,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "pic-glace",
+    "name": "Pic Glacé",
+    "biome": "Sommet gelé",
+    "tables": {
+      "cave": [
+        {
+          "species": 124,
+          "min": 44,
+          "max": 46,
+          "rate": 25
+        },
+        {
+          "species": 42,
+          "min": 44,
+          "max": 46,
+          "rate": 25
+        },
+        {
+          "species": 87,
+          "min": 44,
+          "max": 46,
+          "rate": 20
+        },
+        {
+          "species": 91,
+          "min": 44,
+          "max": 46,
+          "rate": 15
+        },
+        {
+          "species": 95,
+          "min": 44,
+          "max": 46,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 144,
+        "level": 50
+      }
+    ]
+  },
+  {
+    "id": "pics-orageux",
+    "name": "Pics Orageux",
+    "biome": "Falaises foudroyées",
+    "tables": {
+      "cave": [
+        {
+          "species": 82,
+          "min": 44,
+          "max": 46,
+          "rate": 30
+        },
+        {
+          "species": 101,
+          "min": 44,
+          "max": 46,
+          "rate": 30
+        },
+        {
+          "species": 125,
+          "min": 44,
+          "max": 46,
+          "rate": 20
+        },
+        {
+          "species": 26,
+          "min": 44,
+          "max": 46,
+          "rate": 20
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 145,
+        "level": 50
+      }
+    ]
+  },
+  {
+    "id": "route-15",
+    "name": "Route 15",
+    "biome": "Toundra",
+    "tables": {
+      "grass": [
+        {
+          "species": 53,
+          "min": 42,
+          "max": 44,
+          "rate": 25
+        },
+        {
+          "species": 85,
+          "min": 42,
+          "max": 44,
+          "rate": 25
+        },
+        {
+          "species": 17,
+          "min": 42,
+          "max": 44,
+          "rate": 25
+        },
+        {
+          "species": 111,
+          "min": 42,
+          "max": 44,
+          "rate": 15
+        },
+        {
+          "species": 124,
+          "min": 42,
+          "max": 44,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "lac-miroir",
+    "name": "Lac Miroir",
+    "biome": "Lac de montagne",
+    "tables": {
+      "grass": [
+        {
+          "species": 55,
+          "min": 42,
+          "max": 44,
+          "rate": 50
+        },
+        {
+          "species": 61,
+          "min": 42,
+          "max": 44,
+          "rate": 50
+        }
+      ],
+      "surf": [
+        {
+          "species": 54,
+          "min": 40,
+          "max": 45,
+          "rate": 50
+        },
+        {
+          "species": 86,
+          "min": 40,
+          "max": 45,
+          "rate": 45
+        },
+        {
+          "species": 131,
+          "min": 40,
+          "max": 45,
+          "rate": 5
+        }
+      ],
+      "good": [
+        {
+          "species": 118,
+          "min": 30,
+          "max": 40,
+          "rate": 85
+        },
+        {
+          "species": 147,
+          "min": 30,
+          "max": 40,
+          "rate": 15
+        }
+      ],
+      "super": [
+        {
+          "species": 119,
+          "min": 40,
+          "max": 45,
+          "rate": 60
+        },
+        {
+          "species": 130,
+          "min": 40,
+          "max": 45,
+          "rate": 30
+        },
+        {
+          "species": 148,
+          "min": 40,
+          "max": 45,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-16",
+    "name": "Route 16",
+    "biome": "Champs de fleurs",
+    "tables": {
+      "grass": [
+        {
+          "species": 35,
+          "min": 42,
+          "max": 44,
+          "rate": 20
+        },
+        {
+          "species": 70,
+          "min": 42,
+          "max": 44,
+          "rate": 20
+        },
+        {
+          "species": 40,
+          "min": 42,
+          "max": 44,
+          "rate": 15
+        },
+        {
+          "species": 12,
+          "min": 42,
+          "max": 44,
+          "rate": 15
+        },
+        {
+          "species": 15,
+          "min": 42,
+          "max": 44,
+          "rate": 15
+        },
+        {
+          "species": 97,
+          "min": 42,
+          "max": 44,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 143,
+        "level": 40
+      }
+    ]
+  },
+  {
+    "id": "route-17",
+    "name": "Route 17",
+    "biome": "Falaises de Ventcourt",
+    "tables": {
+      "grass": [
+        {
+          "species": 18,
+          "min": 46,
+          "max": 48,
+          "rate": 25
+        },
+        {
+          "species": 22,
+          "min": 46,
+          "max": 48,
+          "rate": 25
+        },
+        {
+          "species": 85,
+          "min": 46,
+          "max": 48,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 46,
+          "max": 48,
+          "rate": 20
+        },
+        {
+          "species": 83,
+          "min": 46,
+          "max": 48,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-18",
+    "name": "Route 18",
+    "biome": "Sentier des nuages",
+    "tables": {
+      "grass": [
+        {
+          "species": 18,
+          "min": 46,
+          "max": 48,
+          "rate": 25
+        },
+        {
+          "species": 64,
+          "min": 46,
+          "max": 48,
+          "rate": 20
+        },
+        {
+          "species": 97,
+          "min": 46,
+          "max": 48,
+          "rate": 20
+        },
+        {
+          "species": 49,
+          "min": 46,
+          "max": 48,
+          "rate": 20
+        },
+        {
+          "species": 36,
+          "min": 46,
+          "max": 48,
+          "rate": 15
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-19",
+    "name": "Route 19",
+    "biome": "Mer tropicale",
+    "tables": {
+      "surf": [
+        {
+          "species": 72,
+          "min": 30,
+          "max": 40,
+          "rate": 60
+        },
+        {
+          "species": 116,
+          "min": 30,
+          "max": 40,
+          "rate": 30
+        },
+        {
+          "species": 86,
+          "min": 30,
+          "max": 40,
+          "rate": 10
+        }
+      ],
+      "good": [
+        {
+          "species": 116,
+          "min": 25,
+          "max": 35,
+          "rate": 50
+        },
+        {
+          "species": 120,
+          "min": 25,
+          "max": 35,
+          "rate": 50
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "grotte-marine",
+    "name": "Grotte Marine",
+    "biome": "Grotte côtière",
+    "tables": {
+      "cave": [
+        {
+          "species": 42,
+          "min": 30,
+          "max": 35,
+          "rate": 40
+        },
+        {
+          "species": 99,
+          "min": 30,
+          "max": 35,
+          "rate": 30
+        },
+        {
+          "species": 79,
+          "min": 30,
+          "max": 35,
+          "rate": 30
+        }
+      ],
+      "surf": [
+        {
+          "species": 86,
+          "min": 30,
+          "max": 35,
+          "rate": 40
+        },
+        {
+          "species": 54,
+          "min": 30,
+          "max": 35,
+          "rate": 30
+        },
+        {
+          "species": 73,
+          "min": 30,
+          "max": 35,
+          "rate": 20
+        },
+        {
+          "species": 87,
+          "min": 35,
+          "max": 35,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "reserve-safari",
+    "name": "Île Corallia (Réserve Safari)",
+    "biome": "Jungle, mangrove",
+    "tables": {
+      "safari": [
+        {
+          "species": 102,
+          "min": 30,
+          "max": 35,
+          "rate": 20
+        },
+        {
+          "species": 111,
+          "min": 30,
+          "max": 35,
+          "rate": 15
+        },
+        {
+          "species": 115,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 128,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 123,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 127,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 108,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 46,
+          "min": 30,
+          "max": 35,
+          "rate": 10
+        },
+        {
+          "species": 113,
+          "min": 30,
+          "max": 35,
+          "rate": 5
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-20",
+    "name": "Route 20",
+    "biome": "Plateau d'altitude",
+    "tables": {
+      "grass": [
+        {
+          "species": 30,
+          "min": 48,
+          "max": 50,
+          "rate": 20
+        },
+        {
+          "species": 33,
+          "min": 48,
+          "max": 50,
+          "rate": 20
+        },
+        {
+          "species": 85,
+          "min": 48,
+          "max": 50,
+          "rate": 20
+        },
+        {
+          "species": 53,
+          "min": 48,
+          "max": 50,
+          "rate": 15
+        },
+        {
+          "species": 18,
+          "min": 48,
+          "max": 50,
+          "rate": 15
+        },
+        {
+          "species": 112,
+          "min": 50,
+          "max": 50,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-victoire",
+    "name": "Route Victoire",
+    "biome": "Grotte de cristal",
+    "tables": {
+      "cave": [
+        {
+          "species": 67,
+          "min": 50,
+          "max": 53,
+          "rate": 20
+        },
+        {
+          "species": 75,
+          "min": 50,
+          "max": 53,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 50,
+          "max": 53,
+          "rate": 20
+        },
+        {
+          "species": 95,
+          "min": 50,
+          "max": 53,
+          "rate": 15
+        },
+        {
+          "species": 105,
+          "min": 50,
+          "max": 53,
+          "rate": 10
+        },
+        {
+          "species": 112,
+          "min": 50,
+          "max": 53,
+          "rate": 10
+        },
+        {
+          "species": 106,
+          "min": 50,
+          "max": 53,
+          "rate": 3
+        },
+        {
+          "species": 107,
+          "min": 50,
+          "max": 53,
+          "rate": 2
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-21",
+    "name": "Route 21",
+    "biome": "Toundra aux aurores",
+    "tables": {
+      "grass": [
+        {
+          "species": 85,
+          "min": 52,
+          "max": 54,
+          "rate": 25
+        },
+        {
+          "species": 53,
+          "min": 52,
+          "max": 54,
+          "rate": 25
+        },
+        {
+          "species": 22,
+          "min": 52,
+          "max": 54,
+          "rate": 25
+        },
+        {
+          "species": 87,
+          "min": 52,
+          "max": 54,
+          "rate": 15
+        },
+        {
+          "species": 124,
+          "min": 52,
+          "max": 54,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "route-22",
+    "name": "Route 22",
+    "biome": "Mer volcanique",
+    "tables": {
+      "surf": [
+        {
+          "species": 73,
+          "min": 40,
+          "max": 45,
+          "rate": 70
+        },
+        {
+          "species": 87,
+          "min": 40,
+          "max": 45,
+          "rate": 30
+        }
+      ]
+    },
+    "statics": []
+  },
+  {
+    "id": "caverne-interdite",
+    "name": "Caverne Interdite",
+    "biome": "Grotte (post-game)",
+    "tables": {
+      "cave": [
+        {
+          "species": 132,
+          "min": 55,
+          "max": 60,
+          "rate": 20
+        },
+        {
+          "species": 101,
+          "min": 55,
+          "max": 60,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 55,
+          "max": 60,
+          "rate": 20
+        },
+        {
+          "species": 112,
+          "min": 55,
+          "max": 60,
+          "rate": 15
+        },
+        {
+          "species": 47,
+          "min": 55,
+          "max": 60,
+          "rate": 15
+        },
+        {
+          "species": 94,
+          "min": 55,
+          "max": 60,
+          "rate": 10
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 150,
+        "level": 70
+      }
+    ]
+  },
+  {
+    "id": "mont-zenith",
+    "name": "Mont Zénith",
+    "biome": "Plus haut sommet (post-game)",
+    "tables": {
+      "cave": [
+        {
+          "species": 124,
+          "min": 60,
+          "max": 64,
+          "rate": 25
+        },
+        {
+          "species": 91,
+          "min": 60,
+          "max": 64,
+          "rate": 20
+        },
+        {
+          "species": 87,
+          "min": 60,
+          "max": 64,
+          "rate": 20
+        },
+        {
+          "species": 42,
+          "min": 60,
+          "max": 64,
+          "rate": 20
+        },
+        {
+          "species": 131,
+          "min": 62,
+          "max": 66,
+          "rate": 10
+        },
+        {
+          "species": 149,
+          "min": 65,
+          "max": 68,
+          "rate": 5
+        }
+      ]
+    },
+    "statics": [
+      {
+        "species": 143,
+        "level": 66
+      }
+    ]
+  },
+  {
+    "id": "sanctuaire-originel",
+    "name": "Sanctuaire Originel",
+    "biome": "Sanctuaire (post-game)",
+    "tables": {},
+    "statics": [
+      {
+        "species": 151,
+        "level": 30
+      }
+    ]
+  }
+]

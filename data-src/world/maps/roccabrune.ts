@@ -1,0 +1,228 @@
+/**
+ * Roccabrune, son arène, la Route 2, les Mines de Roccabrune et la Route 3.
+ * Bible : village de mineurs taillé dans la falaise ; arène Roche (Gaspard) dans une mine en
+ * activité ; Mines sur plusieurs niveaux avec chariots et rochers (Poussée).
+ * Tableur (Objets) : Fossile Dôme dans les Mines.
+ * Nouveau (signalé) : plans, PNJ secondaires et répliques, objets au sol, rocher optionnel du
+ * niveau inférieur.
+ * Phase 7 : scène des Ombres dans les Mines (a1-mines), Léo sur la Route 3 (a1-leo-route3).
+ */
+import { PZ, blocker, defineMap, door, hidden, item, lever, npc, sign, trainer, warp, zone } from '../define';
+
+const CART = ['Un wagonnet chargé de minerai bloque la voie.', 'Il faudrait l’aiguiller ailleurs.'];
+
+export const ROCCABRUNE = defineMap({
+  id: 'roccabrune',
+  name: 'Roccabrune',
+  biome: 'hills',
+  kind: 'city',
+  city: { shop: 'roccabrune' },
+  region: { x: 29, y: 86 },
+  connections: { right: 'route-01', up: 'route-02' },
+  rows: [
+    '###########....###########',
+    '#,,,,,,,,,,....,,,,,,,,,,#',
+    '#,GGGGGGG,,....,,,RRRRR,,#',
+    '#,GGGGGGG,,....,,,RRRRR,,#',
+    '#,W||1||W,,....,,,W|2|W,,#',
+    '#,,,,.,,,,,....,,,,,.,,,,#',
+    '#,,,,..................,,#',
+    '#,a,,,,,,,,....,,,,,,,,,,#',
+    '#,CCCCC,,,,....,,,MMMMM,,#',
+    '#,CCCCC,,,,....,,,MMMMM,,,',
+    '#,W|3|W,,,,....,,,W|4|W,,,',
+    '#,,,.,,,,,,...............',
+    '#,,,..........,,,,,,,,,,,,',
+    '#,,,,,,,,,,,,,,,,,,,,,b,,#',
+    '#,,,,,,,,,#####,,,,,,,,,,#',
+    '#,,c,,,,,,#####,,,,,,d,,,#',
+    '##########################',
+  ],
+  legend: {
+    '1': door('porte-arene', 'arene-roccabrune', 'sortie'),
+    '2': door('porte-maison', 'maison', 'sortie'),
+    '3': door('porte-centre', 'centre-de-soins', 'sortie'),
+    '4': door('porte-boutique', 'boutique', 'sortie'),
+    a: sign(['ROCCABRUNE', 'Le village taillé dans la falaise.']),
+    b: npc('miner', 'left', ['Les Mines sont au nord, par la Route 2.', 'Les galeries descendent profond… Gare aux éboulis !'], { move: 'wander', id: 'mineur' }),
+    c: item('antidote'),
+    d: npc('oldwoman', 'down', ['Gaspard a l’air bourru, mais c’est un cœur tendre.', 'Il a sorti mon mari d’un éboulement, autrefois.'], { id: 'ancienne' }),
+  },
+});
+
+export const ARENE_ROCCABRUNE = defineMap({
+  id: 'arene-roccabrune',
+  name: 'Arène de Roccabrune',
+  biome: 'cave',
+  kind: 'interior',
+  // Énigme (spec) : wagonnets de mine à aiguiller. Chaque aiguillage déplace un wagonnet d'une voie
+  // à l'autre ; il faut passer par les deux galeries pour ouvrir le chemin du Champion.
+  rows: [
+    '###############',
+    '######,1,######',
+    '######,,,######',
+    '#######r#######',
+    '#,,,,,,U,,,,,,#',
+    '#,,UUUUUUUUU,,#',
+    '###########q###',
+    '#,,U,,,#,,,U,,#',
+    '#,bU,2,#,3,U,c#',
+    '#,,U,,,#,,,U,,#',
+    '###s#######t###',
+    '#,,U,,,,,,,U,,#',
+    '#,,UUUUUUUUU,,#',
+    '#,a,,,,,,,,,5,#',
+    '#,,,,,4,,,,,,,#',
+    '#######6#######',
+  ],
+  legend: {
+    '1': trainer('gaspard', 'down', 'gaspard', { sight: 0 }),
+    '2': trainer('arene-roccabrune-mineur-gus', 'left', 'miner', { sight: 2 }),
+    '3': trainer('arene-roccabrune-mineur-ada', 'right', 'miner', { sight: 2 }),
+    '4': sign(['ARÈNE DE ROCCABRUNE', 'Champion : Gaspard, le roc inébranlable.', 'Règle de la mine : un aiguillage, un wagonnet.'], { tile: 'S' }),
+    '5': npc('guide', 'left', ['Salut, futur champion !', 'Les wagonnets bloquent les galeries. Chaque aiguillage en déplace un : réfléchis avant de tirer !', 'Gaspard aime la Roche. L’Eau et la Plante la font plier.'], { tile: ',', id: 'guide' }),
+    '6': warp('[', 'sortie', 'roccabrune', 'porte-arene'),
+    a: lever('a', 'lever', ['Vous tirez l’aiguillage. Clang ! Un wagonnet roule d’une voie à l’autre.']),
+    b: lever('b', 'lever', ['Vous tirez l’aiguillage. Un wagonnet grince quelque part au nord…']),
+    c: lever('c', 'lever', ['Vous tirez l’aiguillage. Le wagonnet devant le Champion s’ébranle !']),
+    s: blocker('!' + PZ('arene-roccabrune', 'a'), CART, { look: 'minecart', tile: 'U', id: 'wagonnet-a-ouest' }),
+    t: blocker(PZ('arene-roccabrune', 'a'), CART, { look: 'minecart', tile: 'U', id: 'wagonnet-a-est' }),
+    q: blocker(PZ('arene-roccabrune', 'b'), CART, { look: 'minecart', tile: 'U', id: 'wagonnet-b' }),
+    r: blocker(PZ('arene-roccabrune', 'c'), CART, { look: 'minecart', tile: 'U', id: 'wagonnet-c' }),
+  },
+});
+
+export const ROUTE_02 = defineMap({
+  id: 'route-02',
+  name: 'Route 2',
+  biome: 'hills',
+  kind: 'route',
+  encounters: 'route-02',
+  connections: { down: 'roccabrune' },
+  rows: [
+    '################',
+    '######,1,,######',
+    '######,,,,######',
+    '#,,,,,,,,,,,,,,#',
+    '#,""""",,""""",#',
+    '#,""""",,""a"",#',
+    '#,,,,,,,,,,,,,,#',
+    '#,,,,,##,,,,,,,#',
+    '#,,b,,##,,,,,,,#',
+    '#,,,,,##,,,,,,,#',
+    '#vvvvv##vvvvv,,#',
+    '#,,,,,,,,,,,,,,#',
+    '#,"""""""""""",#',
+    '#,""""""c""""",#',
+    '#,"""""""""""",#',
+    '#,,,,,,,,,,,,,,#',
+    '#,,,,,,,,,,,,d,#',
+    '#,,,,,,,,,,,,,,#',
+    '#,e,,,,,,,,,,,,#',
+    '######....######',
+  ],
+  legend: {
+    '1': warp('(', 'grotte', 'mines-roccabrune-1', 'entree'),
+    a: item('sphere', 1, { tile: '"' }),
+    b: trainer('r2-randonneur-marc', 'right', 'hiker'),
+    c: hidden('potion', 1, { tile: '"' }),
+    d: trainer('r2-gamin-hugo', 'left', 'youngster'),
+    e: sign(['ROUTE 2', 'Nord : Mines de Roccabrune — Sud : Roccabrune']),
+  },
+});
+
+export const MINES_1 = defineMap({
+  id: 'mines-roccabrune-1',
+  name: 'Mines de Roccabrune',
+  biome: 'cave',
+  kind: 'dungeon',
+  encounters: 'mines-roccabrune',
+  region: { x: 21, y: 79 },
+  rows: [
+    '######################',
+    '#######,1,############',
+    '#,,,,,,,,,,,,,##,,,,,#',
+    '#,UUUUUUUUUUU,##,,a,,#',
+    '#,,,,,,,,,,,U,,,,,,,,#',
+    '####,,####,U,####,,###',
+    '#,,,,,,b,,,U,,,,,,,,,#',
+    '#,,,,,,,,,,U,,,,,c,,,#',
+    '#,#########,U#####,,,#',
+    '#,,,,,,,,,,,,,,,,,,,,#',
+    '#,,,d,,,,,,,,,,,,,2,,#',
+    '#,,,,,,,,,,,,,,,,,,,,#',
+    '#,,e,,####z,,,,,,,,,,#',
+    '#,,,,,####,,,,,,,,,,,#',
+    '######,,,,,,,,,,######',
+    '##########,3,#########',
+  ],
+  legend: {
+    '1': warp('(', 'sortie-nord', 'route-03', 'grotte'),
+    '2': warp('/', 'echelle', 'mines-roccabrune-2', 'echelle'),
+    '3': warp('(', 'entree', 'route-02', 'grotte'),
+    a: item('DT01'),
+    b: trainer('mines-mineur-joel', 'down', 'miner'),
+    c: trainer('mines-mineur-rene', 'left', 'miner'),
+    d: trainer('mines-randonneur-paul', 'right', 'hiker'),
+    e: item('super_potion'),
+    z: zone('a1-mines', { w: 11 }),
+  },
+});
+
+export const MINES_2 = defineMap({
+  id: 'mines-roccabrune-2',
+  name: 'Mines de Roccabrune — galerie basse',
+  biome: 'cave',
+  kind: 'dungeon',
+  encounters: 'mines-roccabrune',
+  effects: ['dark'],
+  rows: [
+    '##################',
+    '#,,,,,,,,#,,,,,,,#',
+    '#,1,,,,,,#,,,a,,,#',
+    '#,,,,,,,,O,,,,,,,#',
+    '#,,,,,,,,#,,,,,,,#',
+    '#,,,,,,,,#########',
+    '#,,UUUUU,,,,,,,,,#',
+    '#,,,,,,,,,,,,b,,,#',
+    '##################',
+  ],
+  legend: {
+    '1': warp('/', 'echelle', 'mines-roccabrune-1', 'echelle'),
+    a: item('rare_candy'),
+    b: item('dome_fossil'),
+  },
+});
+
+export const ROUTE_03 = defineMap({
+  id: 'route-03',
+  name: 'Route 3',
+  biome: 'forest',
+  kind: 'route',
+  encounters: 'route-03',
+  connections: { up: 'foret-sylvebois' },
+  rows: [
+    'TTTTTTT....TTTTTTT',
+    'T,,,,,,....,,,,,,T',
+    'T,"""""....""""",T',
+    'T,"""""....""a"",T',
+    'T,,,,,,....,,,,,,T',
+    'TTTT,,,....,,,TTTT',
+    'T,,,,,b....,,,,,,T',
+    'T,,,,,,....,,,,,,T',
+    'T""",,,....,,,"""T',
+    'T""",,,....,,c"""T',
+    'T""",,,....,,,"""T',
+    'T,,,,,,z...,,,,,,T',
+    'T,d,,,,....,,,,,,T',
+    'TTTTTT##1###TTTTTT',
+  ],
+  legend: {
+    '1': warp('(', 'grotte', 'mines-roccabrune-1', 'sortie-nord'),
+    a: item('DT03', 1, { tile: '"' }),
+    b: trainer('r3-scout-leon', 'right', 'bugcatcher'),
+    c: trainer('r3-fillette-zoe', 'left', 'lass'),
+    d: sign(['ROUTE 3', 'Nord : Forêt de Sylvebois — Sud : Mines de Roccabrune']),
+    z: zone('a1-leo-route3', { w: 4, tile: '.' }),
+  },
+});

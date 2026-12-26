@@ -1,0 +1,28 @@
+{
+  "name": "ardeval",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ardéval — jeu de capture et de combat de créatures au tour par tour, région originale.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check:data && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:data": "tsx scripts/build-data.ts",
+    "check:data": "tsx scripts/build-data.ts --check",
+    "build:checkpoints": "tsx scripts/build-checkpoints.ts",
+    "balance": "tsx scripts/balance.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}

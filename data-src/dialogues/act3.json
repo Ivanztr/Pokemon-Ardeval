@@ -1,0 +1,227 @@
+{
+  "_doc": "Acte 3 — La vérité (bible : Clairpré → Célestia). Hélène raconte le passé de Kaël ; la Team Éclipse devient une alliée ; Fontaine et Kaël sont arrêtés après un appel anonyme. Aubépine ne doit toujours pas être soupçonnée ouvertement.",
+  "events": [
+    {
+      "id": "a3-helene",
+      "on": "enter",
+      "map": "maison-joueur",
+      "if": "flag:ev:a2-kael",
+      "steps": [
+        { "act": "Acte 3", "title": "Vérités cachées" },
+        { "walk": "player", "path": "u2" },
+        { "face": "helene", "toward": "player" },
+        { "say": "helene", "text": "Te voilà… Tu en fais une tête. Qu’est-ce qui s’est passé ?" },
+        { "say": "", "text": "Tu racontes tout : le labo de l’Île Cendrée, l’homme masqué… Kaël." },
+        { "emote": "helene", "kind": "…" },
+        { "say": "helene", "text": [
+          "Alors il te l’a dit.",
+          "Ton père travaillait avec la Professeure, il y a vingt ans. Un projet secret, sur l’Île Cendrée.",
+          "Un jour, il y a eu un accident. Une créature s’est échappée, et tout le monde l’a accusé.",
+          "Il est parti pour nous protéger. Il ne m’a jamais dit de qui.",
+          "Ton père était un homme bon. Ne laisse personne te dire le contraire."
+        ] },
+        { "flag": "act3" },
+        { "say": "helene", "text": [
+          "Si tu veux comprendre, va voir Hilda, à Givrecime. Elle le connaissait bien.",
+          "Le téléphérique part de Cendrecime. Hilda t’attendra là-haut, j’en suis sûre."
+        ] }
+      ]
+    },
+    {
+      "id": "a3-hilda",
+      "on": "auto",
+      "map": "arene-givrecime",
+      "if": "flag:beat:hilda & flag:act3",
+      "steps": [
+        { "say": "hilda", "text": [
+          "Kaël… Ton père, c’est ça ? Tu as ses yeux.",
+          "On l’a accusé d’avoir créé une créature monstrueuse, Mewtwo, dans le labo de l’Île Cendrée. Je n’y ai jamais cru.",
+          "Il venait s’entraîner ici, autrefois, avec un garçon qui montait toujours plus haut… Lui aussi a disparu un jour, sans un mot.",
+          "Écoute. La Team Éclipse vise les réserves de Prismite : aux Pics Orageux, au nord de Voltaria, et au Cœur du Volcan, près de Cendrecime.",
+          "Si tu veux comprendre ce que ton père cherche, va là-bas."
+        ] }
+      ]
+    },
+    {
+      "id": "a3-pic-glace",
+      "on": "enter",
+      "map": "pic-glace",
+      "if": "flag:ev:a3-hilda",
+      "steps": [
+        { "spawn": "nivealis", "look": "creature:144", "at": [10, 1] },
+        { "camera": [10, 2] },
+        { "say": "", "text": "Un souffle glacé traverse la grotte…" },
+        { "emote": "nivealis", "kind": "!" },
+        { "say": "", "text": "Un Pokémon aux ailes de givre se pose sur la glace : Artikodin !" },
+        { "flash": "white" },
+        { "despawn": "nivealis" },
+        { "say": "", "text": "Il s’envole par une faille de la voûte. Peut-être reviendra-t-il quand le calme sera revenu sur Ardéval." },
+        { "camera": "player" }
+      ]
+    },
+    {
+      "id": "a3-pics",
+      "on": "zone",
+      "if": "flag:act3",
+      "steps": [
+        { "spawn": "sabine", "look": "sabine", "at": [11, 1], "facing": "down" },
+        { "face": "player", "toward": "sabine" },
+        { "battle": "sabine-2" },
+        { "say": "", "text": "Le ciel se déchire. Un éclair frappe le sommet !" },
+        { "flash": "white", "times": 2 },
+        { "shake": 500 },
+        { "spawn": "fulgibex", "look": "creature:145", "at": [13, 1] },
+        { "say": "", "text": "Un Pokémon aux ailes de foudre apparaît dans la lumière : Électhor !" },
+        { "emote": "sabine", "kind": "!" },
+        { "say": "sabine", "text": "Même le gardien des Pics fuit cette région… Tu comprends, maintenant ?" },
+        { "flash": "white" },
+        { "despawn": "fulgibex" },
+        { "say": "", "text": "Électhor disparaît dans les nuages d’orage." },
+        { "say": "sabine", "text": [
+          "On ne fera pas sauter la réserve aujourd’hui. Mais ça ne change rien.",
+          "À qui profitent les badges que tu collectionnes ? Pose-toi la question."
+        ] },
+        { "despawn": "sabine" }
+      ]
+    },
+    {
+      "id": "a3-volcan",
+      "on": "zone",
+      "if": "flag:act3",
+      "steps": [
+        { "spawn": "torin", "look": "torin", "at": [10, 3], "facing": "down" },
+        { "face": "player", "toward": "torin" },
+        { "battle": "torin-2" },
+        { "say": "", "text": "La roche gronde. Une silhouette ailée jaillit de la lave en fusion !" },
+        { "shake": 600 },
+        { "spawn": "obsidours", "look": "creature:146", "at": [10, 2] },
+        { "flash": "red" },
+        { "say": "", "text": "Sulfura, le gardien du volcan, pousse un cri terrible." },
+        { "say": "torin", "text": "Les foreuses de Prismatech l’ont réveillé… Voilà ce qu’ils font à cette terre." },
+        { "flash": "white" },
+        { "despawn": "obsidours" },
+        { "say": "", "text": "Sulfura s’envole dans une pluie de braises et disparaît." },
+        { "say": "torin", "text": [
+          "Le jour où tu sauras pour qui tu te bats, tu comprendras.",
+          "Kaël n’a jamais voulu que tu sois mêlé à tout ça."
+        ] },
+        { "despawn": "torin" }
+      ]
+    },
+    {
+      "id": "a3-celestia",
+      "on": "enter",
+      "map": "celestia",
+      "if": "badge:7 & flag:ev:a3-pics & flag:ev:a3-volcan",
+      "steps": [
+        { "spawn": "nyx", "look": "nyx", "at": [23, 7], "facing": "down" },
+        { "camera": [23, 7] },
+        { "say": "nyx", "text": [
+          "Hé, Clairpré. T’arrives au bon moment.",
+          "Ce soir, Kaël monte dans la tour de Fontaine. Il veut des preuves. Des vraies.",
+          "Je ne te demande pas de nous rejoindre. Juste de monter voir par toi-même.",
+          "Tu as encore ton badge d’accès de Voltaria, non ? Il ouvre aussi les étages de cette tour."
+        ] },
+        { "walk": "nyx", "path": "u1" },
+        { "despawn": "nyx" },
+        { "camera": "player" }
+      ]
+    },
+    {
+      "id": "a3-tower",
+      "on": "zone",
+      "if": "flag:ev:a3-celestia",
+      "steps": [
+        { "spawn": "kael", "look": "kael", "at": [7, 3], "facing": "left" },
+        { "spawn": "nyx", "look": "nyx", "at": [8, 3], "facing": "left" },
+        { "walk": "player", "path": "u1" },
+        { "say": "kael", "text": "{player} ?! Qu’est-ce que tu fais ici ?" },
+        { "say": "nyx", "text": "C’est moi qui l’ai fait monter. Après tout, c’est son histoire aussi." },
+        { "face": "player", "toward": "fontaine" },
+        { "battle": "fontaine" },
+        { "say": "kael", "text": "C’est fini, Fontaine. Dis-leur qui te donne les ordres. Dis-le !" },
+        { "say": "fontaine", "text": "Les ordres ? Personne ne me donne d’ordres ! Je… je…" },
+        { "flash": "red", "times": 2 },
+        { "say": "", "text": "Des sirènes montent de la rue. Des bruits de bottes résonnent dans l’escalier." },
+        { "spawn": "police1", "look": "police", "at": [10, 7], "facing": "left" },
+        { "walk": "police1", "path": "l5 u3", "speed": "fast" },
+        { "spawn": "police2", "look": "police", "at": [10, 7], "facing": "left" },
+        { "walk": "police2", "path": "l4 u2", "speed": "fast" },
+        { "say": "police", "text": [
+          "Police d’Ardéval ! Personne ne bouge !",
+          "Nous avons reçu un appel anonyme : le chef de la Team Éclipse se trouverait ici.",
+          "Gérald Fontaine, vous êtes en état d’arrestation pour mise en danger de la population.",
+          "Et vous, Kaël : sabotage, vols de badges et terrorisme. Suivez-nous."
+        ] },
+        { "face": "kael", "toward": "player" },
+        { "say": "kael", "text": ["{player}… Fais attention à toi.", "Ne fais confiance à personne. À personne."] },
+        { "curtain": "on" },
+        { "despawn": "kael" },
+        { "despawn": "police1" },
+        { "despawn": "police2" },
+        { "flag": "fontaine:arrested" },
+        { "wait": 500 },
+        { "curtain": "off" },
+        { "face": "nyx", "toward": "player" },
+        { "say": "nyx", "text": [
+          "Ils l’ont eu… Quelqu’un les a prévenus. Quelqu’un qui savait exactement où il serait ce soir.",
+          "Ce n’était pas toi, hein ? … Non. Je sais que non."
+        ] },
+        { "flash": "white" },
+        { "despawn": "nyx" },
+        { "spawn": "aubepine", "look": "professor", "at": [10, 7], "facing": "left" },
+        { "walk": "aubepine", "path": "l5 u3" },
+        { "face": "player", "toward": "aubepine" },
+        { "say": "aubepine", "text": [
+          "{player} ! Je suis venue dès que j’ai appris la nouvelle…",
+          "Ton père, arrêté… Je suis désolée pour toi. Vraiment.",
+          "Mais certaines personnes ne méritent pas qu’on les écoute.",
+          "Elio t’attend au temple. Le dernier badge, {player}. Le dernier."
+        ] },
+        { "walk": "aubepine", "path": "d3 r5" },
+        { "despawn": "aubepine" },
+        { "say": "", "text": [
+          "Dès le lendemain, la nouvelle fait le tour d’Ardéval : Fontaine et le chef de la Team Éclipse sont sous les verrous.",
+          "Les journaux titrent « La fin des Éclipses ». Tout le monde pense que l’histoire est terminée."
+        ] }
+      ]
+    },
+    {
+      "id": "police-celestia",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "flag:ev:a3-tower", "then": [
+          { "say": "police", "text": [
+            "L’appel anonyme de l’autre soir ? On a fini par le tracer.",
+            "Il venait d’une cabine de Clairpré. Bizarre, non ? Qui, là-bas, pouvait savoir où serait Kaël ?",
+            "Lui, on l’a transféré à la prison centrale. Fontaine reste ici en attendant son procès."
+          ] }
+        ], "else": [
+          { "say": "police", "text": ["Rien à signaler à Célestia.", "Enfin… à part les allées et venues autour de la tour Prismatech."] }
+        ] }
+      ]
+    },
+    {
+      "id": "a3-leo6",
+      "on": "auto",
+      "map": "celestia",
+      "if": "badge:8",
+      "steps": [
+        { "walk": "player", "path": "d1" },
+        { "spawn": "leo", "look": "leo", "at": [14, 7], "facing": "left" },
+        { "walk": "leo", "path": "l6", "speed": "fast" },
+        { "face": "leo", "toward": "player" },
+        { "say": "leo", "text": "Huit badges. On y est. Soigne tout le monde, j’ai pris de quoi faire. Je veux qu’on se donne à fond." },
+        { "heal": true },
+        { "battle": "leo-6", "rival": true },
+        { "say": "leo", "text": [
+          "On se retrouve à l’entrée de la Route Victoire, au nord.",
+          "Cette fois, je ne retiendrai rien. Promis."
+        ] },
+        { "walk": "leo", "path": "r6", "speed": "fast" },
+        { "despawn": "leo" }
+      ]
+    }
+  ]
+}

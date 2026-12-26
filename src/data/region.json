@@ -1,0 +1,677 @@
+{
+  "width": 240,
+  "height": 124,
+  "spots": [
+    {
+      "id": "clairpre",
+      "name": "Clairpré",
+      "kind": "city",
+      "biome": "prairie",
+      "x": 115,
+      "y": 117,
+      "note": "Le village du départ : labo d’Aubépine, maisons du joueur et de Léo."
+    },
+    {
+      "id": "roccabrune",
+      "name": "Roccabrune",
+      "kind": "city",
+      "biome": "hills",
+      "x": 80,
+      "y": 107,
+      "note": "Village taillé dans la falaise. Arène Roche de Gaspard."
+    },
+    {
+      "id": "sylvebois",
+      "name": "Sylvebois",
+      "kind": "city",
+      "biome": "forest",
+      "x": 56,
+      "y": 77,
+      "note": "Cabanes perchées. Arène Plante de Mila, dans un arbre millénaire."
+    },
+    {
+      "id": "port-azur",
+      "name": "Port-Azur",
+      "kind": "city",
+      "biome": "beach",
+      "x": 152,
+      "y": 103,
+      "note": "Port, marché et phare. Arène Eau de Néréa."
+    },
+    {
+      "id": "voltaria",
+      "name": "Voltaria",
+      "kind": "city",
+      "biome": "city",
+      "x": 184,
+      "y": 79,
+      "note": "Siège de Prismatech, centrale, métro. Arène Électrik d’Ivan Ohm."
+    },
+    {
+      "id": "brumemarais",
+      "name": "Brumemarais",
+      "kind": "city",
+      "biome": "marsh",
+      "x": 134,
+      "y": 65,
+      "note": "Village sur pilotis, au milieu des marais."
+    },
+    {
+      "id": "dunesol",
+      "name": "Dunesol",
+      "kind": "city",
+      "biome": "desert",
+      "x": 90,
+      "y": 52,
+      "note": "Oasis et bazar. Arène Sol de Samira, dans une pyramide."
+    },
+    {
+      "id": "cendrecime",
+      "name": "Cendrecime",
+      "kind": "city",
+      "biome": "volcano",
+      "x": 70,
+      "y": 40,
+      "note": "Ville dans la caldeira, forges, sources chaudes. Arène Feu d’Ignace."
+    },
+    {
+      "id": "givrecime",
+      "name": "Givrecime",
+      "kind": "city",
+      "biome": "snow",
+      "x": 107,
+      "y": 16,
+      "note": "Chalets au sommet, téléphérique. Arène Glace de Hilda."
+    },
+    {
+      "id": "fleurville",
+      "name": "Fleurville",
+      "kind": "city",
+      "biome": "flowers",
+      "x": 169,
+      "y": 47,
+      "note": "Champs de fleurs. La pension garde vos Pokémon."
+    },
+    {
+      "id": "celestia",
+      "name": "Célestia",
+      "kind": "city",
+      "biome": "clouds",
+      "x": 196,
+      "y": 25,
+      "note": "Ville-temple sur une mer de nuages. Arène Psy d’Elio."
+    },
+    {
+      "id": "plateau-aurore",
+      "name": "Plateau Aurore",
+      "kind": "city",
+      "biome": "plateau",
+      "x": 153,
+      "y": 8,
+      "note": "Le sommet nordique où siège la Ligue."
+    },
+    {
+      "id": "mines-roccabrune",
+      "name": "Mines de Roccabrune",
+      "kind": "place",
+      "biome": "cave",
+      "x": 65,
+      "y": 99,
+      "note": "Grotte sur plusieurs niveaux, d’où l’on tire la Prismite."
+    },
+    {
+      "id": "foret-sylvebois",
+      "name": "Forêt de Sylvebois",
+      "kind": "place",
+      "biome": "forest",
+      "x": 63,
+      "y": 67,
+      "note": "Forêt labyrinthe, peuplée de Pokémon Insecte et Plante."
+    },
+    {
+      "id": "grotte-marine",
+      "name": "Grotte Marine",
+      "kind": "place",
+      "biome": "cave",
+      "x": 166,
+      "y": 108,
+      "note": "Grotte côtière inondée. On y va par la mer."
+    },
+    {
+      "id": "tour-des-ames",
+      "name": "Tour des Âmes",
+      "kind": "place",
+      "biome": "tower",
+      "x": 126,
+      "y": 61,
+      "note": "Une tour hantée. Les spectres y rôdent."
+    },
+    {
+      "id": "ruines-dunesol",
+      "name": "Ruines de Dunesol",
+      "kind": "place",
+      "biome": "ruins",
+      "x": 101,
+      "y": 48,
+      "note": "Ruines antiques : fresques du Prisme et fossiles."
+    },
+    {
+      "id": "coeur-du-volcan",
+      "name": "Cœur du Volcan",
+      "kind": "place",
+      "biome": "volcano",
+      "x": 58,
+      "y": 32,
+      "note": "Les profondeurs du volcan."
+    },
+    {
+      "id": "pic-glace",
+      "name": "Pic Glacé",
+      "kind": "place",
+      "biome": "snow",
+      "x": 123,
+      "y": 19,
+      "note": "Un sommet gelé, sous une grêle sans fin."
+    },
+    {
+      "id": "pics-orageux",
+      "name": "Pics Orageux",
+      "kind": "place",
+      "biome": "storm",
+      "x": 204,
+      "y": 59,
+      "note": "Falaises foudroyées, au bout de la zone industrielle."
+    },
+    {
+      "id": "ile-corallia",
+      "name": "Île Corallia",
+      "kind": "place",
+      "biome": "jungle",
+      "x": 196,
+      "y": 116,
+      "note": "Jungle et mangrove. La Réserve Safari s’y visite."
+    },
+    {
+      "id": "lac-miroir",
+      "name": "Lac Miroir",
+      "kind": "place",
+      "biome": "lake",
+      "x": 141,
+      "y": 34,
+      "note": "Un lac de montagne, avec une île en son centre."
+    },
+    {
+      "id": "ile-cendree",
+      "name": "Île Cendrée",
+      "kind": "place",
+      "biome": "ashcoast",
+      "x": 32,
+      "y": 38,
+      "note": "Île volcanique. Un vieux laboratoire y tombe en ruine."
+    },
+    {
+      "id": "route-victoire",
+      "name": "Route Victoire",
+      "kind": "place",
+      "biome": "crystal",
+      "x": 176,
+      "y": 14,
+      "note": "Grotte de cristal : dernier donjon avant la Ligue."
+    },
+    {
+      "id": "mont-zenith",
+      "name": "Mont Zénith",
+      "kind": "place",
+      "biome": "snow",
+      "x": 88,
+      "y": 7,
+      "note": "Le plus haut sommet d’Ardéval."
+    },
+    {
+      "id": "route-01",
+      "name": "Route 1",
+      "kind": "route",
+      "biome": "prairie",
+      "x": 97,
+      "y": 112,
+      "note": "Prairie. Clairpré – Roccabrune."
+    },
+    {
+      "id": "route-02",
+      "name": "Route 2",
+      "kind": "route",
+      "biome": "hills",
+      "x": 72,
+      "y": 103,
+      "note": "Sentier rocheux. Roccabrune – Mines."
+    },
+    {
+      "id": "route-03",
+      "name": "Route 3",
+      "kind": "route",
+      "biome": "forest",
+      "x": 61,
+      "y": 88,
+      "note": "Lisière boisée. Mines – Forêt de Sylvebois."
+    },
+    {
+      "id": "route-04",
+      "name": "Route 4",
+      "kind": "route",
+      "biome": "forest",
+      "x": 81,
+      "y": 84,
+      "note": "Rivière forestière. Un arbuste barre le chemin."
+    },
+    {
+      "id": "route-05",
+      "name": "Route 5",
+      "kind": "route",
+      "biome": "beach",
+      "x": 129,
+      "y": 98,
+      "note": "Plage. Mène à Port-Azur."
+    },
+    {
+      "id": "route-06",
+      "name": "Route 6",
+      "kind": "route",
+      "biome": "sea",
+      "x": 168,
+      "y": 91,
+      "note": "Pont maritime. Port-Azur – Voltaria."
+    },
+    {
+      "id": "route-07",
+      "name": "Route 7",
+      "kind": "route",
+      "biome": "city",
+      "x": 194,
+      "y": 69,
+      "note": "Zone industrielle. Voltaria – Pics Orageux."
+    },
+    {
+      "id": "route-08",
+      "name": "Route 8",
+      "kind": "route",
+      "biome": "marsh",
+      "x": 159,
+      "y": 72,
+      "note": "Marécages, sous une pluie permanente."
+    },
+    {
+      "id": "route-09",
+      "name": "Route 9",
+      "kind": "route",
+      "biome": "desert",
+      "x": 112,
+      "y": 58,
+      "note": "Dunes. Il faut des Lunettes Sable."
+    },
+    {
+      "id": "route-10",
+      "name": "Route 10",
+      "kind": "route",
+      "biome": "canyon",
+      "x": 83,
+      "y": 50,
+      "note": "Canyon Écarlate."
+    },
+    {
+      "id": "route-11",
+      "name": "Route 11",
+      "kind": "route",
+      "biome": "volcano",
+      "x": 73,
+      "y": 44,
+      "note": "Pentes volcaniques. Il faut des Bottes Ignifugées."
+    },
+    {
+      "id": "route-12",
+      "name": "Route 12",
+      "kind": "route",
+      "biome": "ashcoast",
+      "x": 61,
+      "y": 34,
+      "note": "Côte de lave refroidie."
+    },
+    {
+      "id": "route-13",
+      "name": "Route 13",
+      "kind": "route",
+      "biome": "conifer",
+      "x": 58,
+      "y": 23,
+      "note": "Forêt de conifères."
+    },
+    {
+      "id": "route-14",
+      "name": "Route 14",
+      "kind": "route",
+      "biome": "snow",
+      "x": 86,
+      "y": 17,
+      "note": "Col enneigé. À pied ou en téléphérique."
+    },
+    {
+      "id": "route-15",
+      "name": "Route 15",
+      "kind": "route",
+      "biome": "tundra",
+      "x": 124,
+      "y": 25,
+      "note": "Toundra. Givrecime – Lac Miroir."
+    },
+    {
+      "id": "route-16",
+      "name": "Route 16",
+      "kind": "route",
+      "biome": "flowers",
+      "x": 155,
+      "y": 40,
+      "note": "Champs de fleurs. Lac Miroir – Fleurville."
+    },
+    {
+      "id": "route-17",
+      "name": "Route 17",
+      "kind": "route",
+      "biome": "cliffs",
+      "x": 177,
+      "y": 42,
+      "note": "Falaises de Ventcourt. Le vent y pousse les passants."
+    },
+    {
+      "id": "route-18",
+      "name": "Route 18",
+      "kind": "route",
+      "biome": "clouds",
+      "x": 190,
+      "y": 31,
+      "note": "Sentier des nuages. Mène à Célestia."
+    },
+    {
+      "id": "route-19",
+      "name": "Route 19",
+      "kind": "route",
+      "biome": "sea",
+      "x": 174,
+      "y": 117,
+      "note": "Mer tropicale. Port-Azur – Île Corallia."
+    },
+    {
+      "id": "route-20",
+      "name": "Route 20",
+      "kind": "route",
+      "biome": "plateau",
+      "x": 186,
+      "y": 20,
+      "note": "Plateau d’altitude. Il faut les huit badges."
+    },
+    {
+      "id": "route-21",
+      "name": "Route 21",
+      "kind": "route",
+      "biome": "aurora",
+      "x": 164,
+      "y": 11,
+      "note": "Toundra aux aurores. Mène à la Ligue."
+    },
+    {
+      "id": "route-22",
+      "name": "Route 22",
+      "kind": "route",
+      "biome": "sea",
+      "x": 41,
+      "y": 43,
+      "note": "Mer volcanique. Cendrecime – Île Cendrée."
+    },
+    {
+      "id": "route-23",
+      "name": "Route 23",
+      "kind": "route",
+      "biome": "prairie",
+      "x": 177,
+      "y": 63,
+      "note": "Raccourci de campagne. Voltaria – Fleurville."
+    },
+    {
+      "id": "route-24",
+      "name": "Route 24",
+      "kind": "route",
+      "biome": "snow",
+      "x": 98,
+      "y": 12,
+      "note": "Sentier gelé. Givrecime – Mont Zénith."
+    }
+  ],
+  "mapSpot": {
+    "clairpre": "clairpre",
+    "roccabrune": "roccabrune",
+    "sylvebois": "sylvebois",
+    "port-azur": "port-azur",
+    "voltaria": "voltaria",
+    "centrale-voltaria": "voltaria",
+    "brumemarais": "brumemarais",
+    "dunesol": "dunesol",
+    "cendrecime": "cendrecime",
+    "givrecime": "givrecime",
+    "fleurville": "fleurville",
+    "celestia": "celestia",
+    "plateau-aurore": "plateau-aurore",
+    "sanctuaire-originel": "plateau-aurore",
+    "mines-roccabrune-1": "mines-roccabrune",
+    "mines-roccabrune-2": "mines-roccabrune",
+    "foret-sylvebois": "foret-sylvebois",
+    "grotte-marine": "grotte-marine",
+    "tour-des-ames-1": "tour-des-ames",
+    "tour-des-ames-2": "tour-des-ames",
+    "tour-des-ames-3": "tour-des-ames",
+    "ruines-dunesol-1": "ruines-dunesol",
+    "ruines-dunesol-2": "ruines-dunesol",
+    "coeur-du-volcan": "coeur-du-volcan",
+    "pic-glace": "pic-glace",
+    "pics-orageux": "pics-orageux",
+    "ile-corallia": "ile-corallia",
+    "reserve-safari": "ile-corallia",
+    "lac-miroir": "lac-miroir",
+    "ile-cendree": "ile-cendree",
+    "caverne-interdite": "ile-cendree",
+    "route-victoire-1": "route-victoire",
+    "route-victoire-2": "route-victoire",
+    "mont-zenith-1": "mont-zenith",
+    "mont-zenith-2": "mont-zenith",
+    "mont-zenith-3": "mont-zenith",
+    "route-01": "route-01",
+    "route-02": "route-02",
+    "route-03": "route-03",
+    "route-04": "route-04",
+    "route-05": "route-05",
+    "route-06": "route-06",
+    "route-07": "route-07",
+    "route-08": "route-08",
+    "route-09": "route-09",
+    "route-10": "route-10",
+    "route-11": "route-11",
+    "route-12": "route-12",
+    "route-13": "route-13",
+    "route-14": "route-14",
+    "route-15": "route-15",
+    "route-16": "route-16",
+    "route-17": "route-17",
+    "route-18": "route-18",
+    "route-19": "route-19",
+    "route-20": "route-20",
+    "route-21": "route-21",
+    "route-22": "route-22",
+    "route-23": "route-23",
+    "route-24": "route-24",
+    "labo-aubepine": "clairpre",
+    "maison-joueur": "clairpre",
+    "maison-leo": "clairpre",
+    "arene-roccabrune": "roccabrune",
+    "arene-sylvebois": "sylvebois",
+    "maison-sylvebois": "sylvebois",
+    "accueil-safari": "ile-corallia",
+    "arene-port-azur": "port-azur",
+    "maison-echange-port-azur": "port-azur",
+    "maison-port-azur": "port-azur",
+    "marche-port-azur": "port-azur",
+    "phare-port-azur": "port-azur",
+    "arene-voltaria": "voltaria",
+    "dojo-voltaria": "voltaria",
+    "labo-fossiles-voltaria": "voltaria",
+    "magasin-velos": "voltaria",
+    "prismatech-voltaria": "voltaria",
+    "station-voltaria-nord": "voltaria",
+    "station-voltaria-sud": "voltaria",
+    "bazar-brumemarais": "brumemarais",
+    "maison-brumemarais": "brumemarais",
+    "arene-dunesol": "dunesol",
+    "bazar-dunesol": "dunesol",
+    "forge-dunesol": "dunesol",
+    "maison-dunesol": "dunesol",
+    "arene-cendrecime": "cendrecime",
+    "gare-cendrecime": "cendrecime",
+    "labo-abandonne": "ile-cendree",
+    "maison-cendrecime": "cendrecime",
+    "sources-cendrecime": "cendrecime",
+    "arene-givrecime": "givrecime",
+    "chalet-givrecime": "givrecime",
+    "gare-givrecime": "givrecime",
+    "maison-givrecime": "givrecime",
+    "refuge-zenith": "mont-zenith",
+    "maison-fleurville": "fleurville",
+    "pension-fleurville": "fleurville",
+    "salle-concours": "fleurville",
+    "arene-celestia": "celestia",
+    "ligue-vipera": "plateau-aurore",
+    "maison-celestia": "celestia",
+    "tour-prismatech-celestia": "celestia",
+    "tour-aurore": "plateau-aurore",
+    "pantheon": "plateau-aurore",
+    "poste-police-celestia": "celestia",
+    "ligue-bastien": "plateau-aurore",
+    "ligue-valerian": "plateau-aurore",
+    "tour-aurore-arene": "plateau-aurore",
+    "prismatech-voltaria-2": "voltaria",
+    "tour-prismatech-celestia-2": "celestia",
+    "ligue-azur": "plateau-aurore",
+    "ligue-octavia": "plateau-aurore"
+  },
+  "zoneSpots": {
+    "route-01": [
+      "route-01"
+    ],
+    "mines-roccabrune": [
+      "mines-roccabrune"
+    ],
+    "route-02": [
+      "route-02"
+    ],
+    "route-03": [
+      "route-03"
+    ],
+    "foret-sylvebois": [
+      "foret-sylvebois"
+    ],
+    "route-04": [
+      "route-04"
+    ],
+    "route-05": [
+      "route-05"
+    ],
+    "grotte-marine": [
+      "grotte-marine"
+    ],
+    "port-azur": [
+      "port-azur"
+    ],
+    "reserve-safari": [
+      "ile-corallia"
+    ],
+    "route-19": [
+      "route-19"
+    ],
+    "centrale-voltaria": [
+      "voltaria"
+    ],
+    "pics-orageux": [
+      "pics-orageux"
+    ],
+    "route-06": [
+      "route-06"
+    ],
+    "route-07": [
+      "route-07"
+    ],
+    "route-08": [
+      "route-08"
+    ],
+    "route-09": [
+      "route-09"
+    ],
+    "tour-des-ames": [
+      "tour-des-ames"
+    ],
+    "route-10": [
+      "route-10"
+    ],
+    "route-11": [
+      "route-11"
+    ],
+    "ruines-dunesol": [
+      "ruines-dunesol"
+    ],
+    "caverne-interdite": [
+      "ile-cendree"
+    ],
+    "coeur-du-volcan": [
+      "coeur-du-volcan"
+    ],
+    "route-12": [
+      "route-12"
+    ],
+    "route-13": [
+      "route-13"
+    ],
+    "route-14": [
+      "route-14"
+    ],
+    "route-22": [
+      "route-22"
+    ],
+    "lac-miroir": [
+      "lac-miroir"
+    ],
+    "mont-zenith": [
+      "mont-zenith"
+    ],
+    "pic-glace": [
+      "pic-glace"
+    ],
+    "route-15": [
+      "route-15"
+    ],
+    "route-16": [
+      "route-16"
+    ],
+    "route-17": [
+      "route-17"
+    ],
+    "route-18": [
+      "route-18"
+    ],
+    "route-20": [
+      "route-20"
+    ],
+    "route-21": [
+      "route-21"
+    ],
+    "route-victoire": [
+      "route-victoire"
+    ],
+    "sanctuaire-originel": [
+      "plateau-aurore"
+    ]
+  }
+}

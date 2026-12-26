@@ -1,0 +1,206 @@
+[
+  {
+    "id": "roccabrune",
+    "city": "Roccabrune",
+    "order": 1,
+    "stock": [
+      "sphere",
+      "potion",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal"
+    ]
+  },
+  {
+    "id": "sylvebois",
+    "city": "Sylvebois",
+    "order": 2,
+    "stock": [
+      "sphere",
+      "potion",
+      "super_potion",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal",
+      "ice_heal",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "port_azur",
+    "city": "Port-Azur",
+    "order": 3,
+    "stock": [
+      "sphere",
+      "super_sphere",
+      "potion",
+      "super_potion",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal",
+      "ice_heal",
+      "wake_up",
+      "x_attack",
+      "x_defense",
+      "x_speed",
+      "x_special"
+    ]
+  },
+  {
+    "id": "voltaria",
+    "city": "Voltaria",
+    "order": 4,
+    "stock": [
+      "sphere",
+      "super_sphere",
+      "super_potion",
+      "hyper_potion",
+      "full_heal",
+      "revive",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal",
+      "ice_heal",
+      "wake_up",
+      "x_attack",
+      "x_defense",
+      "x_speed",
+      "x_special",
+      "dire_hit",
+      "guard_spec",
+      "hp_up",
+      "protein",
+      "iron",
+      "carbos",
+      "calcium",
+      "zinc",
+      "fire_stone",
+      "water_stone",
+      "leaf_stone",
+      "thunder_stone",
+      "moon_stone",
+      "DT06",
+      "DT07",
+      "DT17",
+      "DT29",
+      "DT40",
+      "DT45"
+    ]
+  },
+  {
+    "id": "brumemarais",
+    "city": "Brumemarais",
+    "order": 5,
+    "stock": [
+      "sphere",
+      "super_sphere",
+      "super_potion",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal",
+      "ice_heal",
+      "wake_up",
+      "full_heal",
+      "revive"
+    ]
+  },
+  {
+    "id": "dunesol",
+    "city": "Dunesol",
+    "order": 6,
+    "stock": [
+      "super_sphere",
+      "hyper_sphere",
+      "super_potion",
+      "hyper_potion",
+      "antidote",
+      "paralyze_heal",
+      "burn_heal",
+      "ice_heal",
+      "wake_up",
+      "full_heal",
+      "revive"
+    ]
+  },
+  {
+    "id": "cendrecime",
+    "city": "Cendrecime",
+    "order": 7,
+    "stock": [
+      "super_sphere",
+      "hyper_sphere",
+      "hyper_potion",
+      "max_potion",
+      "burn_heal",
+      "full_heal",
+      "revive",
+      "x_attack",
+      "x_defense",
+      "x_speed",
+      "x_special"
+    ]
+  },
+  {
+    "id": "givrecime",
+    "city": "Givrecime",
+    "order": 8,
+    "stock": [
+      "super_sphere",
+      "hyper_sphere",
+      "hyper_potion",
+      "max_potion",
+      "ice_heal",
+      "full_heal",
+      "revive",
+      "dire_hit",
+      "guard_spec"
+    ]
+  },
+  {
+    "id": "fleurville",
+    "city": "Fleurville",
+    "order": 9,
+    "stock": [
+      "super_sphere",
+      "hyper_sphere",
+      "super_potion",
+      "hyper_potion",
+      "full_heal",
+      "revive",
+      "water_stone",
+      "thunder_stone",
+      "fire_stone"
+    ]
+  },
+  {
+    "id": "celestia",
+    "city": "Célestia",
+    "order": 10,
+    "stock": [
+      "hyper_sphere",
+      "hyper_potion",
+      "max_potion",
+      "full_restore",
+      "full_heal",
+      "revive",
+      "DT02",
+      "DT27",
+      "DT30",
+      "DT36"
+    ]
+  },
+  {
+    "id": "plateau_aurore",
+    "city": "Plateau Aurore",
+    "order": 11,
+    "stock": [
+      "super_sphere",
+      "hyper_sphere",
+      "hyper_potion",
+      "max_potion",
+      "full_restore",
+      "full_heal",
+      "revive"
+    ]
+  }
+]

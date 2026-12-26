@@ -1,0 +1,319 @@
+{
+  "_doc": "Répliques des dresseurs (phase 7) : intro (quand il repère le joueur), defeat (à sa défaite), after (si on lui reparle). Les clés sont les identifiants de data-src/world/trainers ; « leo-3 » vaut pour les trois variantes de Léo. Ces répliques remplacent celles, provisoires, des fichiers TypeScript.",
+
+  "gaspard": {
+    "intro": ["Hmpf. Encore un gamin qui veut un badge.", "J’ai creusé ces galeries de mes mains pendant quarante ans. La roche, ça ne plie pas. Voyons si toi, tu plies !"],
+    "defeat": ["Ha ! Tu tapes dur, pour une demi-portion.", "Bon. Tu l’as gagné, ton caillou. Prends-en soin, il vient du cœur de la montagne."],
+    "after": ["Le Badge Granit, c’est un éclat de la vieille pierre de l’arène. Ça ne paie pas de mine…", "… mais ça tient. Comme les gens d’ici."]
+  },
+  "mila": {
+    "intro": ["Oh… bonjour. Tu entends ? L’arbre respire.", "Il veut voir comment tu combats. Moi aussi, d’ailleurs. Doucement, d’accord ?"],
+    "defeat": ["C’est joli, la façon dont vous vous comprenez, toi et tes Pokémon.", "Les fleurs se sont toutes tournées vers toi. Ça veut dire oui."],
+    "after": ["Les racines de cet arbre courent sous toute la forêt.", "Parfois, je me demande ce qu’elles pensent des forages de Prismatech…"]
+  },
+  "nerea": {
+    "intro": ["Yo ! Bienvenue dans mon bassin !", "Ici, on ne nage pas à contre-courant : on prend la vague, ou on boit la tasse. Prêt ?"],
+    "defeat": ["Waouh ! Quelle vague ! Tu m’as complètement retournée !", "Ça faisait longtemps que je n’avais pas pris un tel bouillon. Merci !"],
+    "after": ["Déferlante te portera sur l’eau dès que tu auras le Badge Volt.", "Et si tu vois encore ces types en gris, préviens-moi. J’ai deux mots à leur dire."]
+  },
+  "ivan-ohm": {
+    "intro": ["Ah ! Un visiteur ! Parfait, mon circuit avait justement besoin d’une résistance !", "Ne bouge pas, je mesure ton ampérage… en combat, évidemment !"],
+    "defeat": ["Fascinant ! Ta courbe d’intensité dépasse toutes mes prévisions !", "Je vais devoir recalibrer tous mes instruments. Et peut-être mon ego."],
+    "after": ["Échange ce bon au magasin de vélos. Pédaler, c’est de l’énergie propre !", "Plus propre que la Prismite, entre nous. Mais ne le répète pas à Fontaine."]
+  },
+  "samira": {
+    "intro": ["Le désert efface tout. Les villes, les noms, les promesses.", "Tout, sauf ce qui a un cœur solide. Montre-moi le tien."],
+    "defeat": ["Les dunes t’ont laissé passer. C’est rare.", "Le sable se souviendra de toi. Il se souvient toujours de ceux qui ne reculent pas."],
+    "after": ["As-tu vu les fresques des ruines ? Huit éclats d’un même cristal…", "Quelqu’un a effacé la fin de l’histoire. Avec soin. Ce n’est pas l’œuvre du temps."]
+  },
+  "ignace": {
+    "intro": ["HA ! Tu as survécu à la chaleur jusqu’ici ?!", "Alors j’attise le feu ! Ma forge n’a jamais refroidi, et elle ne va pas commencer aujourd’hui !"],
+    "defeat": ["BOUM ! Quel combat ! Tu m’as fait fondre !", "Il y a du métal en toi, gamin. Du bon. Celui qui ne casse pas."],
+    "after": ["Avec Envol, tu voleras jusqu’à toutes les villes où tu as déjà mis les pieds.", "Et ces voleurs de badges, s’ils reviennent, je les forge en fer à cheval !"]
+  },
+  "hilda": {
+    "intro": ["Bienvenue au sommet. Respire lentement, l’air est rare ici.", "En montagne, on avance pas à pas. Sans se presser. Montre-moi ton pas."],
+    "defeat": ["Tu as le pied sûr. Le sommet te va bien.", "Tu me rappelles quelqu’un… plusieurs personnes, en fait."],
+    "after": ["La montagne apprend la patience. Ne l’oublie pas.", "Et la patience apprend à écouter ceux qu’on n’écoute plus."]
+  },
+  "elio": {
+    "intro": ["Je savais que tu viendrais aujourd’hui. À cette heure-ci, exactement.", "Mais je ne sais pas encore comment ça finit. C’est ce qui me plaît."],
+    "defeat": ["Tiens… ça, je ne l’avais pas vu.", "L’avenir n’est pas écrit. Il est seulement… très bavard."],
+    "after": ["Garde cette Gemme. Un jour, quelqu’un saura s’en servir avec toi.", "Je vois huit lumières qui montent, puis une ombre qui applaudit. C’est bizarre, non ?"]
+  },
+  "vipera": {
+    "intro": ["Bienvenue à la Ligue, petit chimiste.", "Le poison agit lentement… mais toujours. Voyons combien de temps tu tiens."],
+    "defeat": ["Tu as résisté au venin. Fascinant.", "J’aimerais beaucoup étudier ta résistance. Une autre fois, peut-être."],
+    "after": ["Passe. Les autres membres du Conseil t’attendent.", "Et ne touche à rien en sortant."]
+  },
+  "bastien": {
+    "intro": ["Pas de discours. Des poings.", "Torin était mon élève. Il frappait juste. Voyons si tu frappes aussi juste que lui. En garde !"],
+    "defeat": ["Respect. Tu frappes juste.", "Torin disait que la Ligue fermait les yeux sur certaines choses. Je ne l’ai pas écouté. J’aurais peut-être dû."],
+    "after": ["Va. La suite est plus sombre.", "Garde ta garde haute, petit."]
+  },
+  "octavia": {
+    "intro": ["Ah… Les ombres murmurent ton nom depuis des semaines.", "Approche, approche. Écoutons-les ensemble… et voyons ce qu’elles pensent de toi !"],
+    "defeat": ["Les ombres se taisent… Quel silence délicieux.", "Elles disent qu’une vérité t’attend derrière la dernière porte. Elles ont l’air… inquiètes."],
+    "after": ["Le dragon t’attend. Lui ne murmure pas.", "Il rugit."]
+  },
+  "azur": {
+    "intro": ["Les dragons ne s’inclinent devant personne.", "Moi non plus. Prouve-moi le contraire."],
+    "defeat": ["… Tu as dompté la tempête.", "Peu de gens savent faire ça sans fouet ni chaîne. Juste avec un lien."],
+    "after": ["Le Maître t’attend. Va."]
+  },
+  "valerian": {
+    "intro": ["Te voilà enfin. Toute la région a suivi ton voyage.", "Il y a quinze ans, j’ai hérité de ce titre d’un homme que personne n’avait jamais battu. Il est parti sans un mot.", "Offrons à Ardéval un combat digne de lui !"],
+    "defeat": ["Magnifique. Simplement magnifique.", "Tu es le nouveau Maître de la Ligue d’Ardéval."],
+    "after": ["Le Panthéon t’attend derrière moi.", "Va. Ton nom mérite d’y être gravé."]
+  },
+
+  "leo-1": {
+    "intro": ["Ma grand-mère m’a appris tout ce qu’il faut savoir. Prépare-toi !"],
+    "defeat": ["Quoi ?! … Bon, c’était juste un échauffement."],
+    "after": ["La prochaine fois, je gagne."]
+  },
+  "leo-2": {
+    "intro": ["Te voilà enfin ! J’ai déjà fait trois fois le tour de la mine en t’attendant !"],
+    "defeat": ["Pfff… T’as de la chance, c’est tout."],
+    "after": ["La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre en ce moment."]
+  },
+  "leo-3": {
+    "intro": ["Grand-mère t’a donné un Bracelet Prisme ?! À toi ?!", "Elle ne m’a jamais rien donné, à moi. Combat. Maintenant !"],
+    "defeat": ["… T’as mérité ce bracelet. Mais la prochaine fois, c’est moi qui gagne."],
+    "after": ["Elle a dit que tu avais quelque chose de spécial. Moi, je dis que t’as surtout de la chance."]
+  },
+  "leo-4": {
+    "intro": ["T’as vu la conférence de Fontaine ? Ce type ne m’inspire pas confiance.", "Pour me changer les idées, rien de tel qu’un combat !"],
+    "defeat": ["Encore ?! Mais comment tu fais ?"],
+    "after": ["Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines. On devrait aller voir."]
+  },
+  "leo-5": {
+    "intro": ["{player} ! J’ai vu le type masqué monter sur un bateau, cap sur l’Île Cendrée !", "Mais d’abord… montre-moi que t’es prêt à le suivre !"],
+    "defeat": ["OK, OK, t’es prêt. Largement."],
+    "after": ["Il y a un vieux labo abandonné, là-bas. Grand-mère dit qu’il y a eu un accident, il y a longtemps."]
+  },
+  "leo-6": {
+    "intro": ["Huit badges ! Toi aussi ?!", "Alors avant la Ligue, un dernier combat entre nous. Pour la forme !"],
+    "defeat": ["Ha… Tu sais quoi ? Je suis presque content que ce soit toi."],
+    "after": ["On se retrouve à l’entrée de la Route Victoire. Cette fois, je ne retiendrai rien."]
+  },
+  "leo-7": {
+    "intro": ["Je t’attendais.", "Grand-mère est venue me voir hier. Elle a dit que tu irais jusqu’au bout. Alors moi aussi, je vais jusqu’au bout. Allez !"],
+    "defeat": ["T’es le meilleur dresseur que je connaisse.", "Va. Gagne. Pour nous deux."],
+    "after": ["Qu’est-ce que t’attends ? La Ligue est juste derrière !"]
+  },
+
+  "ombre-mines-lino": {
+    "intro": ["Un gamin ? Dégage, on a du travail !"],
+    "defeat": ["Mon père a perdu son travail à la mine. Prismatech ne lui a même pas dit merci.", "Alors cette Prismite, on la reprend. Elle était à nous avant d’être à eux."],
+    "after": ["Fiche le camp, je t’ai dit."]
+  },
+  "ombre-mines-maelle": {
+    "intro": ["Lino, tu laisses un enfant te battre ? Pousse-toi."],
+    "defeat": ["Ils arrachent la montagne sans rien demander à personne, et c’est nous les voleurs ?", "Retourne jouer. Ce n’est pas ta guerre."],
+    "after": ["…"]
+  },
+  "ombre-foret-arsene": {
+    "intro": ["Toi, tu restes là. On a des cages à ouvrir."],
+    "defeat": ["On les libère, idiot ! Regarde dans quel état ils sont !", "Mon Ponyta tousse depuis qu’ils ont ouvert ce forage. Tu trouves ça normal, toi ?"],
+    "after": ["Va donc demander à Prismatech ce qu’ils font de leurs « échantillons »."]
+  },
+  "ombre-port-azur-noe": {
+    "intro": ["Ordre du chef : personne ne bouge pendant qu’on vide le coffre !"],
+    "defeat": ["J’avais une boutique de souvenirs, à Voltaria. Prismatech a racheté la rue. Puis la mienne.", "Tu crois que les badges, c’est juste des médailles ? Ouvre les yeux."],
+    "after": ["Le chef a dit de ne pas te faire de mal. Je me demande bien pourquoi."]
+  },
+  "ombre-port-azur-sacha": {
+    "intro": ["Encore toi ? Tu ne lâches jamais, hein ?"],
+    "defeat": ["Ma petite sœur respire mal depuis qu’on a bu l’eau du marais.", "On est les méchants, hein ? Attends de voir qui tire les ficelles."],
+    "after": ["…"]
+  },
+  "ombre-centrale-tom": {
+    "intro": ["Pas un pas de plus ! On coupe le jus à toute la ville, et toi avec !"],
+    "defeat": ["J’étais technicien, ici. On m’a viré quand j’ai signalé les fuites de Prismite.", "Une ville dans le noir, ça se remarque. Des fuites, non."],
+    "after": ["Torin est au fond. Il ne te fera pas de cadeau."]
+  },
+  "ombre-centrale-lison": {
+    "intro": ["Tu travailles pour Prismatech, toi aussi ?"],
+    "defeat": ["Non ? Alors pourquoi tu nous combats ?", "Mon Kicklee est mort d’avoir bu l’eau des bassins de la centrale. Moi, je n’oublie pas."],
+    "after": ["Réfléchis à qui tu sers, gamin."]
+  },
+  "ombre-cendrecime-basile": {
+    "intro": ["Nyx a dit : on prend le badge, on ne fait de mal à personne. Alors écarte-toi."],
+    "defeat": ["J’ai trois gosses et plus de travail depuis que les forges utilisent l’énergie Prisme.", "Toi, tu as des badges. Moi, j’ai des factures."],
+    "after": ["Nyx a filé. Elle est rapide, la gamine."]
+  },
+  "ombre-pics-remi": {
+    "intro": ["Personne ne monte ! Les charges sont posées !"],
+    "defeat": ["Si la réserve saute, plus de Prismite. Plus de mines. Plus de poison.", "C’est si compliqué à comprendre ?"],
+    "after": ["Sabine est au sommet. Elle ne reculera pas."]
+  },
+  "ombre-volcan-elsa": {
+    "intro": ["Ici, il fait chaud. Et ça va chauffer encore plus !"],
+    "defeat": ["Mon grand-père était guide au volcan. Les foreuses de Prismatech ont tout fissuré.", "Le gardien du volcan s’est caché. Tu sais ce que ça veut dire, quand un gardien se cache ?"],
+    "after": ["Torin est plus loin. Il était Champion, avant. Un vrai."]
+  },
+  "ombre-tour-yanis": {
+    "intro": ["C’est l’assaut final, gamin ! Tu te mets en travers, tu tombes avec la tour !"],
+    "defeat": ["Fontaine a vendu de l’air empoisonné à toute la région, et on l’applaudit.", "Ce soir, on le fait tomber. Toi, tu fais ce que tu veux."],
+    "after": ["Monte. Le chef est déjà là-haut."]
+  },
+  "ombre-tour-clara": {
+    "intro": ["Tu montes aider Fontaine ? Sérieusement ?"],
+    "defeat": ["J’ai été soignée par la Guérisseuse de Brumemarais quand j’étais petite. Elle tousse, maintenant.", "Va voir ce qu’il y a au sommet. Juge par toi-même."],
+    "after": ["Nyx t’a ouvert les portes, hein ? Elle t’aime bien, on dirait."]
+  },
+
+  "garde-siege-hugo": {
+    "intro": ["Zone réservée ! Votre badge d’accès ne vous autorise pas à… attendez, d’où vient-il ?!"],
+    "defeat": ["Je ne suis qu’un garde, moi ! Je fais ce qu’on me dit !"],
+    "after": ["Le patron est dans son bureau. Il déteste qu’on le dérange."]
+  },
+  "garde-siege": {
+    "intro": ["Intrus détecté. Activation de l’Amplificateur Prisme."],
+    "defeat": ["Mon Amplificateur… Il s’est brisé. On m’avait dit qu’ils étaient sans risque…"],
+    "after": ["Ne dites pas à M. Fontaine que j’ai perdu l’Amplificateur. S’il vous plaît."]
+  },
+  "garde-tour-marc": {
+    "intro": ["Tour sous alerte ! Personne ne passe, ni Ombre ni gamin !"],
+    "defeat": ["Bon… Je n’étais pas payé pour ça, de toute façon."],
+    "after": ["La direction est au dernier étage. Bonne chance."]
+  },
+
+  "torin-1": {
+    "intro": ["Un enfant ? Ils envoient des enfants, maintenant ?", "Soit. Je m’appelle Torin. Montre-moi ce que la Ligue t’a appris."],
+    "defeat": ["Tu frappes juste, petit. Comme moi, autrefois."],
+    "after": ["Regarde où va l’argent de la Prismite."]
+  },
+  "torin-2": {
+    "intro": ["Encore toi. Le destin a de l’humour.", "La réserve du volcan saute ce soir. À moins que tu ne m’arrêtes. Essaie !"],
+    "defeat": ["Encore battu. Par un enfant qui ne sait même pas pour qui il se bat."],
+    "after": ["Le jour où tu sauras, tu comprendras."]
+  },
+  "sabine-1": {
+    "intro": ["Tu veux savoir pourquoi on fait tout ça ? Bats-moi, et je te raconte."],
+    "defeat": ["Tu es têtu. Ça me plaît, au fond."],
+    "after": ["Va à la Tour des Âmes. Les esprits du marais ont des choses à te montrer."]
+  },
+  "sabine-2": {
+    "intro": ["Encore toi. Tu sais ce qu’on fait ici ? On détruit la réserve.", "Plus de Prismite, plus de mines, plus de poison. Tu veux m’en empêcher ? Viens."],
+    "defeat": ["Tu te bats pour eux sans même savoir pourquoi."],
+    "after": ["À qui profitent les badges que tu collectionnes ? Pose-toi la question."]
+  },
+  "nyx-1": {
+    "intro": ["Tiens, tiens. Le petit héros des arènes.", "Désolée, on est un peu pressés. Mais si tu insistes…"],
+    "defeat": ["Pfff. Tu ressembles à quelqu’un que je connais. C’est agaçant."],
+    "after": ["On se reverra, Clairpré."]
+  },
+  "kael-1": {
+    "intro": ["Tu n’aurais pas dû venir ici.", "Puisque tu ne m’écoutes pas, je vais devoir te convaincre autrement."],
+    "defeat": ["… Tu es devenu fort."],
+    "after": ["Arrête les badges. Je t’en supplie."]
+  },
+  "fontaine": {
+    "intro": ["Encore toi ! Tu tombes bien : j’ai un prototype à tester.", "Amplificateur Prisme, activation !"],
+    "defeat": ["Impossible… Mon Amplificateur… Ma tour… Tout ce que j’ai bâti !"],
+    "after": ["Vous n’avez arrêté que la marionnette."]
+  },
+  "aubepine": {
+    "intro": ["Alors montre-moi ce que vaut ce fameux lien."],
+    "defeat": ["Ça ne change rien. Rien du tout."],
+    "after": ["Ce lien… c’est donc ça que je n’ai jamais voulu voir."]
+  },
+  "syntherion-controle": {
+    "intro": ["Mewtwo. Écrase-les."],
+    "defeat": ["Non… Non ! Mewtwo, relève-toi !"],
+    "after": ["…"]
+  },
+  "kael-bonus": {
+    "intro": ["Montre-moi jusqu’où ce lien t’a mené. Et cette fois, je ne retiens rien.", "Bracelet Prisme… Je n’avais plus porté ça depuis vingt ans."],
+    "defeat": ["Tu es plus fort que moi. Bien plus fort.", "Ta mère serait fière. Moi, je le suis."],
+    "after": ["Merci d’avoir tenu bon. Quand je n’étais pas là."]
+  },
+
+  "tour-gaspard": {
+    "intro": ["Hmpf. Te revoilà.", "J’ai creusé plus profond, depuis. La roche du dessous, elle est plus dure. Voyons ça !"],
+    "defeat": ["Ha ! Toujours aussi solide, demi-portion.", "Redescends demain. La montagne ne bouge pas, moi non plus."],
+    "after": ["Mes Pokémon récupèrent. Moi aussi, d’ailleurs."]
+  },
+  "tour-mila": {
+    "intro": ["Oh, bonjour… L’arbre a fait de nouvelles feuilles, tu as vu ?", "Il a grandi en pensant à toi. Nous aussi. On recommence, doucement ?"],
+    "defeat": ["Les fleurs se tournent encore vers toi.", "Elles sont têtues. Comme toi, je crois."],
+    "after": ["Laisse-nous dormir jusqu’à demain. Même les arbres se reposent."]
+  },
+  "tour-nerea": {
+    "intro": ["Yo ! La marée est remontée, et cette fois c’est une grande !", "Accroche-toi, je ne retiens plus rien !"],
+    "defeat": ["Waouh ! Encore retournée !", "Un jour, je l’aurai, cette vague. Un jour !"],
+    "after": ["Marée basse pour aujourd’hui. Reviens demain, elle sera haute !"]
+  },
+  "tour-ivan-ohm": {
+    "intro": ["Ah ! Ma résistance préférée ! J’ai tout recalibré !", "Tous mes instruments prévoient ma victoire. Enfin, presque tous. J’ai débranché les autres !"],
+    "defeat": ["Fascinant ! Le fusible a encore sauté !", "Je note : prévoir un plus gros fusible."],
+    "after": ["Recharge en cours. Compte une bonne nuit !"]
+  },
+  "tour-samira": {
+    "intro": ["Le vent a tourné, et il t’a ramené.", "Les dunes ont changé de forme. Pas mon regard. Combats."],
+    "defeat": ["Le sable te connaît, maintenant.", "Tu marches dessus comme si tu étais né ici."],
+    "after": ["Le désert dort. Reviens quand il se lèvera."]
+  },
+  "tour-ignace": {
+    "intro": ["HA ! Je t’attendais, le soufflet à la main !", "J’ai chauffé la forge à blanc ! Personne n’en ressort entier !"],
+    "defeat": ["BOUM ! Et c’est encore moi qui fonds !", "Du métal pareil, gamin, on n’en trouve pas deux fois !"],
+    "after": ["La forge refroidit… Non, je plaisante ! Mais reviens demain."]
+  },
+  "tour-hilda": {
+    "intro": ["Tu as repris le chemin. C’est bien.", "Le sommet ne s’en va jamais. C’est nous qui changeons. Montre-moi."],
+    "defeat": ["Ton pas est plus sûr qu’avant. Et le mien aussi, je crois.", "Continue de monter. Pas à pas."],
+    "after": ["Respire. La montagne sera encore là demain."]
+  },
+  "tour-elio": {
+    "intro": ["Bonjour. Tu as deux minutes d’avance sur ma vision.", "J’ai regardé la fin de ce combat des dizaines de fois. Elle change à chaque fois. C’est merveilleux."],
+    "defeat": ["Ça, je l’avais vu. Une fois sur dix.", "Garde cet avenir-là. Il te va bien."],
+    "after": ["Je te vois revenir demain. Ou alors c’est quelqu’un qui te ressemble."]
+  },
+  "ligue2-vipera": {
+    "intro": ["Bon retour dans mon laboratoire, petit chimiste.", "J’ai étudié ta résistance. J’ai changé la formule. Goûte."],
+    "defeat": ["Encore immunisé. Tu es un sujet exaspérant.", "Je t’adore."],
+    "after": ["Passe. Et ne touche toujours à rien."]
+  },
+  "ligue2-bastien": {
+    "intro": ["Torin a rouvert son dojo. J’y passe tous les soirs. L’élève apprend au maître.", "Pas de discours. En garde !"],
+    "defeat": ["Respect. Encore.", "Je dirai à Torin que tu frappes toujours aussi juste."],
+    "after": ["Va. Garde haute."]
+  },
+  "ligue2-octavia": {
+    "intro": ["Ah, te revoilà… Les ombres t’ont gardé une place.", "Elles n’ont plus peur, tu sais. Elles sont seulement… curieuses !"],
+    "defeat": ["Elles applaudissent. Tu les entends ? Non ? Dommage.", "C’est très joli."],
+    "after": ["Le dragon t’attend. Il fait les cent pas depuis ce matin."]
+  },
+  "ligue2-azur": {
+    "intro": ["Je ne me suis pas incliné. Je me suis entraîné.", "Le ciel entier est avec moi. Viens."],
+    "defeat": ["… Deux fois.", "Bien. Alors je volerai plus haut."],
+    "after": ["Valérian t’attend. Il sourit déjà."]
+  },
+  "ligue2-valerian": {
+    "intro": ["Te voilà, Maître. Oui, c’est ton titre, à présent. Et j’aimerais beaucoup te le reprendre.", "Mes compagnons et moi n’avons jamais été aussi prêts. Offrons-leur le plus beau des combats !"],
+    "defeat": ["Magnifique. J’ai donné tout ce que j’avais, et tu en avais encore.", "Il n’y a qu’un seul dresseur dont j’ai dit ça avant toi."],
+    "after": ["Reviens quand tu veux. La Ligue n’a jamais été aussi vivante."]
+  },
+  "leo-8": {
+    "intro": ["Assistant du professeur, ça veut surtout dire ranger des Sphères. J’ai eu le temps de m’entraîner !", "Notre combat de la semaine, c’est sacré. Allez, donne tout !"],
+    "defeat": ["Raaah ! Encore toi !", "T’inquiète, la semaine prochaine, je t’ai."],
+    "after": ["J’ai des dossiers à classer… et une stratégie à revoir."]
+  },
+  "maitre-tour": {
+    "intro": ["Quarante-huit victoires. Le quarante-neuvième étage n’a pas de fenêtre : on y voit mieux ainsi.", "Il y a plus de quinze ans, quelqu’un est monté jusqu’à moi. Il n’a pas dit un mot. Il a gagné.", "Voyons si vous faites plus de bruit."],
+    "defeat": ["Voilà. La Tour a retrouvé quelqu’un à regarder.", "Reprenez l’ascension quand il vous plaira. Je garderai la lumière allumée."],
+    "after": ["Quarante-huit marches, et la dernière était la bonne. Ne vous découragez pas."]
+  },
+  "orion-revanche": {
+    "intro": ["…"],
+    "defeat": ["…"],
+    "after": ["…"]
+  },
+  "orion": {
+    "intro": ["…"],
+    "defeat": ["Tu as fait ce que je n’ai pas eu le courage de faire. Merci."],
+    "after": ["…"]
+  }
+}

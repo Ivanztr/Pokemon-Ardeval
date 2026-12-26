@@ -1,0 +1,402 @@
+[
+  {
+    "id": "DT01",
+    "kind": "technique",
+    "move": "shattering_fist",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT02",
+    "kind": "technique",
+    "move": "war_dance",
+    "rule": "physical",
+    "field": null
+  },
+  {
+    "id": "DT03",
+    "kind": "technique",
+    "move": "squall",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT04",
+    "kind": "technique",
+    "move": "creeping_venom",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT05",
+    "kind": "technique",
+    "move": "fatal_cut",
+    "rule": "explicit",
+    "field": null
+  },
+  {
+    "id": "DT06",
+    "kind": "technique",
+    "move": "mass_slam",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT07",
+    "kind": "technique",
+    "move": "rush",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT08",
+    "kind": "technique",
+    "move": "all_out_rush",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT09",
+    "kind": "technique",
+    "move": "tide_pulse",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT10",
+    "kind": "technique",
+    "move": "frost_bolt",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT11",
+    "kind": "technique",
+    "move": "whiteout",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT12",
+    "kind": "technique",
+    "move": "absolute_ray",
+    "rule": "finals",
+    "field": null
+  },
+  {
+    "id": "DT13",
+    "kind": "technique",
+    "move": "heavy_clouds",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT14",
+    "kind": "technique",
+    "move": "brutal_throw",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT15",
+    "kind": "technique",
+    "move": "backlash",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT16",
+    "kind": "technique",
+    "move": "grand_toss",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT17",
+    "kind": "technique",
+    "move": "grudge_strike",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT18",
+    "kind": "technique",
+    "move": "great_sap",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT19",
+    "kind": "technique",
+    "move": "chloro_beam",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT20",
+    "kind": "technique",
+    "move": "ancestral_ire",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT21",
+    "kind": "technique",
+    "move": "electric_arc",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT22",
+    "kind": "technique",
+    "move": "sky_bolt",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT23",
+    "kind": "technique",
+    "move": "major_quake",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT24",
+    "kind": "technique",
+    "move": "gaping_rift",
+    "rule": "explicit",
+    "field": null
+  },
+  {
+    "id": "DT25",
+    "kind": "technique",
+    "move": "burrow",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT26",
+    "kind": "technique",
+    "move": "psychokinesis",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT27",
+    "kind": "technique",
+    "move": "prism_screen",
+    "rule": "special",
+    "field": null
+  },
+  {
+    "id": "DT28",
+    "kind": "technique",
+    "move": "buzz",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT29",
+    "kind": "technique",
+    "move": "afterimages",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT30",
+    "kind": "technique",
+    "move": "mirror_wall",
+    "rule": "special",
+    "field": null
+  },
+  {
+    "id": "DT31",
+    "kind": "technique",
+    "move": "scorching_sky",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT32",
+    "kind": "technique",
+    "move": "sleet",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT33",
+    "kind": "technique",
+    "move": "implosion",
+    "rule": "explicit",
+    "field": null
+  },
+  {
+    "id": "DT34",
+    "kind": "technique",
+    "move": "conflagration",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT35",
+    "kind": "technique",
+    "move": "shard_rain",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT36",
+    "kind": "technique",
+    "move": "focused_assault",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT37",
+    "kind": "technique",
+    "move": "second_wind",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT38",
+    "kind": "technique",
+    "move": "dream_feast",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT39",
+    "kind": "technique",
+    "move": "sky_plunge",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT40",
+    "kind": "technique",
+    "move": "nap",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT41",
+    "kind": "technique",
+    "move": "numbing_field",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT42",
+    "kind": "technique",
+    "move": "simoom",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT43",
+    "kind": "technique",
+    "move": "rockfall",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT44",
+    "kind": "technique",
+    "move": "triple_prism",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT45",
+    "kind": "technique",
+    "move": "decoy",
+    "rule": "universal",
+    "field": null
+  },
+  {
+    "id": "DT46",
+    "kind": "technique",
+    "move": "toxic_deluge",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT47",
+    "kind": "technique",
+    "move": "spectral_orb",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT48",
+    "kind": "technique",
+    "move": "crushing_jaw",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT49",
+    "kind": "technique",
+    "move": "brass_salvo",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DT50",
+    "kind": "technique",
+    "move": "stardust",
+    "rule": "type",
+    "field": null
+  },
+  {
+    "id": "DE01",
+    "kind": "field",
+    "move": "reap",
+    "rule": "field",
+    "field": {
+      "use": "cut",
+      "badge": 2
+    }
+  },
+  {
+    "id": "DE02",
+    "kind": "field",
+    "move": "glow",
+    "rule": "field",
+    "field": {
+      "use": "flash",
+      "badge": 3
+    }
+  },
+  {
+    "id": "DE03",
+    "kind": "field",
+    "move": "breaker_wave",
+    "rule": "field",
+    "field": {
+      "use": "surf",
+      "badge": 4
+    }
+  },
+  {
+    "id": "DE04",
+    "kind": "field",
+    "move": "push",
+    "rule": "field",
+    "field": {
+      "use": "strength",
+      "badge": 5
+    }
+  },
+  {
+    "id": "DE05",
+    "kind": "field",
+    "move": "take_flight",
+    "rule": "field",
+    "field": {
+      "use": "fly",
+      "badge": 6
+    }
+  }
+]

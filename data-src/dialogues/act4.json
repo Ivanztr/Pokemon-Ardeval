@@ -1,0 +1,169 @@
+{
+  "_doc": "Acte 4 — Le Prisme Originel (bible : Route Victoire → Sanctuaire). Twist 2 au Panthéon : la Pr. Aubépine est la vraie méchante. Fin : le starter s'éveille seul et brise l'Onde Prisme ; épilogue et générique.",
+  "events": [
+    {
+      "id": "a4-leo7",
+      "on": "zone",
+      "if": "flag:ev:a3-leo6 & item:league_pass",
+      "steps": [
+        { "act": "Acte 4", "title": "La Ligue" },
+        { "spawn": "leo", "look": "leo", "at": [11, 1], "facing": "down" },
+        { "face": "player", "toward": "leo" },
+        { "battle": "leo-7", "rival": true },
+        { "say": "leo", "text": "Qu’est-ce que t’attends ? La Ligue est juste derrière !" },
+        { "despawn": "leo" }
+      ]
+    },
+    {
+      "id": "a4-pantheon",
+      "on": "enter",
+      "map": "pantheon",
+      "if": "flag:beat:valerian",
+      "steps": [
+        { "spawn": "valerian", "look": "valerian", "at": [7, 8], "facing": "up" },
+        { "walk": "player", "path": "u2" },
+        { "walk": "valerian", "path": "u2" },
+        { "say": "valerian", "text": [
+          "Voici le Panthéon. Chaque Maître y laisse son nom, et celui de ses Pokémon.",
+          "Ce portrait voilé, là-bas ? C’est celui de mon prédécesseur. Il a demandé qu’on le couvre le jour de son départ. Personne ne sait pourquoi.",
+          "Approche du sceau, {player}. La légende dit que les huit badges réunis…"
+        ] },
+        { "walk": "player", "path": "u5" },
+        { "say": "", "text": "Devant toi, une porte scellée par une lumière tremblante. Huit creux en forme d’étoile y sont gravés." },
+        { "cinematic": "badgesRise" },
+        { "flag": "pantheon:open" },
+        { "say": "", "text": ["Les huit badges se fondent en une clé de lumière. Le sceau se dissout.", "Clap… clap… clap."] },
+        { "face": "player", "dir": "down" },
+        { "spawn": "aubepine", "look": "professor", "at": [6, 9], "facing": "up" },
+        { "walk": "aubepine", "path": "u4" },
+        { "say": "aubepine", "text": "Merci, mon enfant. Tu as fait exactement ce que j’attendais de toi." },
+        { "say": "valerian", "text": "Professeure Aubépine ? Iris… qu’est-ce que vous faites ici ?" },
+        { "say": "aubepine", "text": [
+          "Vingt ans. Vingt ans que j’attends ce moment.",
+          "Le Projet M2, sur l’Île Cendrée… c’était le mien. Mewtwo, c’est moi qui l’ai créé.",
+          "Kaël voulait tout arrêter. Alors, quand Mewtwo s’est échappé, j’ai fait en sorte que tout le monde l’accuse.",
+          "Fontaine ? Une marionnette. Son argent, ses usines, ses Amplificateurs… tout servait mes recherches.",
+          "Et l’appel anonyme qui a fait arrêter ton père à Célestia ? C’était moi aussi.",
+          "Il me fallait les huit badges, les fragments du Prisme. Seul un dresseur reconnu par les huit Champions pouvait les réunir.",
+          "Alors je t’ai donné un starter, un bracelet, des encouragements… Et tu as tout fait pour moi, sans jamais poser de question.",
+          "Il y a vingt ans, Mewtwo a tué toute mon équipe de recherche sous mes yeux. Tous. En quelques secondes.",
+          "J’ai vu ce qu’un Pokémon peut faire à des humains. Plus jamais.",
+          "Avec le Prisme reformé, je lancerai l’Onde Prisme : tous les Pokémon de la région en Éveil Forcé, obéissants, contrôlés.",
+          "Plus jamais un Pokémon ne fera de mal à un humain. Je ne fais que protéger le monde."
+        ] },
+        { "spawn": "leo", "look": "leo", "at": [6, 9], "facing": "up" },
+        { "walk": "leo", "path": "u3", "speed": "fast" },
+        { "say": "leo", "text": "Grand-mère… dis-moi que c’est une blague. Dis-le !" },
+        { "face": "aubepine", "dir": "down" },
+        { "say": "aubepine", "text": "Léo. Rentre à la maison. Tu n’as rien à faire ici." },
+        { "say": "leo", "text": "Non." },
+        { "face": "aubepine", "dir": "up" },
+        { "say": "aubepine", "text": ["Le Sanctuaire m’attend. Ne me suivez pas.", "Vous ne comprendriez pas. Personne n’a jamais compris."] },
+        { "flash": "prism" },
+        { "despawn": "aubepine" },
+        { "say": "", "text": "La Professeure disparaît dans un éclat de lumière, au-delà du sceau brisé." },
+        { "walk": "leo", "path": "u3" },
+        { "say": "leo", "text": [
+          "Ma grand-mère… a fait arrêter ton père. Elle nous a menti. À toi, à moi, à tout le monde.",
+          "…",
+          "Je me bats avec toi."
+        ] },
+        { "say": "valerian", "text": ["Je préviens la police et les Champions. Allez-y, tous les deux.", "Ardéval compte sur vous."] },
+        { "heal": true }
+      ]
+    },
+    {
+      "id": "a4-sanctuaire",
+      "on": "enter",
+      "map": "sanctuaire-originel",
+      "if": "flag:ev:a4-pantheon",
+      "steps": [
+        { "walk": "player", "path": "u1 r1 u3" },
+        { "spawn": "leo", "look": "leo", "at": [5, 6], "facing": "up" },
+        { "spawn": "aubepine", "look": "professor", "at": [6, 3], "facing": "down" },
+        { "spawn": "syntherion", "look": "creature:150", "at": [7, 2], "facing": "down" },
+        { "spawn": "aurelys", "look": "creature:151", "at": [6, 1] },
+        { "say": "", "text": "Au fond du Sanctuaire, un petit Pokémon dort, roulé en boule dans la lumière : Mew." },
+        { "say": "aubepine", "text": [
+          "Te voilà. Évidemment.",
+          "Regarde-le dormir. Quand Mew s’éveillera, le Prisme sera complet… et l’Onde partira d’ici vers toute la région."
+        ] },
+        { "spawn": "kael", "look": "kael", "at": [6, 9], "facing": "up" },
+        { "walk": "kael", "path": "u1 r2 u2", "speed": "fast" },
+        { "spawn": "nyx", "look": "nyx", "at": [6, 9], "facing": "up" },
+        { "walk": "nyx", "path": "u1 r1 u2", "speed": "fast" },
+        { "say": "nyx", "text": [
+          "Désolée pour le retard. Il fallait bien que quelqu’un sorte ton père de sa cellule.",
+          "Kaël m’a sauvée, il y a longtemps. Toi, t’as encore le choix de le sauver."
+        ] },
+        { "say": "kael", "text": [
+          "Aubépine. Arrête. Il est encore temps.",
+          "Ce qu’on a fait sur l’Île Cendrée… ne le refais pas à toute une région."
+        ] },
+        { "say": "aubepine", "text": "Kaël. Toujours aussi naïf." },
+        { "battle": "aubepine" },
+        { "say": "aubepine", "text": "Tu te bats bien. Mais lui ne se bat pas : il obéit." },
+        { "say": "kael", "text": "Tes Pokémon tiennent à peine debout ! Vite, prends mes potions. Toutes." },
+        { "heal": true },
+        { "walk": "syntherion", "path": "d1" },
+        { "battle": "syntherion-controle" },
+        { "say": "aubepine", "text": "Puisqu’il le faut… Onde Prisme, maintenant !" },
+        { "cinematic": "prismWave" },
+        { "say": "", "text": "Une onde rouge balaie le Sanctuaire. Tes Pokémon se figent, les yeux vides…" },
+        { "cinematic": "dawn" },
+        { "say": "", "text": "Au fond du Sanctuaire, Mew ouvre les yeux." },
+        { "say": "aubepine", "text": "Oui… Il s’éveille ! Le Prisme est complet. Plus rien ne peut arrêter l’Onde !" },
+        { "cinematic": "prismWave" },
+        { "say": "", "text": "Tous tes Pokémon sont figés… Tous, sauf un." },
+        { "cinematic": "starterAwaken" },
+        { "say": "", "text": [
+          "{partner} se dresse devant toi. Sans Bracelet, sans Gemme… il s’éveille de lui-même !",
+          "Sa lumière brise l’Onde Prisme en mille éclats."
+        ] },
+        { "say": "", "text": "Mewtwo secoue la tête, comme au sortir d’un long cauchemar… puis s’enfuit à travers la voûte." },
+        { "despawn": "syntherion" },
+        { "say": "", "text": "Partout dans la région, les Pokémon sont libérés. Mew regarde {partner}, puis toi… et se rendort paisiblement." },
+        { "despawn": "aurelys" },
+        { "say": "aubepine", "text": ["Ce lien…", "C’est donc ça que je n’ai jamais voulu voir."] },
+        { "say": "leo", "text": "Grand-mère…" },
+        { "run": "epilogue" }
+      ]
+    },
+    {
+      "id": "epilogue",
+      "on": "call",
+      "steps": [
+        { "curtain": "on" },
+        { "say": "", "text": "La police d’Ardéval arrive peu après. Brisée, la Professeure Aubépine se rend sans un mot." },
+        { "say": "leo", "text": ["Je viendrai te voir, grand-mère. Chaque semaine.", "Même si je ne sais pas encore quoi te dire."] },
+        { "teleport": "maison-joueur", "at": [5, 6], "facing": "up" },
+        { "spawn": "kael", "look": "kael", "at": [6, 4], "facing": "left" },
+        { "curtain": "off" },
+        { "say": "kael", "text": "Je suis rentré. Pour de bon, cette fois." },
+        { "face": "helene", "toward": "kael" },
+        { "say": "helene", "text": ["Tu en as mis, du temps.", "…", "Bienvenue à la maison, Kaël."] },
+        { "face": "kael", "toward": "player" },
+        { "say": "kael", "text": "{player}. Tu as tenu bon quand je n’étais pas là. Je ne l’oublierai jamais." },
+        { "curtain": "on" },
+        { "despawn": "kael" },
+        { "say": "", "text": [
+          "Grâce aux aveux d’Aubépine, Kaël est innocenté.",
+          "Dans les semaines qui suivent, la Team Éclipse rend les badges volés et devient les Gardiens du Prisme.",
+          "Sabine dépollue le marais de Brumemarais. Torin rouvre son dojo. Nyx veille sur la Tour des Âmes.",
+          "Léo rend visite à sa grand-mère chaque semaine. Elle ne dit presque rien. Mais elle l’écoute.",
+          "Et ton nom est gravé au Panthéon, juste à côté du portrait voilé."
+        ] },
+        { "cinematic": "credits" },
+        { "flag": "postgame" },
+        { "teleport": "maison-joueur", "at": [7, 1], "facing": "down" },
+        { "wait": 600 },
+        { "curtain": "off" },
+        { "face": "helene", "toward": "player" },
+        { "say": "helene", "text": [
+          "Bien dormi ? Ton père t’attend dehors, devant la maison.",
+          "Il dit qu’il a quelque chose à te donner… et une revanche à prendre."
+        ] }
+      ]
+    }
+  ]
+}

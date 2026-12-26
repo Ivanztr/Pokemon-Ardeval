@@ -1,0 +1,1321 @@
+[
+  {
+    "id": "potion",
+    "name": "Potion",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Rend 20 PV à une créature.",
+    "effect": {
+      "kind": "heal",
+      "hp": 20,
+      "cureStatus": false
+    }
+  },
+  {
+    "id": "super_potion",
+    "name": "Super Potion",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 700,
+    "description": "Rend 60 PV à une créature.",
+    "effect": {
+      "kind": "heal",
+      "hp": 60,
+      "cureStatus": false
+    }
+  },
+  {
+    "id": "hyper_potion",
+    "name": "Hyper Potion",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 1500,
+    "description": "Rend 120 PV à une créature.",
+    "effect": {
+      "kind": "heal",
+      "hp": 120,
+      "cureStatus": false
+    }
+  },
+  {
+    "id": "max_potion",
+    "name": "Potion Max",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 2500,
+    "description": "Rend tous les PV à une créature.",
+    "effect": {
+      "kind": "heal",
+      "hp": "full",
+      "cureStatus": false
+    }
+  },
+  {
+    "id": "full_restore",
+    "name": "Guérison",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 3000,
+    "description": "Rend tous les PV et soigne le statut et la confusion.",
+    "effect": {
+      "kind": "heal",
+      "hp": "full",
+      "cureStatus": true
+    }
+  },
+  {
+    "id": "full_heal",
+    "name": "Total Soin",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 400,
+    "description": "Soigne tous les statuts, et la confusion en combat.",
+    "effect": {
+      "kind": "cure",
+      "statuses": "all"
+    }
+  },
+  {
+    "id": "antidote",
+    "name": "Antidote",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Soigne l'empoisonnement, même grave.",
+    "effect": {
+      "kind": "cure",
+      "statuses": [
+        "psn",
+        "tox"
+      ]
+    }
+  },
+  {
+    "id": "paralyze_heal",
+    "name": "Anti-Para",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Soigne la paralysie.",
+    "effect": {
+      "kind": "cure",
+      "statuses": [
+        "par"
+      ]
+    }
+  },
+  {
+    "id": "burn_heal",
+    "name": "Anti-Brûle",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Soigne la brûlure.",
+    "effect": {
+      "kind": "cure",
+      "statuses": [
+        "brn"
+      ]
+    }
+  },
+  {
+    "id": "ice_heal",
+    "name": "Antigel",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Dégèle une créature gelée.",
+    "effect": {
+      "kind": "cure",
+      "statuses": [
+        "frz"
+      ]
+    }
+  },
+  {
+    "id": "wake_up",
+    "name": "Réveil",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 200,
+    "description": "Réveille une créature endormie.",
+    "effect": {
+      "kind": "cure",
+      "statuses": [
+        "slp"
+      ]
+    }
+  },
+  {
+    "id": "revive",
+    "name": "Rappel",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 2000,
+    "description": "Ranime une créature K.O. avec la moitié de ses PV.",
+    "effect": {
+      "kind": "revive",
+      "fraction": 0.5
+    }
+  },
+  {
+    "id": "max_revive",
+    "name": "Rappel Max",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 4000,
+    "description": "Ranime une créature K.O. avec tous ses PV.",
+    "effect": {
+      "kind": "revive",
+      "fraction": 1
+    }
+  },
+  {
+    "id": "ether",
+    "name": "Huile",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 1200,
+    "description": "Rend 10 PP à l'une des attaques d'une créature.",
+    "effect": {
+      "kind": "pp",
+      "amount": 10,
+      "allMoves": false
+    }
+  },
+  {
+    "id": "max_ether",
+    "name": "Huile Max",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 2000,
+    "description": "Rend tous les PP de l'une des attaques d'une créature.",
+    "effect": {
+      "kind": "pp",
+      "amount": "full",
+      "allMoves": false
+    }
+  },
+  {
+    "id": "elixir",
+    "name": "Élixir",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 3000,
+    "description": "Rend 10 PP à chacune des attaques d'une créature.",
+    "effect": {
+      "kind": "pp",
+      "amount": 10,
+      "allMoves": true
+    }
+  },
+  {
+    "id": "max_elixir",
+    "name": "Élixir Max",
+    "category": "medicine",
+    "pocket": "items",
+    "price": 4500,
+    "description": "Rend tous les PP de chacune des attaques d'une créature.",
+    "effect": {
+      "kind": "pp",
+      "amount": "full",
+      "allMoves": true
+    }
+  },
+  {
+    "id": "x_attack",
+    "name": "Attaque +",
+    "category": "battle",
+    "pocket": "items",
+    "price": 500,
+    "description": "En combat, augmente l'Attaque de la créature active.",
+    "effect": {
+      "kind": "battleStat",
+      "stat": "atk",
+      "stages": 1
+    }
+  },
+  {
+    "id": "x_defense",
+    "name": "Défense +",
+    "category": "battle",
+    "pocket": "items",
+    "price": 550,
+    "description": "En combat, augmente la Défense de la créature active.",
+    "effect": {
+      "kind": "battleStat",
+      "stat": "def",
+      "stages": 1
+    }
+  },
+  {
+    "id": "x_speed",
+    "name": "Vitesse +",
+    "category": "battle",
+    "pocket": "items",
+    "price": 350,
+    "description": "En combat, augmente la Vitesse de la créature active.",
+    "effect": {
+      "kind": "battleStat",
+      "stat": "spe",
+      "stages": 1
+    }
+  },
+  {
+    "id": "x_special",
+    "name": "Spécial +",
+    "category": "battle",
+    "pocket": "items",
+    "price": 350,
+    "description": "En combat, augmente l'Attaque Spéciale de la créature active.",
+    "effect": {
+      "kind": "battleStat",
+      "stat": "spa",
+      "stages": 1
+    }
+  },
+  {
+    "id": "dire_hit",
+    "name": "Muscle +",
+    "category": "battle",
+    "pocket": "items",
+    "price": 650,
+    "description": "En combat, rend les coups critiques de la créature active bien plus probables.",
+    "effect": {
+      "kind": "critBoost"
+    }
+  },
+  {
+    "id": "guard_spec",
+    "name": "Défense Spé",
+    "category": "battle",
+    "pocket": "items",
+    "price": 700,
+    "description": "En combat, empêche pendant 5 tours toute baisse des stats de votre camp.",
+    "effect": {
+      "kind": "guard",
+      "turns": 5
+    }
+  },
+  {
+    "id": "hp_up",
+    "name": "PV Plus",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement les PV d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "hp",
+      "amount": 10
+    }
+  },
+  {
+    "id": "protein",
+    "name": "Protéine",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement l'Attaque d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "atk",
+      "amount": 10
+    }
+  },
+  {
+    "id": "iron",
+    "name": "Fer",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement la Défense d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "def",
+      "amount": 10
+    }
+  },
+  {
+    "id": "carbos",
+    "name": "Carbone",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement la Vitesse d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "spe",
+      "amount": 10
+    }
+  },
+  {
+    "id": "calcium",
+    "name": "Calcium",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement l'Attaque Spéciale d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "spa",
+      "amount": 10
+    }
+  },
+  {
+    "id": "zinc",
+    "name": "Zinc",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente durablement la Défense Spéciale d'une créature (+10 EV).",
+    "effect": {
+      "kind": "ev",
+      "stat": "spd",
+      "amount": 10
+    }
+  },
+  {
+    "id": "pp_up",
+    "name": "PP Plus",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 9800,
+    "description": "Augmente les PP maximum d'une attaque (3 fois au plus).",
+    "effect": {
+      "kind": "ppUp"
+    }
+  },
+  {
+    "id": "rare_candy",
+    "name": "Super Bonbon",
+    "category": "vitamin",
+    "pocket": "items",
+    "price": 4800,
+    "description": "Fait gagner un niveau à une créature.",
+    "effect": {
+      "kind": "levelUp"
+    }
+  },
+  {
+    "id": "fire_stone",
+    "name": "Pierre Feu",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 2100,
+    "description": "Une pierre tiède veinée de rouge. Fait évoluer certaines créatures.",
+    "effect": null
+  },
+  {
+    "id": "water_stone",
+    "name": "Pierre Eau",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 2100,
+    "description": "Une pierre bleue où l'on entend le ressac. Fait évoluer certaines créatures.",
+    "effect": null
+  },
+  {
+    "id": "leaf_stone",
+    "name": "Pierre Plante",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 2100,
+    "description": "Une pierre couverte de mousse qui ne sèche jamais. Fait évoluer certaines créatures.",
+    "effect": null
+  },
+  {
+    "id": "thunder_stone",
+    "name": "Pierre Foudre",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 2100,
+    "description": "Une pierre qui crépite au toucher. Fait évoluer certaines créatures.",
+    "effect": null
+  },
+  {
+    "id": "moon_stone",
+    "name": "Pierre Lune",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 2100,
+    "description": "Une pierre pâle qui brille faiblement la nuit. Fait évoluer certaines créatures.",
+    "effect": null
+  },
+  {
+    "id": "bond_cable",
+    "name": "Câble de Lien",
+    "category": "evolution",
+    "pocket": "items",
+    "price": 0,
+    "description": "Un câble tressé de fibres de Prismite. Fait évoluer immédiatement les créatures qui évoluent sinon au niveau 37.",
+    "effect": null
+  },
+  {
+    "id": "sphere",
+    "name": "Sphère",
+    "category": "ball",
+    "pocket": "balls",
+    "price": 200,
+    "description": "Une sphère de capture ordinaire.",
+    "effect": {
+      "kind": "ball",
+      "catchMultiplier": 1,
+      "guaranteed": false
+    }
+  },
+  {
+    "id": "super_sphere",
+    "name": "Super Sphère",
+    "category": "ball",
+    "pocket": "balls",
+    "price": 600,
+    "description": "Une sphère plus efficace que la Sphère ordinaire (×1,5).",
+    "effect": {
+      "kind": "ball",
+      "catchMultiplier": 1.5,
+      "guaranteed": false
+    }
+  },
+  {
+    "id": "hyper_sphere",
+    "name": "Hyper Sphère",
+    "category": "ball",
+    "pocket": "balls",
+    "price": 800,
+    "description": "Une sphère très efficace (×2).",
+    "effect": {
+      "kind": "ball",
+      "catchMultiplier": 2,
+      "guaranteed": false
+    }
+  },
+  {
+    "id": "master_sphere",
+    "name": "Sphère Maîtresse",
+    "category": "ball",
+    "pocket": "balls",
+    "price": 0,
+    "description": "La sphère ultime : elle capture à coup sûr.",
+    "effect": {
+      "kind": "ball",
+      "catchMultiplier": 255,
+      "guaranteed": true
+    }
+  },
+  {
+    "id": "safari_sphere",
+    "name": "Sphère Safari",
+    "category": "ball",
+    "pocket": "balls",
+    "price": 0,
+    "description": "Une sphère réservée à la Réserve Safari de l'Île Corallia (×1,5).",
+    "effect": {
+      "kind": "ball",
+      "catchMultiplier": 1.5,
+      "guaranteed": false
+    }
+  },
+  {
+    "id": "DT01",
+    "name": "DT01 Poing Fracassant",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Poing Fracassant à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT02",
+    "name": "DT02 Danse Guerrière",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Danse Guerrière à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT03",
+    "name": "DT03 Bourrasque",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Bourrasque à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT04",
+    "name": "DT04 Venin Lent",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Venin Lent à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT05",
+    "name": "DT05 Coupe Fatale",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Coupe Fatale à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT06",
+    "name": "DT06 Charge Massive",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Charge Massive à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT07",
+    "name": "DT07 Ruée",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Ruée à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT08",
+    "name": "DT08 Élan Total",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Élan Total à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT09",
+    "name": "DT09 Onde Marine",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Onde Marine à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT10",
+    "name": "DT10 Trait de Givre",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Trait de Givre à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT11",
+    "name": "DT11 Tempête Blanche",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Tempête Blanche à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT12",
+    "name": "DT12 Rayon Absolu",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Rayon Absolu à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT13",
+    "name": "DT13 Nuées Lourdes",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Nuées Lourdes à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT14",
+    "name": "DT14 Projection Brutale",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Projection Brutale à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT15",
+    "name": "DT15 Retour de Bâton",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Retour de Bâton à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT16",
+    "name": "DT16 Grand Lancer",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Grand Lancer à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT17",
+    "name": "DT17 Rancœur",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Rancœur à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT18",
+    "name": "DT18 Grande Sève",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Grande Sève à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT19",
+    "name": "DT19 Rayon Chlorophylle",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Rayon Chlorophylle à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT20",
+    "name": "DT20 Ire Ancestrale",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Ire Ancestrale à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT21",
+    "name": "DT21 Arc Électrique",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Arc Électrique à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT22",
+    "name": "DT22 Foudre Céleste",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Foudre Céleste à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT23",
+    "name": "DT23 Secousse Majeure",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Secousse Majeure à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT24",
+    "name": "DT24 Faille Béante",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Faille Béante à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT25",
+    "name": "DT25 Galerie",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Galerie à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT26",
+    "name": "DT26 Psychokinésie",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Psychokinésie à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT27",
+    "name": "DT27 Écran Prisme",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Écran Prisme à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT28",
+    "name": "DT28 Bourdonnement",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Bourdonnement à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT29",
+    "name": "DT29 Silhouettes",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Silhouettes à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT30",
+    "name": "DT30 Paroi Miroir",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Paroi Miroir à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT31",
+    "name": "DT31 Ciel Torride",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Ciel Torride à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT32",
+    "name": "DT32 Grésil",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Grésil à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT33",
+    "name": "DT33 Implosion",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Implosion à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT34",
+    "name": "DT34 Embrasement",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Embrasement à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT35",
+    "name": "DT35 Pluie d'Éclats",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Pluie d'Éclats à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT36",
+    "name": "DT36 Assaut Concentré",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Assaut Concentré à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT37",
+    "name": "DT37 Second Souffle",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Second Souffle à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT38",
+    "name": "DT38 Festin Onirique",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Festin Onirique à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT39",
+    "name": "DT39 Chute Céleste",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Chute Céleste à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT40",
+    "name": "DT40 Sieste",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Sieste à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT41",
+    "name": "DT41 Champ Paralysant",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Champ Paralysant à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT42",
+    "name": "DT42 Simoun",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Simoun à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT43",
+    "name": "DT43 Chute de Pierres",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Chute de Pierres à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT44",
+    "name": "DT44 Prisme Triple",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Prisme Triple à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT45",
+    "name": "DT45 Leurre",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Leurre à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT46",
+    "name": "DT46 Déluge Toxique",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Déluge Toxique à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT47",
+    "name": "DT47 Orbe Spectral",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Orbe Spectral à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT48",
+    "name": "DT48 Mâchoire Brisante",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Mâchoire Brisante à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT49",
+    "name": "DT49 Salve de Laiton",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Salve de Laiton à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DT50",
+    "name": "DT50 Poussière d'Étoile",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 3000,
+    "description": "Disque Technique : apprend Poussière d'Étoile à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DE01",
+    "name": "DE01 Fauchage",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 0,
+    "description": "Disque d'Exploration : apprend Fauchage à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DE02",
+    "name": "DE02 Lueur",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 0,
+    "description": "Disque d'Exploration : apprend Lueur à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DE03",
+    "name": "DE03 Déferlante",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 0,
+    "description": "Disque d'Exploration : apprend Déferlante à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DE04",
+    "name": "DE04 Poussée",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 0,
+    "description": "Disque d'Exploration : apprend Poussée à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "DE05",
+    "name": "DE05 Envol",
+    "category": "machine",
+    "pocket": "machines",
+    "price": 0,
+    "description": "Disque d'Exploration : apprend Envol à une créature compatible. Il ne s'use pas.",
+    "effect": null
+  },
+  {
+    "id": "gem_moundbrock",
+    "name": "Gemme Florizarre",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Florizarre, elle permet l'Éveil Prisme en Méga-Florizarre.",
+    "effect": null
+  },
+  {
+    "id": "gem_pyroram_forge",
+    "name": "Gemme Dracaufeu X",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Dracaufeu, elle permet l'Éveil Prisme en Méga-Dracaufeu X.",
+    "effect": null
+  },
+  {
+    "id": "gem_pyroram_solar",
+    "name": "Gemme Dracaufeu Y",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Dracaufeu, elle permet l'Éveil Prisme en Méga-Dracaufeu Y.",
+    "effect": null
+  },
+  {
+    "id": "gem_diveropus",
+    "name": "Gemme Tortank",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Tortank, elle permet l'Éveil Prisme en Méga-Tortank.",
+    "effect": null
+  },
+  {
+    "id": "gem_pincerwig",
+    "name": "Gemme Dardargnan",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Dardargnan, elle permet l'Éveil Prisme en Méga-Dardargnan.",
+    "effect": null
+  },
+  {
+    "id": "gem_highsoar",
+    "name": "Gemme Roucarnage",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Roucarnage, elle permet l'Éveil Prisme en Méga-Roucarnage.",
+    "effect": null
+  },
+  {
+    "id": "gem_hareacle",
+    "name": "Gemme Alakazam",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Alakazam, elle permet l'Éveil Prisme en Méga-Alakazam.",
+    "effect": null
+  },
+  {
+    "id": "gem_pearlmit",
+    "name": "Gemme Flagadoss",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Flagadoss, elle permet l'Éveil Prisme en Méga-Flagadoss.",
+    "effect": null
+  },
+  {
+    "id": "gem_miasmire",
+    "name": "Gemme Ectoplasma",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Ectoplasma, elle permet l'Éveil Prisme en Méga-Ectoplasma.",
+    "effect": null
+  },
+  {
+    "id": "gem_mopossum",
+    "name": "Gemme Kangourex",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Kangourex, elle permet l'Éveil Prisme en Méga-Kangourex.",
+    "effect": null
+  },
+  {
+    "id": "gem_acridor",
+    "name": "Gemme Scarabrute",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Scarabrute, elle permet l'Éveil Prisme en Méga-Scarabrute.",
+    "effect": null
+  },
+  {
+    "id": "gem_abysspike",
+    "name": "Gemme Léviator",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Léviator, elle permet l'Éveil Prisme en Méga-Léviator.",
+    "effect": null
+  },
+  {
+    "id": "gem_fossifly",
+    "name": "Gemme Ptéra",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Ptéra, elle permet l'Éveil Prisme en Méga-Ptéra.",
+    "effect": null
+  },
+  {
+    "id": "gem_syntherion_blade",
+    "name": "Gemme Mewtwo X",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Mewtwo, elle permet l'Éveil Prisme en Méga-Mewtwo X.",
+    "effect": null
+  },
+  {
+    "id": "gem_syntherion_mind",
+    "name": "Gemme Mewtwo Y",
+    "category": "awakening_gem",
+    "pocket": "gems",
+    "price": 0,
+    "description": "Tenue par Mewtwo, elle permet l'Éveil Prisme en Méga-Mewtwo Y.",
+    "effect": null
+  },
+  {
+    "id": "prism_bracelet",
+    "name": "Bracelet Prisme",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un bracelet serti d'un éclat de Prismite. Il permet l'Éveil Prisme d'une créature qui tient sa Gemme et vous fait pleinement confiance.",
+    "effect": null
+  },
+  {
+    "id": "prism_amplifier",
+    "name": "Amplificateur Prisme",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un appareil de Prismatech qui force l'Éveil sans lien. La créature en souffre.",
+    "effect": null
+  },
+  {
+    "id": "bike_voucher",
+    "name": "Bon de Vélo",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un bon à échanger contre un vélo au magasin de vélos de Voltaria.",
+    "effect": null
+  },
+  {
+    "id": "bicycle",
+    "name": "Vélo",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un vélo pliant. On se déplace bien plus vite qu’à pied.",
+    "effect": null
+  },
+  {
+    "id": "old_rod",
+    "name": "Canne",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Une vieille canne à pêche. Elle attire les créatures des eaux calmes.",
+    "effect": null
+  },
+  {
+    "id": "good_rod",
+    "name": "Super Canne",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Une bonne canne à pêche. Elle attire des créatures plus variées.",
+    "effect": null
+  },
+  {
+    "id": "super_rod",
+    "name": "Méga Canne",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "La meilleure canne à pêche. Elle attire les créatures des eaux profondes.",
+    "effect": null
+  },
+  {
+    "id": "item_finder",
+    "name": "Cherche-Objet",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un détecteur qui signale les objets cachés à proximité.",
+    "effect": null
+  },
+  {
+    "id": "sand_goggles",
+    "name": "Lunettes Sable",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Elles protègent les yeux du sable. Indispensables pour traverser la tempête de la Route 9.",
+    "effect": null
+  },
+  {
+    "id": "fireproof_boots",
+    "name": "Bottes Ignifugées",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Des bottes à semelle épaisse pour marcher sur les dalles de roche brûlante du volcan.",
+    "effect": null
+  },
+  {
+    "id": "cable_car_pass",
+    "name": "Forfait Téléphérique",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un forfait pour le téléphérique qui monte jusqu’à Givrecime.",
+    "effect": null
+  },
+  {
+    "id": "spectral_lens",
+    "name": "Lentille Spectrale",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Une lentille au reflet trouble. Elle révèle les spectres de la Tour des Âmes.",
+    "effect": null
+  },
+  {
+    "id": "summit_flute",
+    "name": "Flûte des Cimes",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Son air clair réveille les créatures plongées dans un sommeil profond.",
+    "effect": null
+  },
+  {
+    "id": "prismatech_pass",
+    "name": "Badge d'accès Prismatech",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Une passe magnétique qui ouvre les portes du siège de Prismatech.",
+    "effect": null
+  },
+  {
+    "id": "burnt_journal",
+    "name": "Journal de Recherche brûlé",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un carnet à moitié calciné. On y lit « Projet M2 » ; le nom du directeur est illisible.",
+    "effect": null
+  },
+  {
+    "id": "league_pass",
+    "name": "Laissez-passer de la Ligue",
+    "category": "key",
+    "pocket": "key",
+    "price": 0,
+    "description": "Il ouvre la route de la Ligue aux dresseurs qui ont les huit badges.",
+    "effect": null
+  },
+  {
+    "id": "dome_fossil",
+    "name": "Fossile Dôme",
+    "category": "fossil",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un fossile en forme de dôme. Le laboratoire de Voltaria pourrait le ranimer.",
+    "effect": null
+  },
+  {
+    "id": "jaw_fossil",
+    "name": "Fossile Mâchoire",
+    "category": "fossil",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un fossile de mâchoire massive. Le laboratoire de Voltaria pourrait le ranimer.",
+    "effect": null
+  },
+  {
+    "id": "old_amber",
+    "name": "Vieil Ambre",
+    "category": "fossil",
+    "pocket": "key",
+    "price": 0,
+    "description": "Un morceau d’ambre ancien qui renferme un brin de vie. Le laboratoire de Voltaria pourrait le ranimer.",
+    "effect": null
+  }
+]

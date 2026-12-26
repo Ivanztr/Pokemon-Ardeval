@@ -1,0 +1,255 @@
+{
+  "_doc": "Acte 2 — La fausse piste (bible : Voltaria → Île Cendrée). Prismatech et Fontaine passent pour les vrais coupables ; fin d'acte : Kaël est le père du joueur (twist 1).",
+  "events": [
+    {
+      "id": "a2-voltaria-show",
+      "on": "enter",
+      "map": "voltaria",
+      "if": "flag:ev:a1-port-azur",
+      "steps": [
+        { "act": "Acte 2", "title": "La fausse piste" },
+        { "spawn": "fontaine", "look": "fontaine", "at": [6, 6], "facing": "down" },
+        { "spawn": "garde1", "look": "guard_prisma", "at": [5, 6], "facing": "down" },
+        { "spawn": "garde2", "look": "guard_prisma", "at": [7, 6], "facing": "down" },
+        { "spawn": "foule1", "look": "man", "at": [7, 7], "facing": "up" },
+        { "spawn": "foule2", "look": "girl", "at": [9, 7], "facing": "up" },
+        { "camera": [7, 7] },
+        { "say": "fontaine", "text": [
+          "Mesdames et messieurs, chers habitants de Voltaria !",
+          "Prismatech est fière de vous présenter le Projet Prisme : une énergie propre et inépuisable, tirée de la Prismite d’Ardéval !",
+          "Dans dix ans, plus une seule ville de la région ne manquera de lumière !"
+        ] },
+        { "spawn": "kael", "look": "kael_masked", "at": [12, 7], "facing": "left" },
+        { "walk": "kael", "path": "l2" },
+        { "say": "masked", "text": "Une énergie propre ? Demande donc aux gens de Brumemarais ce qu’ils en pensent, Fontaine." },
+        { "say": "", "text": "Au cou de l’homme masqué brille un pendentif d’argent : une étoile à huit branches." },
+        { "say": "fontaine", "text": "Encore vous ! Gardes, arrêtez cet homme !" },
+        { "flash": "white" },
+        { "shake": 600 },
+        { "say": "", "text": ["BOUM ! Une explosion retentit du côté de la centrale.", "Toute la ville est plongée dans le noir."] },
+        { "curtain": "on" },
+        { "despawn": "kael" },
+        { "wait": 600 },
+        { "curtain": "off" },
+        { "say": "", "text": "Quand les lampes de secours se rallument, l’homme masqué a disparu." },
+        { "say": "fontaine", "text": [
+          "La centrale ! Qu’on rétablisse le courant immédiatement !",
+          "Et qu’on retrouve ce terroriste ! La Team Éclipse ne s’en tirera pas comme ça !"
+        ] },
+        { "despawn": "fontaine" },
+        { "despawn": "garde1" },
+        { "despawn": "garde2" },
+        { "despawn": "foule1" },
+        { "despawn": "foule2" },
+        { "camera": "player" }
+      ]
+    },
+    {
+      "id": "a2-torin",
+      "on": "talk",
+      "steps": [
+        { "battle": "torin-1" },
+        { "say": "torin", "text": [
+          "Regarde où va l’argent de la Prismite, petit. Pas dans la poche des mineurs, ça, je te le garantis.",
+          "On se reverra."
+        ] },
+        { "flash": "white" },
+        { "flag": "torin:fled" },
+        { "say": "", "text": [
+          "Torin disparaît dans un nuage de fumée !",
+          "Les générateurs se remettent à ronronner. La lumière revient dans toute la ville."
+        ] },
+        { "spawn": "ivan", "look": "ivan_ohm", "at": [16, 12], "facing": "right" },
+        { "walk": "ivan", "path": "r1" },
+        { "say": "ivan", "text": [
+          "Le courant est revenu ! C’est toi qui as chassé ces voyous ? Bravo !",
+          "La police pense que quelqu’un, chez Prismatech, renseigne la Team Éclipse. Je l’aide à surveiller le siège.",
+          "Mon arène rouvrira quand cette histoire sera réglée. Promis !"
+        ] },
+        { "walk": "ivan", "path": "l1", "speed": "fast" },
+        { "despawn": "ivan" },
+        { "spawn": "aubepine", "look": "professor", "at": [16, 12], "facing": "right" },
+        { "walk": "aubepine", "path": "r1" },
+        { "say": "aubepine", "text": [
+          "Ah, {player} ! J’étais en ville pour la conférence de Fontaine… Quelle frayeur.",
+          "Tu n’as rien ? Et tes badges ? Montre-moi…",
+          "Bien. Ils sont tous là. Garde-les précieusement."
+        ] },
+        { "walk": "aubepine", "path": "l1" },
+        { "despawn": "aubepine" }
+      ]
+    },
+    {
+      "id": "a2-siege",
+      "on": "talk",
+      "steps": [
+        { "say": "fontaine", "text": [
+          "Qui vous a laissé monter ?! … Ah. Le jeune prodige des arènes.",
+          "Vous croyez que je suis mêlé à cette affaire ? Moi ? Prismatech éclaire cette région !"
+        ] },
+        { "say": "", "text": [
+          "Sur le bureau, un dossier est resté ouvert : « Amplificateurs Prisme — essais sur Pokémon ».",
+          "Une lettre dépasse, signée simplement « la Direction scientifique »."
+        ] },
+        { "emote": "fontaine", "kind": "!" },
+        { "say": "fontaine", "text": [
+          "Ne touchez pas à ça ! Ce sont des documents confidentiels.",
+          "Sortez. Et oubliez ce que vous avez vu, dans votre propre intérêt."
+        ] },
+        { "say": "", "text": "Fontaine transpire à grosses gouttes. Il cache quelque chose, c’est certain." }
+      ]
+    },
+    {
+      "id": "a2-leo4",
+      "on": "auto",
+      "map": "voltaria",
+      "if": "badge:4",
+      "steps": [
+        { "walk": "player", "path": "d1" },
+        { "spawn": "leo", "look": "leo", "at": [12, 17], "facing": "left" },
+        { "walk": "leo", "path": "l6", "speed": "fast" },
+        { "face": "leo", "toward": "player" },
+        { "say": "leo", "text": "Attends, tes Pokémon sont à plat. Tiens, mes potions ! Je veux te battre en pleine forme." },
+        { "heal": true },
+        { "battle": "leo-4", "rival": true },
+        { "say": "leo", "text": [
+          "Grand-mère dit que Brumemarais va mal depuis l’ouverture des mines de Prismite.",
+          "Si la Team Éclipse traîne là-bas, il faut aller voir. Toi d’abord : moi, je m’entraîne encore un peu !"
+        ] },
+        { "walk": "leo", "path": "r6", "speed": "fast" },
+        { "despawn": "leo" }
+      ]
+    },
+    {
+      "id": "a2-sabine",
+      "on": "enter",
+      "map": "brumemarais",
+      "if": "flag:ev:a2-siege",
+      "steps": [
+        { "spawn": "ombre1", "look": "ombre", "at": [17, 13], "facing": "down" },
+        { "spawn": "ombre2", "look": "ombre_f", "at": [19, 13], "facing": "down" },
+        { "camera": [18, 13] },
+        { "say": "", "text": "Deux Ombres distribuent des sachets d’herbes aux villageois." },
+        { "say": "ombre", "text": "Tiens, petit. Une tisane pour ta mère. Ça calmera sa toux." },
+        { "say": "gamin", "text": "Merci, m’sieur !" },
+        { "spawn": "sabine", "look": "sabine", "at": [21, 12], "facing": "left" },
+        { "walk": "sabine", "path": "l1" },
+        { "say": "sabine", "text": "Encore un curieux. Tu viens arrêter des gens qui soignent un village ?" },
+        { "camera": "player" },
+        { "say": "sabine", "text": [
+          "Prismatech rejette ses boues de Prismite dans le marais depuis des années.",
+          "Les Pokémon fuient, les enfants toussent… et c’est nous qu’on pourchasse."
+        ] },
+        { "battle": "sabine-1" },
+        { "say": "sabine", "text": "Tu veux la vérité ? Les morts, eux, ne mentent pas." },
+        { "give": "spectral_lens" },
+        { "say": "sabine", "text": "Une Lentille Spectrale. Va à la Tour des Âmes. Les esprits du marais ont des choses à te montrer." },
+        { "say": "ombre", "text": "Le chef parle souvent d’un gamin de Clairpré… Je me demande bien pourquoi." },
+        { "despawn": "sabine" },
+        { "despawn": "ombre1" },
+        { "despawn": "ombre2" }
+      ]
+    },
+    {
+      "id": "a2-nyx",
+      "on": "enter",
+      "map": "arene-cendrecime",
+      "if": "badge:5",
+      "steps": [
+        { "walk": "player", "path": "u1" },
+        { "spawn": "nyx", "look": "nyx", "at": [6, 12], "facing": "up" },
+        { "spawn": "basile", "look": "ombre", "at": [7, 12], "facing": "up" },
+        { "say": "", "text": "Des Ombres ont envahi l’arène ! Ignace leur barre la route de la forge." },
+        { "say": "ignace", "text": "Bas les pattes ! Ces badges sont forgés pour les dresseurs, pas pour les voleurs !" },
+        { "face": "nyx", "dir": "down" },
+        { "face": "basile", "dir": "down" },
+        { "say": "nyx", "text": "Oh. De la visite." },
+        { "battle": "ombre-cendrecime-basile" },
+        { "battle": "nyx-1" },
+        { "say": "nyx", "text": "On se reverra, Clairpré." },
+        { "flash": "white" },
+        { "despawn": "nyx" },
+        { "despawn": "basile" },
+        { "say": "", "text": "Les Ombres s’éclipsent dans un nuage de cendres." },
+        { "say": "ignace", "text": [
+          "HA ! Ils ont détalé comme des braises au vent !",
+          "Merci, gamin. Maintenant, monte me voir : on a un combat à finir !"
+        ] },
+        { "spawn": "aubepine", "look": "professor", "at": [7, 14], "facing": "up" },
+        { "face": "player", "dir": "down" },
+        { "say": "aubepine", "text": [
+          "{player} ! J’ai vu des silhouettes sombres sortir d’ici… Tu n’as rien ?",
+          "Tant mieux. Tu es si près du but, maintenant. Ne t’arrête pas."
+        ] },
+        { "despawn": "aubepine" },
+        { "face": "player", "dir": "up" }
+      ]
+    },
+    {
+      "id": "a2-leo5",
+      "on": "auto",
+      "map": "cendrecime",
+      "if": "badge:6",
+      "steps": [
+        { "walk": "player", "path": "d1" },
+        { "spawn": "leo", "look": "leo", "at": [12, 6], "facing": "left" },
+        { "walk": "leo", "path": "l5 u1", "speed": "fast" },
+        { "face": "leo", "toward": "player" },
+        { "say": "leo", "text": "Pff, il fait une chaleur, ici ! Reprends ton souffle, et tes Pokémon aussi. Voilà. Maintenant, en garde !" },
+        { "heal": true },
+        { "battle": "leo-5", "rival": true },
+        { "say": "leo", "text": [
+          "Il y a un vieux labo abandonné sur l’Île Cendrée, à l’ouest. Grand-mère dit qu’il y a eu un accident, là-bas, il y a longtemps.",
+          "Vas-y. Moi, je préviens la police."
+        ] },
+        { "walk": "leo", "path": "d1 r5", "speed": "fast" },
+        { "despawn": "leo" }
+      ]
+    },
+    {
+      "id": "a2-kael",
+      "on": "enter",
+      "map": "labo-abandonne",
+      "if": "flag:ev:a2-leo5",
+      "steps": [
+        { "walk": "player", "path": "u2" },
+        { "say": "", "text": "Le labo est en ruine. Des carnets à moitié brûlés jonchent le sol." },
+        { "give": "burnt_journal" },
+        { "say": "", "text": [
+          "Sur la couverture : « Journal de recherche — Projet M2. Directeur : ……… » Le nom est illisible.",
+          "Tu déchiffres quelques lignes : « …le sujet M2 a brisé ses liens. K. dit que nous sommes allés trop loin. »",
+          "« Je ne l’écouterai pas. Pas maintenant. Pas si près du but. »",
+          "Le reste est illisible."
+        ] },
+        { "spawn": "kael", "look": "kael_masked", "at": [9, 2], "facing": "left" },
+        { "face": "player", "toward": "kael" },
+        { "battle": "kael-1" },
+        { "walk": "kael", "path": "d2 l4" },
+        { "face": "kael", "toward": "player" },
+        { "face": "player", "toward": "kael" },
+        { "say": "", "text": "L’homme masqué porte la main à son visage… et retire lentement son masque." },
+        { "setLook": "kael", "look": "kael" },
+        { "emote": "player", "kind": "!" },
+        { "say": "kael", "text": ["J’aurais voulu te le dire autrement.", "Je suis ton père."] },
+        { "flash": "white" },
+        { "say": "kael", "text": [
+          "Arrête les badges, je t’en supplie.",
+          "Je ne peux pas t’en dire plus. Si je te dis tout, il te fera du mal."
+        ] },
+        { "walk": "kael", "path": "d1 l1 d1" },
+        { "despawn": "kael" },
+        { "spawn": "leo", "look": "leo", "at": [4, 6], "facing": "up" },
+        { "walk": "leo", "path": "u1" },
+        { "face": "player", "dir": "down" },
+        { "say": "leo", "text": [
+          "J’ai tout entendu… Ton père ? Le chef de la Team Éclipse ?",
+          "« Il te fera du mal »… Il parlait de Fontaine, c’est sûr. Ce type est derrière tout ça.",
+          "…",
+          "Hé. Je suis là, d’accord ?"
+        ] },
+        { "walk": "leo", "path": "d1" },
+        { "despawn": "leo" }
+      ]
+    }
+  ]
+}

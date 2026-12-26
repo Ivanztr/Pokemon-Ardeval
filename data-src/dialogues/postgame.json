@@ -1,0 +1,139 @@
+{
+  "_doc": "Après le générique. Kaël à Clairpré : Gemmes des deux autres starters, puis combat bonus (tableur). Pr. Tilleul (nouveau) au labo : dit où aller ensuite. Gardien du téléphérique de Givrecime : ouvre la Route 24 une fois la Tournée des Champions et la Ligue revanche terminées (cahier des charges). Orion au sommet du Mont Zénith : il ne dit que « … », puis une seule phrase après sa défaite.",
+  "events": [
+    {
+      "id": "pg-kael",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "!flag:pg:kael-gems", "then": [
+          { "say": "kael", "text": [
+            "Ces Gemmes dormaient dans le labo d’Aubépine. Elles te reviennent.",
+            "Elle étudiait chaque starter qu’elle confiait aux enfants de Clairpré. Le tien n’a jamais été un hasard."
+          ] },
+          { "starterGems": "others" },
+          { "flag": "pg:kael-gems" }
+        ] },
+        { "if": "flag:beat:kael-bonus", "then": [
+          { "say": "kael", "text": ["Merci d’avoir tenu bon, quand je n’étais pas là.", "Va. Ardéval a encore des sommets à t’offrir."] }
+        ], "else": [
+          { "choose": "Kaël : Un combat, toi et moi ? Sans retenue, cette fois.", "yes": [
+            { "battle": "kael-bonus" }
+          ], "no": [
+            { "say": "kael", "text": "Quand tu veux. Je ne bouge plus d’ici." }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "pg-professeur",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "!flag:pg:tilleul", "then": [
+          { "say": "tilleul", "text": [
+            "Ah, {player} ! Pr. Tilleul, enchanté. On m’a confié le labo de Clairpré.",
+            "Première décision : ouvrir les fenêtres. Deuxième décision : changer la plaque. On me la livre… un jour.",
+            "Et j’ai le meilleur assistant d’Ardéval. Léo classe les dossiers plus vite que moi !"
+          ] },
+          { "flag": "pg:tilleul" }
+        ] },
+        { "if": "flag:legend", "then": [
+          { "say": "tilleul", "text": [
+            "Mes instruments ont relevé un rayon de soleil au sommet du Mont Zénith. J’ai cru à une panne !",
+            "Orion, de retour à la Ligue… Et toi, une légende. Je vais devoir agrandir la plaque."
+          ] }
+        ], "else": [
+          { "if": "flag:orion_open", "then": [
+            { "say": "tilleul", "text": [
+              "Le Mont Zénith ? Personne n’en a jamais relevé la carte. La grêle abîme tous les appareils.",
+              "Il y a un vieux refuge à mi-chemin. Repose-toi là-bas avant de monter plus haut."
+            ] }
+          ], "else": [
+            { "if": "flag:tour:complete & flag:league:won", "then": [
+              { "say": "tilleul", "text": [
+                "La Tournée et la Ligue revanche ? Toutes les deux ? Remarquable !",
+                "Au fait : le gardien du téléphérique de Givrecime a appelé. Il demandait si tu avais « fini ton tour ». Il n’a rien voulu dire d’autre."
+              ] }
+            ], "else": [
+              { "if": "flag:tour:complete", "then": [
+                { "say": "tilleul", "text": "Les huit Champions, battus deux fois ! Il te reste la Ligue : parle à son hôte, au Plateau Aurore, et reprends ta place de Maître." }
+              ], "else": [
+                { "say": "tilleul", "text": [
+                  "Les huit Champions lancent leur Tournée : chacun t’attend dans son arène pour une revanche, une fois par jour.",
+                  "La Ligue rouvre ses portes aussi. Et au Plateau Aurore, une tour s’est allumée… On y combat sans jamais se soigner !"
+                ] }
+              ] }
+            ] }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "pg-gardien",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "flag:legend", "then": [
+          { "say": "gardien", "text": [
+            "Trente ans que je garde cette gare. Trente ans que je regarde le sommet sans jamais le voir.",
+            "Et l’autre matin, il y avait du soleil dessus. Je suis resté là, comme un idiot, mon café à la main."
+          ] }
+        ], "else": [
+          { "if": "flag:orion_open", "then": [
+            { "say": "gardien", "text": ["La Route 24 est ouverte, au nord de la ville.", "Couvre-toi bien. Et arrête-toi au refuge : là-haut, il n’y a pas d’autre lit."] }
+          ], "else": [
+            { "if": "flag:tour:complete & flag:league:won", "then": [
+              { "emote": "gardien", "kind": "!" },
+              { "say": "gardien", "text": [
+                "Les huit Champions. Et la Ligue, encore une fois. Alors c’est toi.",
+                "Je garde ce chemin depuis quinze ans. J’attendais quelqu’un comme toi. Et lui aussi.",
+                "On dit qu’il t’attend depuis longtemps…"
+              ] },
+              { "flag": "orion_open" },
+              { "say": "", "text": "Le gardien ouvre la barrière de la Route 24. Le chemin du Mont Zénith est libre." }
+            ], "else": [
+              { "say": "gardien", "text": [
+                "Je suis le gardien du téléphérique… et de la Route 24.",
+                "Le sentier du Mont Zénith est fermé. Là-haut, la grêle ne cesse jamais."
+              ] },
+              { "if": "flag:postgame", "then": [
+                { "say": "gardien", "text": "Fais d’abord la Tournée des huit Champions, puis la Ligue revanche. Après, on en reparlera, toi et moi." }
+              ], "else": [
+                { "say": "gardien", "text": "Seul un dresseur d’exception, reconnu par tous les Champions, pourrait y monter." }
+              ] }
+            ] }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "pg-orion",
+      "on": "zone",
+      "if": "flag:orion_open",
+      "steps": [
+        { "walk": "player", "path": "u", "speed": "slow" },
+        { "wait": 1200 },
+        { "face": "orion", "toward": "player" },
+        { "wait": 900 },
+        { "say": "orion", "text": "…" },
+        { "battle": "orion", "lines": false },
+        { "face": "orion", "toward": "player" },
+        { "face": "player", "toward": "orion" },
+        { "wait": 800 },
+        { "cinematic": "sunrise" },
+        { "say": "", "text": ["Pour la première fois, la neige s’arrête.", "Orion lève les yeux vers le soleil. Puis il sourit."] },
+        { "say": "orion", "text": "Tu as fait ce que je n’ai pas eu le courage de faire. Merci." },
+        { "say": "", "text": "Il ouvre la main. Un éclat de lumière froide y brille encore." },
+        { "badge": 9 },
+        { "say": "", "text": "Un nouveau titre s’inscrit sur votre carte de dresseur : « Légende d’Ardéval »." },
+        { "curtain": "on" },
+        { "flag": "legend" },
+        { "say": "", "text": "Ce soir-là, au Panthéon, quelqu’un retire un voile." },
+        { "cinematic": "portraitUnveiled" },
+        { "say": "", "text": "Orion est redescendu du Mont Zénith. On dit qu’une fois par semaine, il accepte de combattre au Plateau Aurore." },
+        { "curtain": "off" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "player",
+    "names": [],
+    "frame": 0
+  },
+  {
+    "id": "leo",
+    "names": [
+      "Léo"
+    ],
+    "frame": 1
+  },
+  {
+    "id": "aubepine",
+    "names": [
+      "Pr. Aubépine",
+      "Aubépine"
+    ],
+    "frame": 2
+  },
+  {
+    "id": "helene",
+    "names": [
+      "Hélène"
+    ],
+    "frame": 3
+  },
+  {
+    "id": "masked",
+    "names": [
+      "Homme masqué"
+    ],
+    "frame": 4
+  },
+  {
+    "id": "kael",
+    "names": [
+      "Kaël"
+    ],
+    "frame": 5
+  },
+  {
+    "id": "sabine",
+    "names": [
+      "Sabine"
+    ],
+    "frame": 6
+  },
+  {
+    "id": "torin",
+    "names": [
+      "Torin"
+    ],
+    "frame": 7
+  },
+  {
+    "id": "nyx",
+    "names": [
+      "Nyx"
+    ],
+    "frame": 8
+  },
+  {
+    "id": "fontaine",
+    "names": [
+      "Fontaine",
+      "Gérald Fontaine"
+    ],
+    "frame": 9
+  },
+  {
+    "id": "ombre",
+    "names": [
+      "Ombre"
+    ],
+    "frame": 10
+  },
+  {
+    "id": "police",
+    "names": [
+      "Policier"
+    ],
+    "frame": 11
+  },
+  {
+    "id": "nurse",
+    "names": [
+      "Infirmière"
+    ],
+    "frame": 12
+  },
+  {
+    "id": "chercheur",
+    "names": [
+      "Chercheur"
+    ],
+    "frame": 13
+  },
+  {
+    "id": "gaspard",
+    "names": [
+      "Gaspard"
+    ],
+    "frame": 14
+  },
+  {
+    "id": "mila",
+    "names": [
+      "Mila"
+    ],
+    "frame": 15
+  },
+  {
+    "id": "nerea",
+    "names": [
+      "Néréa"
+    ],
+    "frame": 16
+  },
+  {
+    "id": "ivan",
+    "names": [
+      "Ivan Ohm"
+    ],
+    "frame": 17
+  },
+  {
+    "id": "samira",
+    "names": [
+      "Samira"
+    ],
+    "frame": 18
+  },
+  {
+    "id": "ignace",
+    "names": [
+      "Ignace"
+    ],
+    "frame": 19
+  },
+  {
+    "id": "hilda",
+    "names": [
+      "Hilda"
+    ],
+    "frame": 20
+  },
+  {
+    "id": "elio",
+    "names": [
+      "Elio"
+    ],
+    "frame": 21
+  },
+  {
+    "id": "vipera",
+    "names": [
+      "Vipéra"
+    ],
+    "frame": 22
+  },
+  {
+    "id": "bastien",
+    "names": [
+      "Bastien"
+    ],
+    "frame": 23
+  },
+  {
+    "id": "octavia",
+    "names": [
+      "Octavia"
+    ],
+    "frame": 24
+  },
+  {
+    "id": "azur",
+    "names": [
+      "Azur"
+    ],
+    "frame": 25
+  },
+  {
+    "id": "orion",
+    "names": [
+      "Orion"
+    ],
+    "frame": 26
+  },
+  {
+    "id": "tilleul",
+    "names": [
+      "Pr. Tilleul"
+    ],
+    "frame": 27
+  },
+  {
+    "id": "maitre-tour",
+    "names": [
+      "Maître de la Tour"
+    ],
+    "frame": 28
+  },
+  {
+    "id": "valerian",
+    "names": [
+      "Valérian"
+    ],
+    "frame": 29
+  }
+]

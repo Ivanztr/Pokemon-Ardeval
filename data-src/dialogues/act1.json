@@ -1,0 +1,293 @@
+{
+  "_doc": "Acte 1 — Le départ (bible : Clairpré → Port-Azur). Twist interdit ici : Aubépine reste bienveillante, ses répliques gardent un double sens.",
+  "events": [
+    {
+      "id": "a1-intro",
+      "on": "enter",
+      "map": "maison-joueur",
+      "if": "!flag:starter",
+      "steps": [
+        { "curtain": "on" },
+        { "say": "aubepine", "text": [
+          "Bonjour ! Bienvenue dans le monde des Pokémon !",
+          "Ces créatures vivent partout en Ardéval : dans les herbes, les grottes, les mers… et dans le cœur des gens.",
+          "Ici, chaque lien compte… et chaque badge aussi.",
+          "Mais dis-moi d’abord : comment t’appelles-tu ?"
+        ] },
+        { "cinematic": "nameEntry" },
+        { "say": "aubepine", "text": [
+          "{player}… Quel joli nom.",
+          "Ton aventure commence aujourd’hui. Je t’attends au labo de Clairpré !"
+        ] },
+        { "act": "Acte 1", "title": "Le départ" },
+        { "curtain": "off" },
+        { "face": "helene", "toward": "player" },
+        { "emote": "helene", "kind": "!" },
+        { "say": "helene", "text": [
+          "Ah, tu es enfin debout ! Tu parlais en dormant, tu sais.",
+          "La Professeure Aubépine a appelé ce matin : elle t’attend au labo.",
+          "Ton premier Pokémon… Je n’arrive pas à y croire. Tu as tellement grandi.",
+          "Viens me voir avant de partir, j’ai quelque chose pour toi."
+        ] }
+      ]
+    },
+    {
+      "id": "helene",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "!flag:gift:maison-joueur:helene", "then": [
+          { "say": "helene", "text": [
+            "Tu pars à l’aventure ? Alors prends cette Canne.",
+            "Avec elle, tu trouveras des Pokémon au bord de l’eau."
+          ] },
+          { "flag": "gift:maison-joueur:helene" },
+          { "give": "old_rod" },
+          { "say": "helene", "text": "Et repose-toi dans ton lit quand tu passes par ici. Ta chambre t’attendra toujours." }
+        ], "else": [
+          { "if": "flag:postgame", "then": [
+            { "say": "helene", "text": [
+              "Ton père et moi, on rattrape le temps perdu.",
+              "Il ronfle toujours autant, tu sais. Certaines choses ne changent pas."
+            ] }
+          ], "else": [
+            { "if": "flag:ev:a3-helene", "then": [
+              { "say": "helene", "text": [
+                "Ton père était un homme bon. Ne laisse personne te dire le contraire.",
+                "Ramène-le-moi, d’accord ? Et reviens, toi aussi."
+              ] }
+            ], "else": [
+              { "if": "flag:ev:a1-port-azur", "then": [
+                { "say": "helene", "text": [
+                  "La Team Éclipse ? On en parle aux informations, oui…",
+                  "…",
+                  "Tu as mangé, au moins ? Il reste de la tarte aux baies sur la table."
+                ] }
+              ], "else": [
+                { "say": "helene", "text": ["Sois prudent sur les routes.", "Ton père aussi aimait partir à l’aventure… Un explorateur, toujours sur les chemins.", "Allez, file. Et dis bonjour à la Professeure de ma part."] }
+              ] }
+            ] }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "lab-aubepine",
+      "on": "talk",
+      "repeat": true,
+      "steps": [
+        { "if": "!flag:starter", "then": [
+          { "say": "aubepine", "text": [
+            "Te voilà, {player} ! Trois Sphères t’attendent sur la table.",
+            "Choisis bien : ce sera ton partenaire pour la vie."
+          ] }
+        ], "else": [
+          { "if": "badges:8", "then": [
+            { "say": "aubepine", "text": [
+              "Huit badges… Tous les huit.",
+              "Tu ne peux pas savoir à quel point je suis fière de toi. Va. La Ligue t’attend."
+            ] }
+          ], "else": [
+            { "if": "badges:1", "then": [
+              { "if": "!flag:hint:lab-recoil", "then": [
+                { "spawn": "ardelin", "look": "creature:63", "at": [8, 2], "facing": "left" },
+                { "say": "", "text": "Un Pokémon du labo s’approche… puis recule d’un bond en voyant la Professeure." },
+                { "emote": "ardelin", "kind": "…" },
+                { "walk": "ardelin", "path": "r2", "speed": "fast" },
+                { "despawn": "ardelin" },
+                { "flag": "hint:lab-recoil" },
+                { "say": "aubepine", "text": "Ne fais pas attention. Les Pokémon du labo sont un peu nerveux, ces temps-ci." }
+              ] },
+              { "say": "aubepine", "text": [
+                "Montre-moi tes badges… {badges} déjà ! Magnifique.",
+                "Plus que quelques-uns."
+              ] }
+            ], "else": [
+              { "say": "aubepine", "text": [
+                "Le premier badge t’attend à Roccabrune, chez Gaspard.",
+                "Il n’est pas commode, mais il est juste. Montre-lui ce que {partner} sait faire."
+              ] }
+            ] }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "id": "a1-rival",
+      "on": "auto",
+      "map": "labo-aubepine",
+      "if": "flag:starter",
+      "steps": [
+        { "face": "leo", "toward": "player" },
+        { "say": "leo", "text": "Enfin ! À mon tour !" },
+        { "walk": "leo", "path": "l1" },
+        { "face": "leo", "dir": "up" },
+        { "say": "", "text": "Léo prend une Sphère sur la table. C’est {rivalStarter} !" },
+        { "face": "aubepine", "toward": "player" },
+        { "say": "aubepine", "text": "Prends-en soin. Il t’aidera à aller là où je ne peux plus aller." },
+        { "face": "leo", "toward": "player" },
+        {
+          "battle": "leo-1",
+          "rival": true,
+          "friendly": true,
+          "lost": [
+            { "say": "leo", "text": ["Ha ! Un point pour moi !", "Allez, fais pas cette tête. Entraîne-toi, et on remet ça."] }
+          ]
+        },
+        { "say": "aubepine", "text": "Bien joué, tous les deux. Vous ferez de grands dresseurs." },
+        { "say": "leo", "text": ["Je file à Roccabrune !", "Le premier badge sera pour moi, tu vas voir !"] },
+        { "walk": "leo", "path": "d1 l1 d4 l1 d1", "speed": "fast" }
+      ]
+    },
+    {
+      "id": "a1-mines",
+      "on": "zone",
+      "if": "flag:starter",
+      "steps": [
+        { "spawn": "lino", "look": "ombre", "at": [11, 9], "facing": "up" },
+        { "spawn": "maelle", "look": "ombre_f", "at": [12, 9], "facing": "up" },
+        { "camera": [11, 10] },
+        { "say": "ombre", "text": "Plus vite ! On remplit les sacs de Prismite et on file avant la relève !" },
+        { "emote": "maelle", "kind": "!" },
+        { "face": "lino", "dir": "down" },
+        { "face": "maelle", "dir": "down" },
+        { "say": "ombre", "text": "Hé ! Il y a un gamin qui nous regarde !" },
+        { "camera": "player" },
+        { "battle": "ombre-mines-lino" },
+        { "battle": "ombre-mines-maelle" },
+        { "say": "ombre", "text": "On se replie ! Vite !" },
+        { "walk": "lino", "path": "u3", "speed": "fast" },
+        { "despawn": "lino" },
+        { "walk": "maelle", "path": "l1 u3", "speed": "fast" },
+        { "despawn": "maelle" },
+        { "spawn": "gaspard", "look": "gaspard", "at": [11, 14], "facing": "up" },
+        { "walk": "gaspard", "path": "u1" },
+        { "say": "gaspard", "text": [
+          "Par les roches de mes ancêtres ! Encore ces Ombres !",
+          "Ça fait trois fois ce mois-ci qu’ils pillent la Prismite de ma mine.",
+          "Depuis que Prismatech rachète tout ce qu’on extrait, les voleurs suivent l’odeur de l’argent…",
+          "Merci pour le coup de main. Si tu les recroises, ne leur laisse rien passer !"
+        ] },
+        { "walk": "gaspard", "path": "d1" },
+        { "despawn": "gaspard" }
+      ]
+    },
+    {
+      "id": "a1-leo-route3",
+      "on": "zone",
+      "if": "flag:ev:a1-rival",
+      "steps": [
+        { "spawn": "leo", "look": "leo", "at": [8, 6], "facing": "down" },
+        { "walk": "leo", "path": "d4", "speed": "fast" },
+        { "battle": "leo-2", "rival": true },
+        { "say": "leo", "text": [
+          "La forêt de Sylvebois est juste au nord. Grand-mère dit qu’elle est bizarre, en ce moment.",
+          "Des Pokémon blessés, des bruits de machines… On se retrouve de l’autre côté !"
+        ] },
+        { "walk": "leo", "path": "u4", "speed": "fast" },
+        { "despawn": "leo" }
+      ]
+    },
+    {
+      "id": "a1-forage",
+      "on": "zone",
+      "if": "flag:starter",
+      "steps": [
+        { "spawn": "arsene", "look": "ombre", "at": [16, 12], "facing": "left" },
+        { "spawn": "blesse1", "look": "creature:16", "at": [13, 12] },
+        { "spawn": "blesse2", "look": "creature:10", "at": [12, 12] },
+        { "camera": [15, 12] },
+        { "say": "", "text": [
+          "Derrière un arbuste, des cages portent un logo gravé : PRISMATECH.",
+          "Une Ombre s’acharne sur les serrures."
+        ] },
+        { "say": "ombre", "text": "Tenez bon, les petits… Je vous sors de là." },
+        { "emote": "blesse1", "kind": "!" },
+        { "camera": "player" },
+        { "say": "ombre", "text": "Qui va là ?! Toi, tu restes où tu es !" },
+        { "battle": "ombre-foret-arsene" },
+        { "camera": [15, 12] },
+        { "say": "", "text": "L’Ombre fait sauter les serrures. Les Pokémon blessés filent se cacher dans les fourrés." },
+        { "despawn": "blesse1" },
+        { "despawn": "blesse2" },
+        { "despawn": "arsene" },
+        { "camera": "player" },
+        { "say": "", "text": "Un voleur qui libère des Pokémon… Pourquoi ?" }
+      ]
+    },
+    {
+      "id": "a1-port-azur",
+      "on": "auto",
+      "map": "port-azur",
+      "if": "flag:beat:nerea",
+      "steps": [
+        { "flash": "red", "times": 2 },
+        { "shake": 400 },
+        { "say": "", "text": "Une sirène hurle dans tout le port !" },
+        { "walk": "player", "path": "d1" },
+        { "spawn": "kael", "look": "kael_masked", "at": [24, 6], "facing": "left" },
+        { "spawn": "noe", "look": "ombre", "at": [25, 6], "facing": "left" },
+        { "spawn": "sacha", "look": "ombre_f", "at": [26, 6], "facing": "left" },
+        { "walk": "kael", "path": "l8", "speed": "fast" },
+        { "walk": "noe", "path": "l8", "speed": "fast" },
+        { "walk": "sacha", "path": "l8", "speed": "fast" },
+        { "spawn": "nerea", "look": "nerea", "at": [13, 4], "facing": "down" },
+        { "say": "nerea", "text": [
+          "Arrêtez-les ! Ils ont forcé le coffre de l’arène !",
+          "Les Badges Marée de réserve… ils ont tout pris !",
+          "Tes Pokémon sortent à peine de notre combat… Tiens, de quoi les remettre d’aplomb !"
+        ] },
+        { "heal": true },
+        { "say": "masked", "text": "Ombres. Occupez-vous du gamin." },
+        { "battle": "ombre-port-azur-noe" },
+        { "battle": "ombre-port-azur-sacha" },
+        { "walk": "kael", "path": "l2" },
+        { "face": "kael", "toward": "player" },
+        { "say": "masked", "text": ["Tu te bats bien. Trop bien, même.", "…"] },
+        { "say": "", "text": "L’homme masqué fixe longuement {partner}… puis baisse la main sans donner d’ordre." },
+        { "say": "masked", "text": "Rentre chez toi, gamin. Tu ne sais pas pour qui tu travailles." },
+        { "walk": "sacha", "path": "r8", "speed": "fast" },
+        { "despawn": "sacha" },
+        { "walk": "noe", "path": "r8", "speed": "fast" },
+        { "despawn": "noe" },
+        { "walk": "kael", "path": "r10", "speed": "fast" },
+        { "despawn": "kael" },
+        { "say": "nerea", "text": [
+          "Ils filent vers le large… Je préviens la garde côtière.",
+          "Sans toi, ils auraient vidé toute l’arène. Merci !"
+        ] },
+        { "despawn": "nerea" },
+        { "spawn": "aubepine", "look": "professor", "at": [13, 11], "facing": "up" },
+        { "walk": "aubepine", "path": "u5" },
+        { "say": "aubepine", "text": [
+          "{player} ! J’ai entendu la sirène depuis le ponton. Tu n’as rien ?",
+          "Laisse-moi d’abord m’occuper de tes Pokémon. Voilà… Il faut qu’ils restent en forme. C’est important, pour la suite.",
+          "Ces Ombres veulent les badges… Raison de plus pour que tu les gagnes tous, les uns après les autres.",
+          "Tiens. Je les gardais pour le bon moment."
+        ] },
+        { "heal": true },
+        { "give": "prism_bracelet" },
+        { "starterGems": "own" },
+        { "say": "aubepine", "text": [
+          "Le Bracelet Prisme, et la Gemme de ton {starter}.",
+          "Quand votre lien sera assez fort, ils lui permettront de s’éveiller en plein combat.",
+          "Il te faut tous les badges. Je crois en toi, vraiment."
+        ] },
+        { "spawn": "leo", "look": "leo", "at": [20, 6], "facing": "left" },
+        { "walk": "leo", "path": "l6", "speed": "fast" },
+        { "face": "leo", "toward": "player" },
+        { "battle": "leo-3", "rival": true },
+        { "say": "aubepine", "text": "Allons, Léo. Chaque chose en son temps." },
+        { "say": "leo", "text": "… Ouais. Chaque chose en son temps." },
+        { "walk": "leo", "path": "r6", "speed": "fast" },
+        { "despawn": "leo" },
+        { "say": "aubepine", "text": [
+          "Ne lui en veux pas. Il a toujours voulu être le premier.",
+          "Prochaine étape : Voltaria, la ville de la lumière. J’ai hâte de voir ça."
+        ] },
+        { "walk": "aubepine", "path": "d5" },
+        { "despawn": "aubepine" }
+      ]
+    }
+  ]
+}
